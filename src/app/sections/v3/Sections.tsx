@@ -69,10 +69,10 @@ export function Intro() {
             </p>
             <div className={s.twoCol}>
               <p className={s.p}>
-                We specialize in search strategy for accounting firms and professional service businesses, drawing on practical experience working with clients in Canada and Australia.
+                We specialize in <Link href="/industries/accounting-firms" className={s.inlineLink}>SEO for accounting firms</Link> and professional service businesses across Canada and Australia. Our work focuses on helping firms attract the right clients, whether that&rsquo;s businesses seeking corporate tax advice, ongoing bookkeeping, or financial advisory support.
               </p>
               <p className={s.p}>
-                Our work brings together technical SEO, content, and website development to help businesses improve their search presence and reach the clients they want to work with.
+                Through our <Link href="/services/seo" className={s.inlineLink}>SEO services</Link>, we bring together technical improvements, useful content, and website development to build a stronger search presence over time.
               </p>
             </div>
           </div>
