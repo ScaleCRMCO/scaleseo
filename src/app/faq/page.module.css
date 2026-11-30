@@ -1,0 +1,21 @@
+/* FAQ — side-label hero + grouped accordions on the shared v3 system */
+.hero { padding: 152px 0 72px; }
+.crumbs { margin-bottom: 40px; }
+.labelled { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
+.sideLabel { padding-top: 14px; font-size: 15px; font-weight: 600; }
+.h1 { margin: 0; max-width: 16ch; font-size: clamp(40px, 4.4vw, 60px); line-height: 1.04; font-weight: 600; letter-spacing: -0.035em; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(8, 20, 35, 0.12); }
+.cols2 p { margin: 0; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; margin: 32px 0 0; padding: 0; font-size: 15px; }
+.jump a { color: rgba(8, 20, 35, 0.7); text-decoration: none; transition: color 0.2s ease; }
+.jump a:hover { color: #0099FF; }
+.group { scroll-margin-top: 72px; }
+.list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: var(--dim); font-size: 16px; line-height: 1.55; }
+.list li::marker { color: #0099FF; }
+.ctaNote { position: relative; margin: 0; font-size: 14px; opacity: 0.65; }
+@media (max-width: 900px) {
+  .hero { padding: 112px 0 48px; }
+  .labelled, .cols2 { grid-template-columns: 1fr; gap: 24px; }
+  .sideLabel { padding-top: 0; }
+}
+.groupNum { font-size: 14px; color: rgba(8, 20, 35, 0.55); }
