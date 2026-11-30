@@ -307,12 +307,12 @@ export function Industries() {
   );
 }
 
-/* 8. Process — four-step timeline */
+/* 8. Process — first-year timeline: phase cards with a filling progress bar */
 const steps = [
-  { name: "Conversation", time: "Week 1", body: "A 30-minute strategy call to learn about your firm, current marketing, target clients, and growth goals. We’ll discuss the services you want to promote and whether SEO, Google Ads, or a combination of both makes sense." },
-  { name: "Audit & Strategy", time: "Weeks 1–2", body: "We review your website, search visibility, competitors, and existing marketing. From there, we identify the opportunities most relevant to your firm’s services, location, and budget." },
-  { name: "Implementation", time: "Months 1–3", body: "We get to work implementing the agreed strategy. Depending on your campaign, this can include technical SEO, service page improvements, content development, Google Ads management, and website updates." },
-  { name: "Ongoing Growth", time: "Ongoing", body: "We monitor search performance, review enquiries where tracking is available, and continue improving your campaign based on results. Our goal is to build a reliable, long-term source of new business for your firm." },
+  { name: "Understanding & Building", time: "Months 1–2", body: "We review your firm, website, competitors, and target clients. From there, we prioritize technical fixes, service pages, content, and search opportunities." },
+  { name: "Early Progress", time: "Months 3–6", body: "As improvements are discovered and indexed, search visibility may begin to grow. We review performance, refine pages, and build on what’s working." },
+  { name: "Building Momentum", time: "Months 6–12", body: "With a stronger foundation, we focus on expanding relevant visibility, improving enquiries, and developing lasting search performance." },
+  { name: "Long-Term Growth", time: "12 Months & Beyond", body: "We continue adapting to your market, improving important pages, and finding opportunities to attract more of the clients your firm wants." },
 ];
 
 export function Process() {
@@ -321,23 +321,27 @@ export function Process() {
       <div className={s.wrap}>
         <div className={s.head}>
           <div>
-            <Eyebrow>Our Process</Eyebrow>
-            <h2 id="proc-h" className={s.h2}>4 Steps to Getting Started</h2>
+            <Eyebrow>Our Approach</Eyebrow>
+            <h2 id="proc-h" className={s.h2}>What the First Year Looks Like</h2>
           </div>
           <p className={s.p}>
-            We start by understanding your accounting firm, the services you want to grow, and where search marketing can make the biggest difference.
+            Every accounting firm starts from a different position. Some have an established website; others need a stronger foundation. Here&rsquo;s how a typical SEO engagement develops.
           </p>
         </div>
-        <ol className={`${s.timeline} ${s.cols4}`}>
+        <ol className={s.yr}>
           {steps.map((x, i) => (
-            <li key={x.name} className={s.step}>
-              <span className={s.stepDot}>0{i + 1}</span>
-              <span className={s.pill}>{x.time}</span>
-              <h3 className={s.h3}>{x.name}</h3>
-              <p className={s.p}>{x.body}</p>
+            <li key={x.name} className={`${s.yrStep} ${i === steps.length - 1 ? s.yrLast : ""}`} style={{ ["--fill" as string]: `${(i + 1) * 25}%`, ["--a" as string]: `${0.3 + i * 0.23}` }}>
+              <div className={s.yrRail} aria-hidden="true"><span className={s.yrDot}>0{i + 1}</span></div>
+              <div className={s.yrCard}>
+                <span className={s.yrTime}>{x.time}</span>
+                <h3 className={s.h3}>{x.name}</h3>
+                <p className={s.p}>{x.body}</p>
+                <div className={s.yrBar} aria-hidden="true"><span /></div>
+              </div>
             </li>
           ))}
         </ol>
+        <p className={s.yrNote}>Timelines are illustrative, not guaranteed. Results depend on your starting point, competition, and the work required.</p>
       </div>
     </section>
   );
