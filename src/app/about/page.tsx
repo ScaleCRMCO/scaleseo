@@ -5,6 +5,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import v from "../sections/v3/v3.module.css";
 import { Btn, Eyebrow } from "../sections/v3/ui";
 import Signature from "../components/Signature";
+import { Cases, type Case } from "../sections/v3/Sections";
 import styles from "./page.module.css";
 
 const LOGOS = [
@@ -12,6 +13,28 @@ const LOGOS = [
   { src: "/images/client-logo-kinsmen-consulting.png", alt: "Kinsmen Consulting Limited", h: 28 },
   { src: "/images/client-logo-empire-accountants.png", alt: "Empire Accountants", h: 40 },
   { src: "/images/client-logo-msv-plumbing.png", alt: "MSV Plumbing Services", h: 28 },
+];
+
+const CASES: Case[] = [
+  {
+    href: "/results/jensen-cpa",
+    client: "Jensen CPA · Calgary, AB",
+    services: "SEO / Website Development / Content Strategy / Google Ads",
+    image: "/images/jensen-cpa-cover.webp",
+    metric: { to: 395, prefix: "+", suffix: "%" },
+    metricLabel: "Google Search Impressions",
+    metricNote: "+205% organic clicks",
+    summary: "Rebuilt the firm’s technical foundation and service architecture around corporate tax, bookkeeping, and fractional CFO terms—growing Google Search impressions by 395% and organic clicks by 205% in six months.",
+  },
+  {
+    href: "/results/empire-accountants",
+    client: "Empire Accountants · Brisbane, AU",
+    services: "SEO / Technical SEO / Content Strategy",
+    image: "/images/empire-accountants-cover.webp",
+    metric: { from: 5, to: 1, prefix: "Page " },
+    metricLabel: "Rankings (Up from Page 5)",
+    summary: "Restructured core commercial accounting and tax pages to move competitive metropolitan search terms from page five to page one on Google.",
+  },
 ];
 
 const APART = [
@@ -235,54 +258,12 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Who we are — navy: label left, statement right, stats, labelled rows */}
-      <section className={`${v.navy} ${v.sec}`} data-nav="dark">
-        <div className={v.wrap}>
-          <div className={styles.labelled}>
-            <span className={styles.sideLabel}>About the company</span>
-            <div>
-              <h2 className={styles.navyStatement}>Small by Design. Specialized by Experience.</h2>
-              <div className={styles.navyBody}>
-                <p className={v.lead}>We don&rsquo;t try to be everything to everyone.</p>
-                <p className={v.p}>Our work centres on a select group of industries, with accounting and professional services at the forefront. This focus allows us to spend more time understanding the businesses we work with and less time starting from scratch.</p>
-                <p className={v.p}>As an independent consultancy, we keep our client relationships close and our work hands-on. Strategies are developed around each firm&rsquo;s priorities, not a standard package applied to every business.</p>
-              </div>
-            </div>
-          </div>
-
-          <div className={styles.stats}>
-            <div><span className={styles.statNum}>2025</span><span className={v.small}>Founded in Calgary, Alberta</span></div>
-            <div><span className={styles.statNum}>2 Markets</span><span className={v.small}>Canada &amp; Australia</span></div>
-            <div><span className={styles.statNum}>Founder-Led</span><span className={v.small}>Direct oversight of every campaign</span></div>
-          </div>
-
-          <div className={styles.rows}>
-            <div className={styles.row}>
-              <h3 className={v.h3}>Experience Across Two Markets</h3>
-              <div className={styles.rowBody}>
-                <p className={v.p}>We&rsquo;ve had the opportunity to work with accounting firms on opposite sides of the world.</p>
-                <p className={v.p}>In Calgary, our work with <Link href="/results/jensen-cpa" className={styles.inline}>Jensen CPA</Link> has included website redevelopment and improving organic visibility for accounting and corporate tax services.</p>
-                <p className={v.p}>In Brisbane, we&rsquo;ve worked with <Link href="/results/empire-accountants" className={styles.inline}>Empire Accountants</Link> to strengthen its search presence across business accounting, taxation, and advisory services.</p>
-                <p className={v.p}>Different markets, different search habits, and different regulations. But the same underlying challenge: helping the right clients find a firm they can trust.</p>
-                <p className={v.p}>These relationships have helped shape how we approach our work today.</p>
-              </div>
-            </div>
-            <div className={styles.row}>
-              <h3 className={v.h3}>Markets</h3>
-              <ul className={styles.tagList}>{["Canada", "Australia"].map((m) => <li key={m}>/ {m}</li>)}</ul>
-            </div>
-            <div className={styles.row}>
-              <h3 className={v.h3}>Industry Experience</h3>
-              <ul className={styles.tagList}>
-                {["Accounting & CPA Firms", "Tax & Business Advisory", "Bookkeeping & Fractional CFO", "Other Professional Services"].map((m) => <li key={m}>/ {m}</li>)}
-              </ul>
-            </div>
-          </div>
-          <div className={v.endRow}>
-            <Btn href="/results" tone="light">Explore Our Case Studies</Btn>
-          </div>
-        </div>
-      </section>
+      <Cases
+        cases={CASES}
+        title="Real Firms. Measurable Growth."
+        lead="We measure success by qualified enquiries and signed retainers, not vanity impressions."
+        button="Explore Full Case Studies"
+      />
 
       {/* How we work — Mamba mark above heading, four cards on grey */}
       <section className={`${v.grey} ${v.sec}`}>

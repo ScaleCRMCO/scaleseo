@@ -154,19 +154,19 @@ export function Services() {
 }
 
 /* 4. Case studies — Bilberrry alternating image / text rows */
-type Case = { href: string; client: string; services: string; image: string; metric: { from?: number; to: number; prefix?: string; suffix?: string }; metricLabel: string; metricNote?: string; summary: string };
+export type Case = { href: string; client: string; services: string; image: string; metric: { from?: number; to: number; prefix?: string; suffix?: string }; metricLabel: string; metricNote?: string; summary: string };
 
-export function Cases({ cases }: { cases: Case[] }) {
+export function Cases({ cases, eyebrow = "Scale SEO Client Work", title = "Selected Client Results", lead, button = "View All Results" }: { cases: Case[]; eyebrow?: string; title?: string; lead?: React.ReactNode; button?: string }) {
   return (
     <section className={`${s.white} ${s.sec}`} id="results" aria-labelledby="cases-h">
       <div className={s.wrap}>
         <div className={s.head}>
           <div>
-            <Eyebrow>Scale SEO Client Work</Eyebrow>
-            <h2 id="cases-h" className={s.h2}>Selected Client Results</h2>
+            <Eyebrow>{eyebrow}</Eyebrow>
+            <h2 id="cases-h" className={s.h2}>{title}</h2>
           </div>
           <p className={s.p}>
-            Our work is measured by the qualified visibility and growth it creates for the practices we support. Here is how we&rsquo;ve helped accounting firms in Canada and internationally strengthen their websites and Google rankings.
+            {lead ?? <>Our work is measured by the qualified visibility and growth it creates for the practices we support. Here is how we&rsquo;ve helped accounting firms in Canada and internationally strengthen their websites and Google rankings.</>}
           </p>
         </div>
         <div className={s.cases}>
@@ -192,7 +192,7 @@ export function Cases({ cases }: { cases: Case[] }) {
           ))}
         </div>
         <div className={s.endRow}>
-          <Btn href="/results" tone="navy">View All Results</Btn>
+          <Btn href="/results" tone="navy">{button}</Btn>
         </div>
       </div>
     </section>
