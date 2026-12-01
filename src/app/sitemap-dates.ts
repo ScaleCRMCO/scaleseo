@@ -16,7 +16,7 @@ export const pageDates: Record<string, string> = {
   "/industries/accounting-firms": "2026-11-22",
   "/industries/accounting-firms-australia": "2026-11-21",
   "/results": "2026-11-20",
-  "/results/jensen-cpa": "2026-11-20",
+  "/results/jensen-cpa": "2026-12-01",
   "/results/empire-accountants": "2026-11-14",
   "/results/kinsmen-consulting": "2026-11-14",
   "/results/msv-plumbing-services": "2026-11-14",

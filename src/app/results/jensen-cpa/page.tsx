@@ -203,6 +203,9 @@ export default function JensenCpaCaseStudy() {
             <li>Personal tax</li>
             <li>Accounting for businesses and professionals</li>
           </ul>
+          <p>One important decision was giving corporate tax, bookkeeping, and fractional CFO services their own pages.</p>
+          <p>These services attract different types of clients, with different questions and needs. By separating them, we could explain each service in greater detail and connect it to relevant accounting resources.</p>
+          <p>This also meant the homepage no longer had to explain every part of the firm&rsquo;s work.</p>
           <p>Rather than expecting the homepage to rank for every service, we created dedicated pages that answer specific client questions and target relevant searches.</p>
           <p>This gave Jensen CPA a broader foundation for reaching prospective clients through Google.</p>
           <figure className={styles.figure}>
