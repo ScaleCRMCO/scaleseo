@@ -7,6 +7,20 @@ import { Btn, Eyebrow } from "../sections/v3/ui";
 import Signature from "../components/Signature";
 import styles from "./page.module.css";
 
+const LOGOS = [
+  { src: "/images/client-logo-jensen-cpa.png", alt: "Jensen CPA", h: 24 },
+  { src: "/images/client-logo-kinsmen-consulting.png", alt: "Kinsmen Consulting Limited", h: 28 },
+  { src: "/images/client-logo-empire-accountants.png", alt: "Empire Accountants", h: 40 },
+  { src: "/images/client-logo-msv-plumbing.png", alt: "MSV Plumbing Services", h: 28 },
+];
+
+const APART = [
+  { title: "100% Accounting & Advisory Focus", body: "We already understand the difference between a Notice to Reader, a Review Engagement, and a corporate tax restructure. You never waste billable hours teaching us what your firm actually sells." },
+  { title: "Founder-Led Execution", body: "You work directly with founder Corbin Jensen from day one. The person building your roadmap is the exact same specialist fixing your technical SEO, structuring your service pages, and tracking your leads." },
+  { title: "Built for Google and AI Search", body: "Search is no longer just ten blue links. We structure your firm’s website and entity signals so you rank on Google and get recommended inside ChatGPT, Perplexity, and Google AI Overviews." },
+  { title: "Month-to-Month Accountability", body: "We do not lock firms into 12-month contracts. You stay because your pipeline is growing, and you retain 100% ownership of your website, content, and analytics from day one." },
+];
+
 export const metadata: Metadata = {
   title: { absolute: "About Scale SEO | Accounting SEO Specialists" },
   description:
@@ -118,7 +132,7 @@ export default function AboutPage() {
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} schema={false} />
           </div>
           <h1 className={styles.h1}>About Scale SEO</h1>
-          <p className={styles.heroLead}>An independent SEO consultancy based in Calgary. Built for accounting firms and professional businesses that take their growth seriously.</p>
+          <p className={styles.heroLead}>We are a Calgary-based search consultancy helping CPA practices, tax firms, and bookkeepers win high-value business clients through technical SEO, AI search visibility, and conversion-focused web development.</p>
           <div className={styles.heroCta}>
             <Btn href="/results">View Our Client Results</Btn>
           </div>
@@ -141,18 +155,83 @@ export default function AboutPage() {
       {/* Statement — narrow centred column, rule, two paragraphs */}
       <section className={`${v.white} ${styles.statementSec}`}>
         <div className={`${v.wrap} ${styles.narrow}`}>
-          <h2 className={styles.big}>A More Considered Approach to Search</h2>
+          <h2 className={styles.big}>Why We Focus Exclusively on Accounting</h2>
           <div className={styles.mambaCols}>
             <div>
-              <p>Scale SEO was founded in 2025 with a simple belief: good SEO starts with understanding the business, not just the website.</p>
-              <p>We&rsquo;re a Calgary-based consultancy working primarily with accounting firms and other professional service businesses across Canada and Australia.</p>
+              <p>Most SEO agencies treat a CPA firm the exact same way they treat a local plumber or an e-commerce store. They chase cheap, high-volume blog traffic that never turns into a corporate tax or fractional CFO retainer.</p>
             </div>
             <div>
-              <p>Our focus on accounting has developed through working directly with firms, learning how their services are delivered, what their clients look for, and where the best opportunities for growth exist.</p>
-              <p>We believe that experience matters. Especially when you&rsquo;re responsible for how another business presents itself online.</p>
+              <p>Scale SEO exists to fix that. Based in Calgary, we partner with accounting practices across Canada to capture high-intent search demand&mdash;the exact moments a business owner is looking to switch accountants, structure a corporate sale, or hire an outsourced controller.</p>
+              <p>We do not use junior account managers, bloated retainers, or recycled content templates. Every campaign is built from the ground up around your firm&rsquo;s margins, compliance standards, and ideal client profile.</p>
             </div>
           </div>
           <Btn href="/contact">I&rsquo;m ready to be impressed</Btn>
+        </div>
+      </section>
+
+      {/* What sets us apart — Mamba about page: logo marquee, corner mark +
+          large heading, then ruled label/answer rows on navy */}
+      <section className={`${v.navy} ${styles.apartSec}`} data-nav="dark">
+        <div className={styles.marquee} aria-label="Selected clients">
+          <div className={styles.track}>
+            {[0, 1, 2, 3].map((n) => LOGOS.map((l) => (
+              <div key={`${n}${l.src}`} className={styles.logoCell} aria-hidden={n > 0 || undefined}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={l.src} alt={n ? "" : l.alt} style={{ height: l.h }} />
+              </div>
+            )))}
+          </div>
+        </div>
+        <div className={v.wrap}>
+          <svg className={styles.apartMark} viewBox="0 0 56 56" aria-hidden="true"><path d="M0 0h56v56H34V22H0z" fill="#0099FF" /></svg>
+          <h2 className={styles.apartH2}>What Sets Our Work Apart</h2>
+          <div className={styles.apartRows}>
+            {APART.map((x) => (
+              <div key={x.title} className={styles.apartRow}>
+                <h3 className={styles.apartTitle}>{x.title}</h3>
+                <p>{x.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Founder — Bilberrry: side label, title, two-column text, signature, profile card */}
+      <section className={`${v.white} ${v.sec}`}>
+        <div className={v.wrap}>
+          <div className={styles.labelled}>
+            <span className={styles.sideLabel}>The founder</span>
+            <div>
+              <h2 className={v.h2}>Meet Corbin Jensen</h2>
+              <p className={styles.role}><em>Founder &amp; Principal SEO Strategist</em></p>
+              <div className={styles.founderGrid}>
+                <div className={styles.founderText}>
+                  <p className={v.p}>Corbin Jensen founded Scale SEO in Calgary with a straightforward standard: accounting firms deserve senior-level search execution without agency runaround.</p>
+                  <p className={v.p}>His background spans technical SEO, custom web development, content architecture, and paid search&mdash;working directly with accounting and advisory practices across Canada and internationally to turn underperforming websites into reliable client acquisition channels.</p>
+                  <blockquote className={v.quote}>
+                    <p>&ldquo;Accounting partners are analytical by nature. They do not want marketing jargon or vague promises&mdash;they want a clear plan, clean execution, and a measurable return on their investment. That is how we run every single engagement.&rdquo;</p>
+                  </blockquote>
+                  <div className={styles.sign}>
+                    <Signature className={styles.signature} />
+                    <span className={v.small}><strong>Corbin Jensen</strong><br />Founder &amp; Principal SEO Strategist</span>
+                  </div>
+                </div>
+                <figure className={styles.card}>
+                  <div className={styles.cardImg}>
+                    <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and principal SEO strategist at Scale SEO" fill sizes="(max-width: 900px) 90vw, 360px" />
+                  </div>
+                  <figcaption>
+                    <span className={v.small}>Founder &amp; Principal SEO Strategist</span>
+                    <strong>Corbin Jensen</strong>
+                  </figcaption>
+                  <div className={styles.cardBtns}>
+                    <Btn href="https://www.linkedin.com/in/corbin-jensen-seo/" external tone="navy">Connect on LinkedIn</Btn>
+                    <Link href="/corbin-jensen" className={styles.linkedin}>Read Full Bio</Link>
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -201,44 +280,6 @@ export default function AboutPage() {
           </div>
           <div className={v.endRow}>
             <Btn href="/results" tone="light">Explore Our Case Studies</Btn>
-          </div>
-        </div>
-      </section>
-
-      {/* Founder — Bilberrry: side label, title, two-column text, signature, profile card */}
-      <section className={`${v.white} ${v.sec}`}>
-        <div className={v.wrap}>
-          <div className={styles.labelled}>
-            <span className={styles.sideLabel}>Meet the founder</span>
-            <div>
-              <h2 className={v.h2}>Corbin Jensen</h2>
-              <p className={styles.role}><em>Founder &amp; SEO Specialist</em></p>
-              <div className={styles.founderGrid}>
-                <div className={styles.founderText}>
-                  <p className={v.p}>Scale SEO was established by Corbin Jensen, a Canadian SEO specialist whose work spans search strategy, technical SEO, content, and website development.</p>
-                  <p className={v.p}>Having worked with businesses in both Canada and Australia, Corbin brings a practical understanding of how different industries and markets compete online.</p>
-                  <p className={v.p}>He remains directly involved in every Scale SEO engagement, from the initial strategy through to implementation and ongoing performance reviews.</p>
-                  <p className={v.p}>His approach is straightforward: understand the business, do the work properly, and be accountable for the results.</p>
-                  <div className={styles.sign}>
-                    <Signature className={styles.signature} />
-                    <span className={v.small}><strong>Corbin Jensen</strong><br />Founder &amp; SEO Specialist</span>
-                  </div>
-                </div>
-                <figure className={styles.card}>
-                  <div className={styles.cardImg}>
-                    <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and SEO specialist at Scale SEO" fill sizes="(max-width: 900px) 90vw, 360px" />
-                  </div>
-                  <figcaption>
-                    <span className={v.small}>Founder &amp; SEO Specialist</span>
-                    <strong>Corbin Jensen</strong>
-                  </figcaption>
-                  <div className={styles.cardBtns}>
-                    <Btn href="/corbin-jensen" tone="navy">Read Corbin&rsquo;s Bio</Btn>
-                    <a href="https://www.linkedin.com/in/corbin-jensen-seo/" target="_blank" rel="noopener noreferrer" className={styles.linkedin}>LinkedIn</a>
-                  </div>
-                </figure>
-              </div>
-            </div>
           </div>
         </div>
       </section>

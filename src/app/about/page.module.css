@@ -65,3 +65,26 @@
 .mambaCols p { margin: 0; font-size: 17px; line-height: 1.6; font-weight: 500; color: #081423; }
 @media (max-width: 900px) { .mambaCols { grid-template-columns: 1fr; gap: 16px; } }
 .statementSec .narrow { max-width: 1000px !important; }
+
+/* What sets us apart — Mamba about-page style */
+.apartSec { padding: 72px 0 128px; }
+.marquee { overflow: hidden; margin-bottom: 112px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.track { display: flex; width: max-content; animation: aboutScroll 40s linear infinite; }
+.logoCell { flex: none; display: flex; align-items: center; justify-content: center; width: 260px; height: 72px; }
+.logoCell img { width: auto; max-width: 180px; object-fit: contain; filter: grayscale(1) brightness(0) invert(1); opacity: 0.55; }
+@keyframes aboutScroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+.apartMark { display: block; width: 56px; height: 56px; margin-bottom: 40px; }
+.apartH2 { margin: 0 0 72px; max-width: 14ch; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.04; font-weight: 600; letter-spacing: -0.035em; color: #FEFEFE; }
+.apartRows { margin-left: calc(25% + 16px); }
+.apartRow { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; padding: 32px 0 40px; border-top: 1px solid rgba(254, 254, 254, 0.16); }
+.apartRow:last-child { border-bottom: 1px solid rgba(254, 254, 254, 0.16); }
+.apartTitle { margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #FEFEFE; }
+.apartRow p { margin: 0; font-size: 17px; line-height: 1.6; color: rgba(254, 254, 254, 0.78); }
+@media (max-width: 900px) {
+  .apartSec { padding: 48px 0 88px; }
+  .marquee { margin-bottom: 64px; }
+  .logoCell { width: 180px; }
+  .apartRows { margin-left: 0; }
+  .apartRow { grid-template-columns: 1fr; gap: 12px; }
+}
