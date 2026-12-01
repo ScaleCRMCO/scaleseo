@@ -12,7 +12,6 @@ const LOGOS = [
   { src: "/images/client-logo-jensen-cpa.png", alt: "Jensen CPA", h: 24 },
   { src: "/images/client-logo-kinsmen-consulting.png", alt: "Kinsmen Consulting Limited", h: 28 },
   { src: "/images/client-logo-empire-accountants.png", alt: "Empire Accountants", h: 40 },
-  { src: "/images/client-logo-msv-plumbing.png", alt: "MSV Plumbing Services", h: 28 },
 ];
 
 const CASES: Case[] = [
@@ -206,7 +205,10 @@ export default function AboutPage() {
           </div>
         </div>
         <div className={v.wrap}>
-          <svg className={styles.apartMark} viewBox="0 0 56 56" aria-hidden="true"><path d="M0 0h56v56H34V22H0z" fill="#0099FF" /></svg>
+          <svg className={styles.apartMark} viewBox="0 0 366 366" fill="none" stroke="#0099FF" aria-hidden="true">
+            <circle cx="183" cy="183" r="164" strokeWidth="44" />
+            <path d="M101 139 H224.5 V262" strokeWidth="46" />
+          </svg>
           <h2 className={styles.apartH2}>What Sets Our Work Apart</h2>
           <div className={styles.apartRows}>
             {APART.map((x) => (
