@@ -296,9 +296,9 @@ export function Industries() {
           </div>
           <div className={s.indBody}>
             <h3 className={s.indLead}>Accounting Is Our Specialty.</h3>
-            <p className={s.p}>We work primarily with accounting firms, tax practices, bookkeepers, and financial advisory businesses.</p>
-            <p className={s.p}>Through our work with firms in Canada and Australia, we&rsquo;ve developed an understanding of how accounting services are searched for, compared, and selected.</p>
-            <p className={s.p}>We also work with established professional service businesses in consulting, construction, and other specialist industries.</p>
+            <p className={s.p}>We partner primarily with Canadian accounting firms, CPA practices, tax specialists, bookkeepers, and fractional CFOs.</p>
+            <p className={s.p}>Through our work with practices across Canada, we understand how business owners search for, evaluate, and choose financial partners&mdash;and how to position your firm to win high-value retainers.</p>
+            <p className={s.p}>While accounting is our core focus, we also take on select engagements with established B2B professional service firms in consulting, engineering, and commercial construction.</p>
             <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
           </div>
         </div>
