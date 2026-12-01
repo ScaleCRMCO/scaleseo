@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Hero, Intro, Services, Cases, Founder, Industries, Process, Why, Reviews, Faq, Blog, Cta } from "./sections/v3/Sections";
+import { Hero, Intro, Services, Cases, Founder, Industries, Process, Why, Faq, Blog, Cta } from "./sections/v3/Sections";
 import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
@@ -71,7 +71,6 @@ export default function Home() {
       <Industries />
       <Process />
       <Why />
-      <Reviews />
       <Faq faqs={faqs} />
       <Blog />
       <Cta />
