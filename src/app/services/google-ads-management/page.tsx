@@ -92,7 +92,6 @@ const adsJsonLd = {
       areaServed: [
         { "@type": "City", name: "Calgary" },
         { "@type": "Country", name: "Canada" },
-        { "@type": "Country", name: "Australia" },
       ],
       audience: { "@type": "BusinessAudience", audienceType: "Professional service and B2B businesses" },
     },

@@ -17,10 +17,10 @@ export const faqs: { q: string; a: string[] }[] = [
     ],
   },
   {
-    q: "Do you work with accounting firms outside Calgary?",
+    q: "Do you work with accounting firms across Canada?",
     a: [
-      "Yes. Scale SEO is based in Calgary, Alberta, and works with accounting firms across Canada and Australia.",
-      "Our services are delivered remotely, with strategies developed around each firm\u2019s location, services, and target market.",
+      "Yes. Scale SEO is headquartered in Calgary, Alberta, but we work remotely with CPA and accounting firms in Toronto, Vancouver, Edmonton, and across the country.",
+      "Every strategy is built around the firm\u2019s location, services, and target market. We also welcome select international partnerships where our experience is a good fit.",
     ],
   },
   {

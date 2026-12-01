@@ -141,10 +141,6 @@ const seoJsonLd = {
         {
           "@type": "Country",
           "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
         }
       ],
       "audience": {

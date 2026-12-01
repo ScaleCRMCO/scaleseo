@@ -52,7 +52,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "ProfessionalService"],
       "@id": "https://scaleseo.co/#organization",
       "name": "Scale SEO",
       "url": "https://scaleseo.co/",
@@ -83,20 +83,16 @@ const jsonLd = {
       },
       "areaServed": [
         {
-          "@type": "City",
-          "name": "Calgary"
+          "@type": "Country",
+          "name": "Canada"
         },
         {
           "@type": "AdministrativeArea",
           "name": "Alberta"
         },
         {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
+          "@type": "City",
+          "name": "Calgary"
         }
       ],
       "sameAs": [
