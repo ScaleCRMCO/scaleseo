@@ -10,7 +10,7 @@
 .btn:hover { background: #FEFEFE; color: #081423; }
 .corner { width: 10px; height: 10px; flex: none; }
 
-.main { display: grid; grid-template-columns: 1fr 2.2fr; gap: 64px; padding: 72px 0 88px; }
+.main { display: grid; grid-template-columns: 0.8fr 2.6fr; gap: 64px; padding: 72px 0 88px; }
 .info { display: flex; flex-direction: column; gap: 36px; align-items: flex-start; }
 .colLabel { margin-bottom: 18px; font-size: 14px; color: var(--dim); }
 .contactLines { display: flex; flex-direction: column; gap: 6px; }
@@ -22,7 +22,7 @@
 .badgeLink img { height: auto; }
 .designrush, .reviews { max-width: 100%; }
 
-.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr 1.25fr 1fr; gap: 28px; }
 .col { min-width: 0; }
 .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .row { display: inline-flex; align-items: center; gap: 8px; color: #FEFEFE; font-size: 16px; text-decoration: none; transition: color 0.2s ease; }

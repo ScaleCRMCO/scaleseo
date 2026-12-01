@@ -6,11 +6,9 @@ import styles from "./Footer.module.css";
 const pages = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/results", label: "Results" },
+  { href: "/results", label: "Case Studies" },
   { href: "/industries", label: "Industries" },
   { href: "/pricing", label: "Pricing" },
-  { href: "/blog", label: "Blog" },
-  { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -21,7 +19,15 @@ const services = [
   { href: "/services/seo-audits", label: "SEO Audits" },
   { href: "/services/web-development", label: "Web Development" },
   { href: "/services/google-ads-management", label: "Google Ads" },
-  { href: "/services/geo", label: "GEO (AI Search)" },
+  { href: "/services/geo", label: "AI Search" },
+];
+
+// TODO: /accounting-seo-guide doesn't exist yet (page coming next)
+const resources = [
+  { href: "/blog", label: "Blog & Insights" },
+  { href: "/accounting-seo-guide", label: "Accounting SEO Guide" },
+  { href: "/faq", label: "Frequently Asked Questions" },
+  { href: "/business-information", label: "Business Information" },
 ];
 
 const connect = [
@@ -104,6 +110,7 @@ export default function Footer() {
           <div className={styles.cols}>
             <Column title="Company" items={pages} />
             <Column title="Services" items={services} />
+            <Column title="Resources" items={resources} />
             <Column title="Connect" items={connect} />
           </div>
         </div>
@@ -121,8 +128,6 @@ export default function Footer() {
           </div>
           <div className={styles.bottomRight}>
             <Link href="/business-information" className={styles.link}>Business Information</Link>
-            <span>SEO for Calgary · Serving Canada</span>
-            <div google-add-preferred-source-btn="" data-theme="dark" />
           </div>
         </div>
       </div>
