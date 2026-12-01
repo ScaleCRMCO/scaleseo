@@ -123,11 +123,10 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <div className={styles.copy}>
-            © 2026 Scale SEO ·{" "}
-            <Link href="/privacy-policy" className={styles.link}>Privacy Policy</Link>
+            © 2026 Scale SEO
           </div>
           <div className={styles.bottomRight}>
-            <Link href="/business-information" className={styles.link}>Business Information</Link>
+            <Link href="/privacy-policy" className={styles.link}>Privacy Policy</Link>
           </div>
         </div>
       </div>
