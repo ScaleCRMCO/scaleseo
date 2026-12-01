@@ -166,7 +166,7 @@ export function Cases({ cases }: { cases: Case[] }) {
             <h2 id="cases-h" className={s.h2}>Selected Client Results</h2>
           </div>
           <p className={s.p}>
-            Our work is measured by what it achieves for the businesses we support. Here are two accounting firms we&rsquo;ve helped improve their websites and visibility on Google.
+            Our work is measured by the qualified visibility and growth it creates for the practices we support. Here is how we&rsquo;ve helped accounting firms in Canada and internationally strengthen their websites and Google rankings.
           </p>
         </div>
         <div className={s.cases}>

@@ -46,13 +46,13 @@ const accountingCases = [
   },
   {
     href: "/results/empire-accountants",
-    client: "Empire Accountants \u2014 Brisbane, Australia",
+    client: "Empire Accountants \u00b7 Brisbane, Australia",
     services: "SEO / Technical SEO / Content Strategy",
     image: "/images/empire-accountants-cover.webp",
     metric: { from: 5, to: 1, prefix: "Page " },
-    metricLabel: "Up from page 5",
+    metricLabel: "Rankings (Up from Page 5)",
     summary:
-      "Empire Accountants wanted to attract more business clients through Google Search. We improved the firm\u2019s accounting service pages, strengthened internal linking, developed supporting content, and implemented technical and local SEO improvements. Targeted accounting searches moved from approximately page five to page one of Google, helping the firm strengthen its online presence in Brisbane.",
+      "Empire Accountants wanted to attract more commercial clients through organic search. We restructured the firm\u2019s core accounting service pages, strengthened internal linking, and implemented technical and local SEO improvements. Targeted accounting searches moved from page five to page one of Google, establishing strong visibility in a competitive metropolitan market.",
   },
 ];
 
