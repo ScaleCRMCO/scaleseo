@@ -18,17 +18,17 @@ export const defaultPoints: DiffPoint[] = [
   {
     icon: ICONS.calc,
     title: "Accounting Industry Experience",
-    body: "We\u2019ve worked directly with accounting firms in Canada and Australia, developing search strategies around corporate tax, bookkeeping, and business advisory services.",
+    body: "We specialize in search strategies for Canadian accounting firms, CPA practices, and bookkeepers. From corporate tax and assurance to fractional CFO services, we understand how business owners search for and evaluate financial partners.",
   },
   {
     icon: "M14 6l4 4M3 21l9-9M12 4l8 8-3 3-8-8z",
     title: "Hands-On Implementation",
-    body: "We don\u2019t just hand over recommendations. We make the technical improvements, develop the content, and implement the changes needed to move your strategy forward.",
+    body: "We don\u2019t just hand over a list of recommendations for your team to figure out. We handle the technical fixes, write accounting-accurate content, and build the pages needed to move your search visibility forward.",
   },
   {
     icon: ICONS.calendar,
-    title: "Flexible Partnerships",
-    body: "Our SEO engagements are month-to-month, without long-term lock-ins. You retain ownership of your website, content, and business data.",
+    title: "Flexible, Transparent Partnerships",
+    body: "Our SEO engagements run on straightforward month-to-month agreements with no long-term lock-ins. You retain 100% ownership of your website, content, and analytics data from day one.",
   },
 ];
 
