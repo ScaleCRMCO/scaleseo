@@ -257,9 +257,9 @@ export function Founder() {
         <div>
           <h2 id="founder-h" className={s.h2}>Meet the Founder</h2>
           <div className={s.stack}>
-            <p className={s.p}>Corbin Jensen founded Scale SEO in Calgary in 2025.</p>
-            <p className={s.p}>His work spans technical SEO, website development, content strategy, and Google Ads, with a particular focus on accounting and professional services.</p>
-            <p className={s.p}>Through his work with firms in Canada and Australia, Corbin has developed practical experience in how accounting practices present their services, compete in search, and attract new business.</p>
+            <p className={s.p}>Corbin Jensen is the founder of Scale SEO, based in Calgary, Alberta.</p>
+            <p className={s.p}>His work spans technical SEO, custom website development, content strategy, and Google Ads, with an exclusive focus on helping accounting firms, tax practices, and bookkeepers grow online.</p>
+            <p className={s.p}>Through his hands-on work with Canadian accounting practices, Corbin has developed deep practical experience in how firms structure their services, build trust in competitive local and national markets, and turn search visibility into high-value client enquiries.</p>
           </div>
           <blockquote className={s.quote}>
             <p>&ldquo;Every business has its own ambitions, challenges, and definition of success. I founded Scale SEO to bring a more considered approach to search, one that starts with understanding the client, values thoughtful execution, and places long-term relationships ahead of short-term gains.&rdquo;</p>
