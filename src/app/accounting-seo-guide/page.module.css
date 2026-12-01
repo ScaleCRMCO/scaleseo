@@ -1,0 +1,49 @@
+/* Accounting SEO guide — extras on top of the blog article styles */
+.side { max-height: calc(100vh - 128px); overflow-y: auto; scrollbar-width: thin; }
+.side ol { counter-reset: none; }
+.mobileToc { display: none; }
+.code { padding: 1px 6px; background: #F1F3F6; border-radius: 3px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em; color: #081423; }
+.ol { margin: 0 0 1.4em; padding-left: 0; list-style: none; counter-reset: n; }
+.ol li { position: relative; counter-increment: n; padding: 6px 0 6px 36px; }
+.ol li::before { content: counter(n); position: absolute; left: 0; top: 7px; display: grid; place-items: center; width: 24px; height: 24px; background: #081423; color: #FEFEFE; font-size: 13px; font-weight: 600; }
+.check { list-style: none; margin: 0 0 1.6em; padding: 0; }
+.check li { position: relative; padding: 7px 0 7px 32px; border-bottom: 1px solid rgba(8, 20, 35, 0.08); }
+.check li::before { content: ""; position: absolute; left: 0; top: 11px; width: 16px; height: 16px; border: 1.5px solid #0099FF; }
+.label { margin: 28px 0 8px; font-size: 15px; font-weight: 600; letter-spacing: 0.02em; color: #081423; }
+.callout { margin: 32px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0099FF; font-size: 21px; line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; color: #081423; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 8px; }
+.stats p { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 24px; background: #081423; color: #FEFEFE; }
+.statN { font-size: clamp(36px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0099FF; }
+.statL { font-size: 15px; color: rgba(254, 254, 254, 0.75); }
+.fig { margin: 32px 0 36px; }
+.cap { margin-top: 12px; font-size: 14px; color: rgba(8, 20, 35, 0.55); }
+.shot { display: block; width: 100%; height: auto; border: 1px solid rgba(8, 20, 35, 0.1); }
+.cta { margin: 28px 0 8px; }
+.refs { counter-reset: r; }
+.refs li { counter-increment: r; }
+.refs li a::before { content: counter(r) ". "; color: rgba(8, 20, 35, 0.45); font-weight: 500; }
+
+/* Architecture diagram */
+.tree { display: flex; flex-direction: column; align-items: center; padding: 36px 28px; background: #F1F3F6; font-size: 14px; line-height: 1.3; }
+.nodeHome, .nodeHub, .nodeSide, .leaf { padding: 10px 14px; text-align: center; font-weight: 600; }
+.nodeHome { min-width: 180px; background: #081423; color: #FEFEFE; }
+.stem { width: 2px; height: 24px; background: #0099FF; }
+.stemSm { align-self: center; width: 2px; height: 16px; background: rgba(0, 153, 255, 0.5); }
+.branches { position: relative; display: grid; grid-template-columns: 2.2fr repeat(4, 1fr); gap: 10px; width: 100%; padding-top: 18px; border-top: 2px solid #0099FF; }
+.hubCol { display: flex; flex-direction: column; align-items: stretch; }
+.nodeHub { background: #0099FF; color: #FEFEFE; }
+.nodeSide { align-self: start; background: #FEFEFE; color: #081423; border: 1px solid rgba(8, 20, 35, 0.12); font-weight: 500; }
+.leaves { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.leaf { padding: 8px 10px; background: #FEFEFE; border: 1px solid rgba(0, 153, 255, 0.35); font-weight: 500; font-size: 13px; }
+
+@media (max-width: 900px) {
+  .layout > aside { display: none; }
+  .mobileToc { display: block; margin-bottom: 32px; padding: 16px 20px; background: #F1F3F6; }
+  .mobileToc summary { cursor: pointer; font-size: 15px; font-weight: 600; color: #081423; }
+  .mobileToc ol { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+  .mobileToc a { color: rgba(8, 20, 35, 0.75); text-decoration: none; }
+  .branches { grid-template-columns: 1fr 1fr; }
+  .hubCol { grid-column: 1 / -1; }
+  .stats { grid-template-columns: 1fr; }
+}
+.takeH { margin-top: 0; }
