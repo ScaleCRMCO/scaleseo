@@ -12,6 +12,7 @@ const URL = "https://scaleseo.co/accounting-seo-guide";
 const TITLE = "SEO for Accounting Firms: The Complete 2027 Guide";
 const META_TITLE = "SEO for Accounting Firms: The Complete 2027 Guide | Scale SEO";
 const DESC = "A practical 2027 guide to SEO for accounting firms: choosing the right clients and keywords, service pages, local SEO, content, technical SEO, AI search, and measuring results.";
+const CRUMB = "SEO for Accounting Firms: The 2027 Guide";
 const PUBLISHED = "2026-12-01T09:00:00-07:00";
 const UPDATED = PUBLISHED;
 
@@ -137,6 +138,8 @@ export default function AccountingSeoGuide() {
   const words = plainText(blocks).split(/\s+/).length;
   const mins = Math.round(words / 230);
 
+  // Schema supplied for the guide; URLs point at the live /accounting-seo-guide
+  // address, with dates, image and word count added for Article eligibility.
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -144,25 +147,30 @@ export default function AccountingSeoGuide() {
         "@type": "Article",
         "@id": `${URL}#article`,
         headline: TITLE,
-        description: DESC,
+        description: "A practical 2027 SEO guide for accounting firms, CPAs and bookkeepers. Learn about local SEO, service pages, content, Google rankings and AI search.",
         url: URL,
         image: { "@type": "ImageObject", url: "https://scaleseo.co/images/jensen-cpa-google-search-console-performance-2026.webp", width: 2000, height: 938 },
         datePublished: PUBLISHED,
         dateModified: UPDATED,
-        inLanguage: "en-CA",
         wordCount: words,
+        mainEntityOfPage: { "@id": `${URL}#webpage` },
         author: { "@id": "https://scaleseo.co/corbin-jensen#person" },
         publisher: { "@id": "https://scaleseo.co/#organization" },
-        mainEntityOfPage: { "@id": `${URL}#webpage` },
         isPartOf: { "@id": "https://scaleseo.co/#website" },
-        about: [{ "@type": "Thing", name: "Search Engine Optimization for Accounting Firms" }, { "@type": "Thing", name: "Accounting Firm Marketing" }],
+        inLanguage: "en-CA",
+        articleSection: "Accounting Firm SEO",
+        keywords: ["SEO for Accounting Firms", "CPA SEO", "SEO for Bookkeepers", "Accounting Firm Marketing", "Local SEO for Accountants"],
+        about: [
+          { "@type": "Thing", name: "Search Engine Optimization" },
+          { "@type": "Thing", name: "Accounting Firms" },
+        ],
       },
       {
         "@type": "WebPage",
         "@id": `${URL}#webpage`,
         url: URL,
         name: META_TITLE,
-        description: DESC,
+        description: "An in-depth guide to SEO for accounting firms, CPA practices and bookkeepers in 2027.",
         inLanguage: "en-CA",
         isPartOf: { "@id": "https://scaleseo.co/#website" },
         publisher: { "@id": "https://scaleseo.co/#organization" },
@@ -174,7 +182,7 @@ export default function AccountingSeoGuide() {
         "@id": `${URL}#breadcrumb`,
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://scaleseo.co/" },
-          { "@type": "ListItem", position: 2, name: "Accounting SEO Guide", item: URL },
+          { "@type": "ListItem", position: 2, name: CRUMB, item: URL },
         ],
       },
     ],
@@ -187,7 +195,7 @@ export default function AccountingSeoGuide() {
       <header className={b.hero}>
         <div className={b.wrap}>
           <div className={b.crumbs}>
-            <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Accounting SEO Guide" }]} schema={false} />
+            <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: CRUMB }]} schema={false} />
           </div>
           <div className={b.head}>
             <div className={b.tags}>
