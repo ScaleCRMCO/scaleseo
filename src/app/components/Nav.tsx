@@ -86,8 +86,11 @@ export default function Nav() {
     <>
       <nav className={`${styles.nav} ${open ? styles.menuOpen : ""} ${dark && !open ? styles.dark : ""}`}>
         <div className={styles.inner}>
-          <Link href="/" className={styles.brand} aria-label="Scale SEO home" onClick={close}>
-            <span className={styles.logoText}>
+          <Link href="/" className={styles.brand} aria-label="Scale SEO" onClick={close}>
+            <span className={styles.srOnly}>Scale SEO</span>
+            {/* Visual wordmark: "Scale SE" + the O drawn as the mark; hidden from
+                assistive tech and text extraction in favour of the text above */}
+            <span className={styles.logoText} aria-hidden="true">
               Scale SE
               <svg className={styles.logoMark} viewBox="0 0 366 366" fill="none" stroke="#0099FF" aria-hidden="true">
                 <circle cx="183" cy="183" r="164" strokeWidth="44" />
