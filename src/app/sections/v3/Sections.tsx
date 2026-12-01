@@ -65,14 +65,14 @@ export function Intro() {
           <h2 id="intro-h" className={s.eyebrow}><Mark /><span>About Scale SEO</span></h2>
           <div>
             <p className={s.statement}>
-              Scale SEO is an independent SEO consultancy founded in Calgary, Alberta, in 2025.
+              Scale SEO is an independent SEO consultancy based in Calgary, Alberta.
             </p>
             <div className={s.twoCol}>
               <p className={s.p}>
-                We specialize in <Link href="/industries/accounting-firms" className={s.inlineLink}>SEO for accounting firms</Link> and professional service businesses across Canada and Australia. Our work focuses on helping firms attract the right clients, whether that&rsquo;s businesses seeking corporate tax advice, ongoing bookkeeping, or financial advisory support.
+                We specialize in <Link href="/industries/accounting-firms" className={s.inlineLink}>SEO for accounting firms</Link>, tax practices, and financial advisory businesses across Canada. Our work focuses on helping firms attract better-fit business clients, whether they are looking for corporate tax planning, ongoing bookkeeping, or fractional CFO support.
               </p>
               <p className={s.p}>
-                Through our <Link href="/services/seo" className={s.inlineLink}>SEO services</Link>, we bring together technical improvements, useful content, and website development to build a stronger search presence over time.
+                Through our <Link href="/services/seo" className={s.inlineLink}>SEO services</Link>, we combine technical improvements, targeted content, and search-friendly website development to build lasting organic visibility across Canadian search markets.
               </p>
             </div>
           </div>
