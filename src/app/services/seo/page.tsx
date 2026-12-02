@@ -63,9 +63,9 @@ const COMPARE: [string, string, string][] = [
 ];
 
 const process = [
-  { title: "Understand & Plan", body: ["We review your website, current search performance, competitors, and business priorities.", "From there, we establish the initial strategy and agree on the work that needs attention."] },
-  { title: "Implement", body: ["We get to work improving your website, developing content, addressing technical issues, and building relevant authority.", "We manage implementation directly rather than leaving you with a list of recommendations."] },
-  { title: "Review & Improve", body: ["We monitor performance, discuss progress during biweekly strategy calls, and adjust priorities based on what we’re learning.", "Some months require more technical work. Others call for content, website development, or authority building. The strategy evolves with your business."] },
+  { title: "Audit & Commercial Roadmap", body: "We audit your website, technical health, local competitors, and current search footprint. From there, we prioritize the highest-margin practice areas you want to grow—whether that is corporate tax, assurance, bookkeeping, or fractional CFO work." },
+  { title: "Direct Execution", body: "We rebuild service pages, write accounting-accurate content, fix technical bottlenecks, and build authoritative references. We handle the implementation directly so your partners and staff never get stuck with a homework list." },
+  { title: "Biweekly Strategy & Refinement", body: "We track qualified enquiries, keyword movement, and AI search citations, reviewing progress on biweekly strategy calls. As your firm’s capacity and seasonal tax priorities shift, we adjust the campaign to match." },
 ];
 
 const pricingPoints = [
@@ -250,7 +250,7 @@ export default function SeoServicePage() {
             </div>
           </section>
         }
-        process={{ title: "How We Work", lead: "Every campaign starts with a clear strategy. From there, we carry out the work, measure progress, and adjust as your business develops.", items: process }}
+        process={{ title: "How We Work", lead: "Every campaign starts with a clear commercial roadmap. From there, we execute the technical, content, and authority work needed to bring in higher-value retainers.", items: process }}
         feature2={
           <section className={`${v.grey} ${v.sec}`}>
             <div className={`${v.wrap} ${tpl.perGrid}`}>
@@ -258,18 +258,16 @@ export default function SeoServicePage() {
                 <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder of Scale SEO" width={985} height={900} sizes="(max-width: 900px) 100vw, 480px" />
               </div>
               <div>
-                <h2 className={tpl.perH2}>A More Involved Way to Work.</h2>
+                <h2 className={tpl.perH2}>Founder-Led Execution. Zero Agency Runaround.</h2>
                 <div className={tpl.perCols}>
                   <div>
-                    <p className={tpl.perLead}>When you work with Scale SEO, you work directly with the person responsible for your campaign.</p>
-                    <p className={v.p}>Our founder, <Link href="/corbin-jensen" className={v.inlineLink}>Corbin Jensen</Link>, remains directly involved in strategy, implementation, and performance reviews.</p>
+                    <p className={tpl.perLead}>When you partner with Scale SEO, you never get passed off to a junior account manager or a rotating support desk.</p>
                   </div>
                   <div>
-                    <p className={v.p}>We keep our client roster selective so we can give each engagement the attention it deserves.</p>
-                    <p className={v.p}>That means regular conversations, direct answers to your questions, and a clear understanding of what we&rsquo;re working toward.</p>
+                    <p className={v.p}>Founder <Link href="/corbin-jensen" className={v.inlineLink}>Corbin Jensen</Link> personally leads your strategy, technical fixes, content architecture, and biweekly performance reviews. We intentionally cap our active client roster so every Canadian accounting practice receives senior-level attention.</p>
                   </div>
                 </div>
-                <p className={tpl.perEnd}>One point of contact. Clear priorities. Work that gets done.</p>
+                <p className={tpl.perEnd}>One dedicated strategist. Clear priorities. Work that actually gets done.</p>
               </div>
             </div>
           </section>
