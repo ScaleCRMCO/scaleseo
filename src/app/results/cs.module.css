@@ -93,3 +93,16 @@
 .hlNote { margin: 20px 0 0 !important; font-size: 14px; color: rgba(8, 20, 35, 0.6); }
 h3.hlLabel { margin: 0 0 20px; padding: 0; border: 0; font-size: 13px; }
 .num2 { text-align: right !important; }
+
+/* Client review quote */
+.review { position: relative; margin: 56px 0 64px; padding: 44px 44px 36px; background: #081423; color: #FEFEFE; overflow: hidden; }
+.review::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: #0099FF; }
+.reviewMark { display: block; width: 40px; height: 30px; margin-bottom: 20px; color: #0099FF; }
+.review blockquote { margin: 0; padding: 0; border: 0; }
+.review blockquote p { margin: 0; font-size: clamp(20px, 2vw, 25px); line-height: 1.45; font-weight: 500; letter-spacing: -0.015em; color: #FEFEFE; }
+.reviewBy { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(254, 254, 254, 0.14); }
+.reviewName { display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: rgba(254, 254, 254, 0.65); }
+.reviewName strong { font-size: 17px; font-weight: 600; color: #FEFEFE; }
+.reviewSource { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #FEFEFE; color: #081423 !important; font-size: 13px; font-weight: 600; text-decoration: none !important; border-radius: 999px; transition: transform 0.2s ease; }
+.reviewSource:hover { transform: translateY(-1px); }
+@media (max-width: 700px) { .review { padding: 32px 24px 28px; } }

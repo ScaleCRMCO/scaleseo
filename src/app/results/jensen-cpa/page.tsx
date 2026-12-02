@@ -267,6 +267,20 @@ export default function JensenCpaCaseStudy() {
           <p>These results show how dedicated service pages and relevant accounting content can expand a firm&rsquo;s search presence beyond its homepage.</p>
           <p>They also provide a foundation for continuing to attract prospective clients researching specific accounting needs.</p>
 
+          <figure className={styles.review}>
+            <svg className={styles.reviewMark} viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V21C0 9.6 6.4 2.4 18 0l2 5.4C13.4 7.6 10.4 11.6 10 17h9v19H0zm28 0V21C28 9.6 34.4 2.4 46 0l2 5.4C41.4 7.6 38.4 11.6 38 17h9v19H28z" fill="currentColor" /></svg>
+            <blockquote>
+              <p>Corbin has done an amazing job for our business in a short period of time. His SEO skills are second to none and have resulted in our rankings climbing steadily month over month with quality leads. Would highly recommend!</p>
+            </blockquote>
+            <figcaption className={styles.reviewBy}>
+              <span className={styles.reviewName}><strong>Kevin</strong>Jensen CPA, Calgary</span>
+              <a href="https://maps.app.goo.gl/FYWSaQ3p81VFnNcc7" target="_blank" rel="noopener noreferrer" className={styles.reviewSource}>
+                <svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.8-2.1 5.1-4.4 6.7v5.5h7.1c4.2-3.8 6.6-9.5 6.6-16.2z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.3c-.4-1.3-.7-2.7-.7-4.3s.3-3 .7-4.3V14H4.5C3 17 2 20.4 2 24s1 7 2.5 10l7.3-5.7z"/><path fill="#EA4335" d="M24 10.7c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>
+                Verified Google review
+              </a>
+            </figcaption>
+          </figure>
+
           <h2 id="different">What Made This Campaign Different?</h2>
           <p>The biggest improvement wasn&rsquo;t a single keyword or technical fix.</p>
           <p>It was rebuilding the website around Jensen CPA&rsquo;s actual business.</p>
