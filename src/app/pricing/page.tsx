@@ -88,9 +88,8 @@ const faqs: FaqItem[] = [
     "No. Our ongoing SEO engagements operate month-to-month.",
     "We establish the initial strategy and priorities together, with no requirement to commit to a lengthy fixed-term agreement.",
   ] },
-  { q: "Do you work with businesses outside Calgary?", a: [
-    "Yes. We’re based in Calgary, Alberta, and work with businesses across Canada and Australia.",
-    "Australian engagements are individually quoted in AUD.",
+  { q: "Do you work with accounting firms outside Calgary?", a: [
+    "Yes. While based in Calgary, Alberta, we work remotely with CPA practices, tax firms, and bookkeepers across Canada and with select international partners.",
   ] },
 ];
 
