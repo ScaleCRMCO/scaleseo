@@ -51,11 +51,12 @@ export type ServiceTemplateProps = {
   heroBleed?: boolean;
   heroImgScale?: number;
   heroSecondary?: { href: string; label: string };
-  panels?: { title: string; lead: string; note?: ReactNode; items: { title: string; strong: string; body: ReactNode }[] };
+  panels?: { label?: string; title: string; lead: string; note?: ReactNode; items: { title: string; strong: string; body: ReactNode }[] };
   statementLabel: string;
   statement: string;
   statementNote?: string;
   statementNoteAfter?: boolean;
+  statementTags?: string[];
   afterCases?: ReactNode;
   ctaMark?: boolean;
   statementBody?: string[];
@@ -64,7 +65,7 @@ export type ServiceTemplateProps = {
   feature2?: ReactNode;
   splits?: { title: string; lead?: string; body: ReactNode; image: { src: string; alt: string }; cta?: { href: string; label: string } }[];
   included?: { title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
-  cases?: { title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string }[]; href: string; cta: string; img: string }[]; note?: string };
+  cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string }[]; href: string; cta: string; img: string }[]; note?: string };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
   process?: { title: string; lead: string; note?: string; items: { title: string; body: string | string[] }[] };
   fit?: { title: string; label: string; body: ReactNode };
@@ -122,8 +123,8 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
               <div className={s.stBody}>{p.statementBody.map((b) => <p key={b} className={v.p}>{b}</p>)}</div>
             )}
             {p.statementNote && p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
-            {p.included && (
-              <ul className={s.tags}>{p.included.items.map((x) => <li key={x.title}>/ {x.title}</li>)}</ul>
+            {(p.statementTags || p.included) && (
+              <ul className={s.tags}>{(p.statementTags ?? p.included!.items.map((x) => x.title)).map((t) => <li key={t}>/ {t}</li>)}</ul>
             )}
           </div>
         </div>
@@ -149,7 +150,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         <section className={`${v.white} ${s.panelsSec}`}>
           <div className={v.wrap}>
             <div className={v.head}>
-              <div><h2 className={v.h2}>{p.panels.title}</h2></div>
+              <div>{p.panels.label && <span className={s.secLabel}>{p.panels.label}</span>}<h2 className={v.h2}>{p.panels.title}</h2></div>
               <p className={v.p}>{p.panels.lead}</p>
             </div>
             <div className={s.panels}>
@@ -225,7 +226,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         <section className={`${v.white} ${v.sec}`}>
           <div className={v.wrap}>
             <div className={v.head}>
-              <div><h2 className={v.h2}>{p.cases.title}</h2></div>
+              <div>{p.cases.label && <span className={s.secLabel}>{p.cases.label}</span>}<h2 className={v.h2}>{p.cases.title}</h2></div>
               <div className={v.headSide}><p className={v.p}>{p.cases.lead}</p><Btn href="/results" tone="navy">{p.cases.allLabel ?? "Explore All Client Results"}</Btn></div>
             </div>
             <div className={v.cases}>

@@ -5,25 +5,25 @@ import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: "Website Design & Development Calgary | Scale SEO" },
+  title: { absolute: "Website Design & Development for Accounting Firms | Scale SEO" },
   description:
-    "Website design and development in Calgary for accounting firms and established businesses. Custom websites, technical SEO, and ongoing improvements.",
+    "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
   alternates: { canonical: "/services/web-development" },
 };
 
 const included: { title: string; body: string; icon: string }[] = [
-  { title: "Website Design & User Experience", icon: "page", body: "Clean, responsive websites that communicate your services clearly and work across desktop, tablet, and mobile devices." },
-  { title: "Service Pages & Site Architecture", icon: "building", body: "Dedicated pages for important services, organized into a logical structure that helps visitors and search engines navigate your website." },
-  { title: "Technical SEO Foundations", icon: "gear", body: "Search-friendly navigation, metadata, canonical URLs, redirects, structured data, and other technical elements needed for a well-structured website." },
-  { title: "Content Management & Development", icon: "pen", body: "Flexible website structures that support new services, content updates, and ongoing development without unnecessary redevelopment." },
-  { title: "Conversion-Focused Design", icon: "chart", body: "Clear service information, enquiry forms, calls to action, and relevant trust signals that help visitors take the next step." },
+  { title: "Website Design & User Experience", icon: "page", body: "Clean, authoritative layouts tailored for Canadian CPA practices and financial advisors—engineered to look sharp on desktop, tablet, and mobile." },
+  { title: "Service Pages & Site Architecture", icon: "building", body: "Dedicated, structured pages for corporate tax, bookkeeping, assurance, and advisory services so prospective clients and Google clearly understand what you offer." },
+  { title: "Technical SEO Foundations", icon: "gear", body: "Clean code, fast Core Web Vitals, search-friendly navigation, metadata, canonical tags, redirects, and custom Schema.org structured data built in before launch." },
+  { title: "Flexible Content Management", icon: "pen", body: "Modern CMS architecture (including Webflow and custom builds) that lets your team or ours publish new articles, team bios, and service pages without breaking your layout." },
+  { title: "Conversion-Focused Lead Capture", icon: "chart", body: "Strategic calls to action, friction-free consultation forms, and clear trust signals designed to turn website visitors into booked discovery calls." },
 ];
 
 const steps: { title: string; body: string }[] = [
-  { title: "Plan", body: "We review your business, customers, services, and website requirements to establish a clear structure and project scope." },
-  { title: "Design & Build", body: "We develop responsive layouts, service pages, and technical foundations with usability and search visibility in mind." },
-  { title: "Test & Launch", body: "We review functionality, mobile usability, analytics, and essential technical SEO settings before launch." },
-  { title: "Improve", body: "Websites can continue evolving through ongoing development, new content, and improvements informed by search performance." },
+  { title: "Audit & Architecture", body: "We review your current website, competitor positioning, and target services to map out a clear sitemap, wireframe structure, and project scope." },
+  { title: "Design & Build", body: "We design custom, authoritative layouts and build out your core practice area pages with technical SEO, mobile speed, and CRA-accurate terminology baked in." },
+  { title: "QA, Tracking & Launch", body: "Before going live, we test every form, mobile breakpoint, redirect, and Google Analytics / Search Console tracking event so zero data or rankings are lost." },
+  { title: "Ongoing Expansion", body: "After launch, your site can continue growing through monthly SEO, new service pages, and conversion refinements backed by real search data." },
 ];
 
 const faqs: FaqItem[] = [
@@ -37,7 +37,7 @@ const faqs: FaqItem[] = [
     ],
   },
   { q: "Will I own my website?", a: ["Yes. You retain ownership of your website, content, accounts, and digital assets."] },
-  { q: "Do you work with businesses outside Calgary?", a: ["Yes. Scale SEO is based in Calgary and works with accounting firms and established businesses across Canada and Australia."] },
+  { q: "Do you work with accounting firms outside Calgary?", a: ["Yes. While Scale SEO is headquartered in Calgary, Alberta, we design and build websites remotely for CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners."] },
 ];
 
 const jsonLd = {
@@ -47,8 +47,8 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://scaleseo.co/services/web-development#webpage",
       "url": "https://scaleseo.co/services/web-development",
-      "name": "Web Development & Website Design in Calgary | Scale SEO",
-      "description": "Website design and development in Calgary for accounting firms and established businesses. Custom websites, technical SEO, and ongoing improvements.",
+      "name": "Website Design & Development for Accounting Firms | Scale SEO",
+      "description": "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
       "isPartOf": {
         "@id": "https://scaleseo.co/#website"
       },
@@ -69,10 +69,10 @@ const jsonLd = {
     {
       "@type": "Service",
       "@id": "https://scaleseo.co/services/web-development#service",
-      "name": "Web Development & Website Design",
+      "name": "Website Design & Development for Accounting Firms",
       "serviceType": "Website Design and Development",
       "url": "https://scaleseo.co/services/web-development",
-      "description": "Custom website design, development, redesigns, and improvements for established businesses in Calgary and across Canada. Services include Webflow development, custom-coded websites, responsive design, website architecture, and technical SEO foundations.",
+      "description": "Custom website design, development, redesigns, and expansion for Canadian accounting firms, CPA practices, tax firms, and bookkeepers. Includes practice area and service page architecture, technical SEO foundations, structured data, flexible CMS builds (including Webflow), and conversion-focused lead capture.",
       "mainEntityOfPage": {
         "@id": "https://scaleseo.co/services/web-development#webpage"
       },
@@ -134,53 +134,49 @@ export default function WebDevelopmentPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ServiceTemplate
         crumb="Web Development"
-        title="Website Design & Development in Calgary"
-        heroLead="Scale SEO designs, builds, and improves websites for accounting firms, professional services, and established businesses across Canada and Australia."
+        title="Website Design & Development for Accounting Firms in Canada"
+        heroLead="Custom, fast-loading websites built to turn high-intent search visitors into corporate tax, bookkeeping, and fractional CFO retainers."
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-tablets.webp", alt: "Two tablets showing a business website being designed and coded in a website builder" }}
-        heroSecondary={{ href: "/results", label: "View Website Projects" }}
+        heroSecondary={{ href: "/results", label: "View Client Results" }}
         statementLabel="Website development"
-        statement="We combine website development with SEO expertise, creating websites that clearly communicate your services, make it easy for customers to enquire, and provide a strong foundation for organic search."
-        statementNote="Professional websites built for visibility, usability, and growth."
+        statementHeading
+        statement="Built for Search & Conversion"
+        statementBody={[
+          "Most accounting firm websites look like dated digital brochures—slow templates, buried service pages, and generic stock photos that fail to build trust with business owners.",
+          "We combine custom web development with technical SEO from day one, building sites that position your firm as the clear authority in your market and make it effortless for qualified prospects to book a consultation.",
+        ]}
+        statementTags={["Custom Website Design & UX", "Practice Area & Service Page Architecture", "Technical SEO & Speed Foundations", "Flexible CMS & Ongoing Expansion", "Conversion-Focused Lead Capture"]}
         panels={{
-          title: "New Websites & Ongoing Development",
-          lead: "Whether you\u2019re launching a new website or improving an existing one, we focus on practical design, clear structure, and long-term usability.",
+          label: "Two Ways We Work With Your Firm",
+          title: "New Websites & Existing Site Expansion",
+          lead: "Whether your firm is launching from scratch or upgrading an outdated site, every build is structured around clean UX, mobile speed, and long-term search growth.",
           items: [
             {
               title: "New Website Design & Development",
-              strong: "Built around your business, not a template.",
-              body: (
-                <>
-                  <p>We develop custom websites with responsive layouts, clear navigation, and dedicated pages for your most important services.</p>
-                  <p>From the initial structure to technical SEO foundations, every element is planned to support your business and make future growth easier.</p>
-                </>
-              ),
+              strong: "Built around your practice, not a template.",
+              body: <p>If you are launching a new firm or replacing a legacy site, we design and build a custom, modern website from the ground up. Every core service—from corporate tax and assurance to fractional CFO advisory—gets a dedicated, search-ready page engineered to convert.</p>,
             },
             {
-              title: "Existing Website Development",
-              strong: "Improve what you already have.",
-              body: (
-                <>
-                  <p>Not every business needs a new website. We regularly improve established websites through new service pages, updated layouts, technical fixes, and structural improvements.</p>
-                  <p>Development can also be included in an ongoing <Link href="/services/seo">SEO campaign</Link>, allowing your website to evolve alongside your search strategy.</p>
-                </>
-              ),
+              title: "Existing Website Redesign & Expansion",
+              strong: "Upgrade what you already have.",
+              body: <p>Not every firm needs to start over. We regularly modernize established accounting websites by overhauling page layouts, fixing technical bottlenecks, improving site speed, and building out new service or location pages to capture untapped search demand.</p>,
             },
           ],
         }}
         included={{
           title: "What\u2019s Included in Website Development?",
-          lead: "Every project is scoped around your business, your services, and the website you already have.",
+          lead: "Every project is individually scoped around your firm\u2019s practice areas, compliance needs, and existing tech stack.",
           items: included,
-          image: { src: "/images/msv-plumbing-cover.webp", alt: "Matthew Main of MSV Plumbing Services, a Scale SEO website client in Brisbane" },
+          image: { src: "/images/toronto-skyline-bw.webp", alt: "Black and white downtown Toronto skyline" },
         }}
         cases={{
-          title: "Selected Website Projects",
-          lead: "Real websites developed and improved for businesses in Canada and Australia.",
+          label: "Selected Website Projects",
+          title: "Real Websites Built for Accounting Firms",
+          lead: "See how we\u2019ve restructured websites for accounting practices in Canada and internationally to improve user experience and organic search visibility.",
           items: [
             { name: "Jensen CPA \u2014 Calgary, Canada", tag: "Website Redesign & SEO", stats: [], body: "Redeveloped the website for a Calgary accounting firm, improving its service-page structure, navigation, and technical SEO foundations.", href: "/results/jensen-cpa", cta: "View Project", img: "/images/jensen-cpa-cover.webp" },
             { name: "Empire Accountants \u2014 Brisbane, Australia", tag: "Ongoing Website Development & SEO", stats: [], body: "Improved website structure, service pages, internal linking, and technical SEO to support greater visibility for accounting and advisory services.", href: "/results/empire-accountants", cta: "View Project", img: "/images/empire-accountants-cover.webp" },
-            { name: "MSV Plumbing Services \u2014 Brisbane, Australia", tag: "100-Page Website Development & Local SEO", stats: [{ from: 0, to: 100, prefix: "~", label: "Pages built for MSV Plumbing Services" }], body: "Built and expanded a large service-based website for a Brisbane plumbing company, including dedicated service and location pages.", href: "/results/msv-plumbing-services", cta: "View Project", img: "/images/msv-plumbing-cover.webp" },
           ],
         }}
         process={{ title: "Our Website Development Process", lead: "From planning to launch and beyond, each stage builds on the one before it.", items: steps }}
@@ -192,7 +188,7 @@ export default function WebDevelopmentPage() {
             "Website projects are quoted individually based on design requirements, page count, functionality, and technical complexity.",
             "We provide a clear scope before development begins. Hosting, ongoing maintenance, and monthly SEO services are available separately.",
           ],
-          points: ["You retain ownership of your website, content, accounts, and data."],
+          points: ["You retain 100% ownership of your website, code, content, and accounts."],
           cta: "View Website & SEO Pricing",
         }}
         faqs={faqs}
