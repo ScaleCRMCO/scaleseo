@@ -53,6 +53,15 @@ const cases = [
   },
 ];
 
+const COMPARE: [string, string, string][] = [
+  ["Client Roster", "Focused on Canadian accounting & advisory firms", "Mixed local shops, e-commerce & plumbers"],
+  ["Content Standards", "Accurate CRA, tax & assurance terminology", "Generic copywriters who don’t know accounting"],
+  ["Account Management", "Direct execution by founder Corbin Jensen", "Handed off to junior account managers"],
+  ["Search Coverage", "Google Organic + AI Search (ChatGPT / Perplexity)", "Traditional keyword stuffing only"],
+  ["Contract Terms", "Month-to-month, 100% client ownership", "6-to-12-month lock-in contracts"],
+  ["Success Metric", "Qualified business consultations & signed retainers", "Vanity traffic & empty blog impressions"],
+];
+
 const process = [
   { title: "Understand & Plan", body: ["We review your website, current search performance, competitors, and business priorities.", "From there, we establish the initial strategy and agree on the work that needs attention."] },
   { title: "Implement", body: ["We get to work improving your website, developing content, addressing technical issues, and building relevant authority.", "We manage implementation directly rather than leaving you with a list of recommendations."] },
@@ -221,20 +230,22 @@ export default function SeoServicePage() {
           note: "Results vary depending on the client, competition, and campaign requirements.",
         }}
         afterCases={
-          <section className={`${v.navy} ${v.sec} ${tpl.whoSec}`} data-nav="dark">
-            <div className={`${v.wrap} ${tpl.whoGrid}`}>
-              <span className={tpl.whoLabel}>Who we work with</span>
-              <div>
-                <h2 className={tpl.whoH2}>Specialized in Accounting. Experienced Beyond It.</h2>
-                <p className={tpl.whoLead}>Accounting and professional services are central to our work.</p>
-                <div className={tpl.whoCols}>
-                  <p className={v.p}>We&rsquo;ve developed websites and search strategies for accounting firms in Canada and Australia, alongside established businesses in consulting, construction, and other specialist industries.</p>
-                  <p className={v.p}>Our experience with accounting practices has shaped our understanding of how businesses use search to find and evaluate professional service providers.</p>
+          <section className={`${v.navy} ${v.sec}`} data-nav="dark" aria-labelledby="compare-h">
+            <div className={v.wrap}>
+              <h2 id="compare-h" className={`${v.h2} ${tpl.cmpTitle}`}>Scale SEO vs. a Generalist SEO Agency</h2>
+              <div className={tpl.cmp} role="table" aria-label="Scale SEO compared with a generalist SEO agency">
+                <div className={`${tpl.cmpRow} ${tpl.cmpHead}`} role="row">
+                  <span role="columnheader">Capability</span>
+                  <span role="columnheader" className={tpl.cmpUs}>Scale SEO</span>
+                  <span role="columnheader">Generalist SEO Agency</span>
                 </div>
-                <div className={tpl.whoBtns}>
-                  <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
-                  <Btn href="/industries" tone="line">Explore All Industries</Btn>
-                </div>
+                {COMPARE.map(([cap, us, them]) => (
+                  <div key={cap} className={tpl.cmpRow} role="row">
+                    <span role="rowheader" className={tpl.cmpCap}>{cap}</span>
+                    <span role="cell" className={tpl.cmpUs}><i className={tpl.yes} aria-hidden="true" />{us}</span>
+                    <span role="cell" className={tpl.cmpThem}><i className={tpl.no} aria-hidden="true" />{them}</span>
+                  </div>
+                ))}
               </div>
             </div>
           </section>
