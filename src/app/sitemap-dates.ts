@@ -6,7 +6,7 @@
 export const pageDates: Record<string, string> = {
   "/": "2026-11-30",
   "/services": "2026-11-21",
-  "/services/seo": "2026-11-22",
+  "/services/seo": "2026-12-02",
   "/services/geo": "2026-11-20",
   "/services/web-development": "2026-11-17",
   "/services/google-ads-management": "2026-11-17",

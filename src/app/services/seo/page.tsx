@@ -18,13 +18,12 @@ export const metadata: Metadata = {
 /* === Content ============================================================ */
 
 const included = [
-  { title: "SEO Strategy & Research", icon: "search", body: ["Every campaign starts with understanding your business.", "We research your competitors, identify relevant search opportunities, and develop a strategy around the services and customers you want to reach."] },
-  { title: "Technical SEO", icon: "gear", body: ["A strong website needs to be accessible, organized, and technically sound.", "We address crawling, indexing, website architecture, performance, and technical issues that may affect how search engines access and understand your content."] },
-  { title: "On-Page SEO", icon: "page", body: ["We improve the pages that matter most to your business.", "This includes page content, headings, metadata, internal linking, and website structure, with a focus on matching relevant searches and helping visitors find the right information."] },
-  { title: "Content Strategy & Development", icon: "pen", body: ["Useful content gives people a reason to visit your website and helps demonstrate your expertise.", "We develop and improve service pages, supporting articles, and other relevant resources, working with your team where specialist industry knowledge is required."] },
-  { title: "Local & National SEO", icon: "pin", body: ["Whether your business serves one city or operates across several markets, your search strategy needs to reflect where your customers are.", "We work on relevant local and national search opportunities, including location targeting, business information, and Google Business Profile improvements where applicable."] },
-  { title: "Digital PR & Authority Development", icon: "megaphone", body: ["A strong search presence extends beyond your own website.", "We work on relevant industry outreach, digital PR opportunities, and initiatives that help your business earn recognition and authoritative references.", "Our focus is on legitimate, relevant exposure rather than fixed backlink quotas."] },
-  { title: "AI Search Optimization", icon: "spark", body: ["Search is changing, but clear and trustworthy information remains important.", "We improve content, structured data, and business information to help search engines and AI-powered platforms interpret your business and its services more accurately."] },
+  { title: "SEO Strategy & Research", icon: "search", body: "We map out the exact high-intent terms business owners use when switching accountants, structuring a corporate sale, or hiring a fractional CFO—prioritizing the services with your highest lifetime retainer value." },
+  { title: "Technical SEO", icon: "gear", body: "Accounting firm websites often suffer from bloated templates, slow load speeds, and buried service pages. We clean up your site architecture, fix crawl errors, and structure your code so Google indexes your core practice areas fast." },
+  { title: "On-Page SEO & Content Strategy", icon: "page", body: "We build dedicated, conversion-focused pages for corporate tax, assurance, bookkeeping, and advisory services. Every page is written with accurate Canadian accounting terminology—never generic AI filler that puts your firm’s reputation at risk." },
+  { title: "Local & National SEO", icon: "pin", body: "Whether you want to dominate local search in Calgary, Toronto, or Vancouver, or attract cross-border and national corporate clients, we align your Google Business Profile and location pages with where your best clients operate." },
+  { title: "Digital PR & Authority Development", icon: "megaphone", body: "Trust signals drive rankings in financial niches. We earn credible mentions and authoritative backlinks from Canadian business publications, financial directories, and industry resources—never spammy link farms." },
+  { title: "AI Search Optimization", icon: "spark", body: "Business owners increasingly ask ChatGPT, Perplexity, and Google AI Overviews for accountant recommendations. We structure your entity data and authority signals so AI platforms cite your firm as a trusted choice." },
   { title: "Website Improvements & Reporting", icon: "chart", body: ["SEO often requires changes to the website itself.", "We handle ongoing page development, technical improvements, and content updates as part of your campaign.", "We also monitor rankings, search visibility, organic traffic, and enquiries where tracking is available, using that information to guide the next priorities."] },
 ];
 
@@ -153,8 +152,7 @@ const seoJsonLd = {
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Strategy & Research" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-Page SEO" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Content Strategy & Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-Page SEO & Content Strategy" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local & National SEO" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital PR & Authority Development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Search Optimization" } },
@@ -196,8 +194,8 @@ export default function SeoServicePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seoJsonLd) }} />
       <ServiceTemplate
         crumb="SEO"
-        title="SEO Services for Accounting Firms & Professional Services"
-        heroLead="Comprehensive SEO management for accounting firms and professional businesses across Canada and Australia."
+        title="SEO Services for Accounting Firms in Canada"
+        heroLead="Turn high-intent search demand into corporate tax, bookkeeping, and fractional CFO retainers—without bloated agency packages or long-term contracts."
         heroImage={{ src: "/images/gsc-performance-mockup-3d.webp", alt: "Google Search Console performance data showing clicks and impressions growth" }}
         statementLabel="Monthly SEO"
         statementHeading
