@@ -31,14 +31,6 @@ const geoCases = [
     metric: { to: 500, prefix: "$", suffix: "K" },
     metricLabel: "Revenue from new jobs",
   },
-  {
-    href: "/results/msv-plumbing-services",
-    client: "MSV Plumbing Services",
-    services: "Website Development / SEO / Google Ads",
-    image: "/images/msv-plumbing-cover.webp",
-    metric: { text: "Weekly" },
-    metricLabel: "Bookings from a standing start",
-  },
 ];
 
 export const metadata: Metadata = {
@@ -270,7 +262,7 @@ export default function GeoServicePage() {
           title: "What\u2019s Included in AI Search Optimization?",
           lead: "We improve the website and business information you control, so AI-powered search can better understand what your business does and who it helps.",
           items: included,
-          image: { src: "/images/empire-accountants-cover.webp", alt: "The Empire Accountants team in Brisbane, a Scale SEO client" },
+          image: { src: "/images/calgary-skyline-bw.webp", alt: "Black and white panorama of the downtown Calgary skyline" },
         }}
         feature={<AiPlatforms />}
         cases={{
