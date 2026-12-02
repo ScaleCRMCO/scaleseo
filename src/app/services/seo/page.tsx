@@ -8,9 +8,9 @@ import { Btn } from "../../sections/v3/ui";
 import v from "../../sections/v3/v3.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: "SEO Services Calgary | Accounting & Business SEO | Scale SEO" },
+  title: { absolute: "SEO Services for Accounting Firms in Canada | Scale SEO" },
   description:
-    "Calgary SEO services for accounting firms and established businesses. Technical SEO, content strategy, local SEO and ongoing optimization from Scale SEO.",
+    "Founder-led SEO for Canadian accounting firms, CPA practices, and bookkeepers. Technical fixes, tax-accurate content, and AI search visibility. Month-to-month.",
   alternates: { canonical: "/services/seo" },
 };
 
@@ -88,113 +88,80 @@ const faqs: FaqItem[] = [
    global #website and #organization nodes in layout.tsx. Includes this
    page's BreadcrumbList, so <Breadcrumbs> is rendered with schema={false}.
    The FAQPage schema comes from <ServicesFaq>. === */
+// Supplied schema. The FAQPage node is built from the `faqs` array above so
+// it always matches the visible FAQ (the FAQ section's own schema is off).
 const seoJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
       "@id": "https://scaleseo.co/services/seo#webpage",
-      "url": "https://scaleseo.co/services/seo",
-      "name": "SEO Services Calgary | Accounting & Business SEO | Scale SEO",
-      "description": "Calgary SEO services for accounting firms and established businesses. Technical SEO, content strategy, local SEO and ongoing optimization from Scale SEO.",
-      "isPartOf": {
-        "@id": "https://scaleseo.co/#website"
-      },
-      "about": {
-        "@id": "https://scaleseo.co/services/seo#service"
-      },
-      "mainEntity": {
-        "@id": "https://scaleseo.co/services/seo#service"
-      },
-      "breadcrumb": {
-        "@id": "https://scaleseo.co/services/seo#breadcrumb"
-      },
-      "publisher": {
-        "@id": "https://scaleseo.co/#organization"
-      },
-      "inLanguage": "en-CA"
+      url: "https://scaleseo.co/services/seo",
+      name: "SEO Services for Accounting Firms in Canada | Scale SEO",
+      description: "Comprehensive monthly SEO management for Canadian accounting firms, CPA practices, and bookkeepers. Technical SEO, accounting-accurate content, and AI search visibility.",
+      isPartOf: { "@id": "https://scaleseo.co/#website" },
+      about: { "@id": "https://scaleseo.co/services/seo#service" },
+      mainEntity: { "@id": "https://scaleseo.co/services/seo#service" },
+      breadcrumb: { "@id": "https://scaleseo.co/services/seo#breadcrumb" },
+      publisher: { "@id": "https://scaleseo.co/#organization" },
+      inLanguage: "en-CA",
     },
     {
       "@type": "Service",
       "@id": "https://scaleseo.co/services/seo#service",
-      "name": "Search Engine Optimization Services",
-      "alternateName": "SEO Services",
-      "serviceType": "Search Engine Optimization",
-      "url": "https://scaleseo.co/services/seo",
-      "description": "Comprehensive monthly SEO management combining SEO strategy and research, technical SEO, on-page SEO, content strategy and development, local and national SEO, digital PR and authority development, AI search optimization, website improvements and reporting.",
-      "offers": {
+      name: "SEO Services for Accounting Firms",
+      alternateName: "Accounting Firm SEO Management",
+      serviceType: "Search Engine Optimization",
+      url: "https://scaleseo.co/services/seo",
+      description: "Comprehensive monthly SEO management for Canadian accounting firms combining SEO strategy and research, technical SEO, on-page SEO, accounting-accurate content strategy, local and national SEO, digital PR, AI search optimization, and conversion reporting.",
+      offers: {
         "@type": "Offer",
-        "url": "https://scaleseo.co/pricing",
-        "priceSpecification": {
+        url: "https://scaleseo.co/pricing",
+        priceSpecification: {
           "@type": "UnitPriceSpecification",
-          "minPrice": 4500,
-          "priceCurrency": "CAD",
-          "unitText": "MONTH",
-          "description": "Starting monthly fee, excluding applicable taxes."
+          minPrice: 4500,
+          priceCurrency: "CAD",
+          unitText: "MONTH",
+          description: "Starting monthly fee, excluding applicable taxes.",
         },
-        "seller": { "@id": "https://scaleseo.co/#organization" }
+        seller: { "@id": "https://scaleseo.co/#organization" },
       },
-      "provider": {
-        "@id": "https://scaleseo.co/#organization"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Calgary"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Alberta"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        }
+      provider: { "@id": "https://scaleseo.co/#organization" },
+      areaServed: [
+        { "@type": "City", name: "Calgary" },
+        { "@type": "AdministrativeArea", name: "Alberta" },
+        { "@type": "Country", name: "Canada" },
       ],
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "Professional service and B2B businesses"
-      },
-      "hasOfferCatalog": {
+      audience: { "@type": "BusinessAudience", audienceType: "Canadian accounting firms, CPA practices, tax specialists, and bookkeepers" },
+      hasOfferCatalog: {
         "@type": "OfferCatalog",
-        "name": "SEO Campaign Services",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Strategy & Research" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical SEO" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-Page SEO & Content Strategy" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local & National SEO" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital PR & Authority Development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Search Optimization" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Improvements & Reporting" } }
-        ]
-      }
+        name: "Accounting SEO Campaign Services",
+        itemListElement: included.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title } })),
+      },
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://scaleseo.co/services/seo#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://scaleseo.co/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "https://scaleseo.co/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "SEO Services",
-          "item": "https://scaleseo.co/services/seo"
-        }
-      ]
-    }
-  ]
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://scaleseo.co/" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://scaleseo.co/services" },
+        { "@type": "ListItem", position: 3, name: "SEO Services", item: "https://scaleseo.co/services/seo" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scaleseo.co/services/seo#faq",
+      isPartOf: { "@id": "https://scaleseo.co/services/seo#webpage" },
+      inLanguage: "en-CA",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a.map((x) => x.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")).join(" ") },
+      })),
+    },
+  ],
 };
+
 
 /* === Page — shared service template ==================================== */
 export default function SeoServicePage() {
@@ -297,6 +264,7 @@ export default function SeoServicePage() {
           cta: "View Our Pricing",
         }}
         faqs={faqs}
+        faqSchema={false}
         ctaMark
         cta={{
           title: "Let’s Talk About Your Business.",

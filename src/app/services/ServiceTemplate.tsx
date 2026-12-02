@@ -70,6 +70,7 @@ export type ServiceTemplateProps = {
   fit?: { title: string; label: string; body: ReactNode };
   pricing?: { title: string; price: string; unit: string; from?: string; body: string[]; points: string[]; note?: string; cta?: string };
   faqs?: { q: string; a: string[] }[];
+  faqSchema?: boolean;
   cta: { title: string; lead: ReactNode; secondary?: { href: string; label: string } };
 };
 
@@ -337,7 +338,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </section>
       )}
 
-      {p.faqs && <Faq faqs={p.faqs} />}
+      {p.faqs && <Faq faqs={p.faqs} schema={p.faqSchema ?? true} />}
 
       <section className={`${v.white} ${v.ctaSec}`} style={{ paddingTop: 40 }}>
         <div className={v.wrap}>

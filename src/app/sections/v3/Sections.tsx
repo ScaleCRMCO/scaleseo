@@ -419,11 +419,11 @@ function faqRich(t: string) {
   return out;
 }
 
-export function Faq({ faqs }: { faqs: { q: string; a: string[] }[] }) {
+export function Faq({ faqs, schema = true }: { faqs: { q: string; a: string[] }[]; schema?: boolean }) {
   const jsonLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.map((x) => x.replace(FAQ_LINK, "$1")).join(" ") } })) };
   return (
     <section className={`${s.grey} ${s.sec}`} id="faq" aria-labelledby="faq-h">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />}
       <div className={`${s.wrap} ${s.faq}`}>
         <div>
           <Eyebrow>FAQ</Eyebrow>
