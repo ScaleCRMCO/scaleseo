@@ -54,3 +54,6 @@
 
 .ctaSolo { grid-template-columns: 1fr; max-width: none; }
 .ctaSolo > div { max-width: 760px; }
+
+.heroBody { margin: 28px 0 0; max-width: 720px; }
+.heroBtn { margin-top: 32px; }

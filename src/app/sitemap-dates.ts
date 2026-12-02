@@ -5,7 +5,7 @@
    Blog articles use `updated` / `date` from blog/posts.ts instead. */
 export const pageDates: Record<string, string> = {
   "/": "2026-11-30",
-  "/services": "2026-11-21",
+  "/services": "2026-12-02",
   "/services/seo": "2026-12-02",
   "/services/geo": "2026-11-20",
   "/services/web-development": "2026-12-02",

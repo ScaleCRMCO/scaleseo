@@ -18,66 +18,12 @@ const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 /* === Content ============================================================ */
 
 const services = [
-  {
-    num: "01",
-    title: "Search Engine Optimization",
-    lead: "Build a stronger presence where your customers are searching.",
-    body: [
-      "Our ongoing [SEO services](/services/seo) bring together technical improvements, content strategy, and website optimization to improve organic visibility for relevant searches.",
-      "We establish priorities based on your business, competition, and existing website rather than working through the same monthly checklist for every client.",
-    ],
-    tags: ["Technical SEO", "Content Strategy", "Service-Page SEO", "Local & National Search"],
-    href: "/services/seo",
-    cta: "Explore SEO Services",
-  },
-  {
-    num: "02",
-    title: "AI Search Optimization",
-    lead: "Make your business easier to understand and discover.",
-    body: [
-      "Our [AI search optimization services](/services/geo) focus on improving the information available about your business across its website and relevant online sources.",
-      "We strengthen content, structured information, and website clarity to support visibility across traditional search engines and AI-powered search experiences.",
-    ],
-    tags: ["Content Improvements", "Structured Data", "Business Information"],
-    href: "/services/geo",
-    cta: "Explore AI Search Optimization",
-  },
-  {
-    num: "03",
-    title: "Website Development",
-    lead: "Websites built with purpose.",
-    body: [
-      "We [design, develop, and improve websites](/services/web-development) that clearly explain what a business does, make important services easy to find, and provide a strong foundation for search.",
-      "Whether we’re developing a new website or improving an established one, we consider usability, technical performance, and the ability to grow over time.",
-    ],
-    tags: ["Website Design", "Development", "Service-Page Architecture", "Technical Foundations"],
-    href: "/services/web-development",
-    cta: "Explore Website Development",
-  },
-  {
-    num: "04",
-    title: "Google Ads Management",
-    lead: "Reach prospective clients when they’re ready to act.",
-    body: [
-      "Our [Google Ads management](/services/google-ads-management) focuses on commercially relevant searches, well-structured campaigns, and measurable enquiries.",
-      "We typically use paid search to complement an organic strategy, helping businesses reach prospective clients while longer-term search visibility develops.",
-    ],
-    tags: ["Search Campaigns", "Keyword Targeting", "Conversion Tracking", "Ongoing Optimization"],
-    href: "/services/google-ads-management",
-    cta: "Explore Google Ads Management",
-  },
-  {
-    num: "05",
-    title: "SEO Audits & Consulting",
-    lead: "Understand what needs attention before deciding what comes next.",
-    body: [
-      "Our [SEO audits](/services/seo-audits) examine a website’s technical foundations, indexing, content, and search performance to identify problems and opportunities.",
-      "Each audit provides clear findings and prioritized recommendations, without unnecessary complexity or a requirement to commit to an ongoing campaign.",
-    ],
-    tags: ["Crawling & Indexing", "Website Architecture", "Content Review", "Technical Analysis"],
-    href: "/services/seo-audits",
-    cta: "Explore SEO Audits",
-  },
+  { num: "01", title: "Search Engine Optimization (SEO)", lead: "Build lasting visibility for your highest-margin services.", body: ["Our ongoing SEO management combines technical fixes, tax-accurate content strategy, and authority building to help your firm win corporate tax, bookkeeping, and fractional CFO retainers."], tags: ["Technical SEO", "Service-Page Strategy", "Digital PR & Authority", "Conversion Reporting"], href: "/services/seo", cta: "Explore SEO Services" },
+  { num: "02", title: "AI Search Optimization", lead: "Get recommended inside ChatGPT, Perplexity, and Google AI Overviews.", body: ["Business owners increasingly ask AI platforms for accountant recommendations. We structure your website’s entity data, schema, and authority signals so AI search tools cite your firm as a trusted choice."], tags: ["Entity & Schema Markup", "AI Citation Strategy", "Authority Signals"], href: "/services/geo", cta: "Explore AI Search Optimization" },
+  { num: "03", title: "Website Design & Development", lead: "Fast, authoritative websites built to convert.", body: ["We design and build custom websites tailored for Canadian accounting firms. Whether you need a complete site rebuild or new practice-area pages, every build pairs clean UX with technical SEO from day one."], tags: ["Custom UX & Design", "Practice Area Architecture", "Core Web Vitals", "Webflow & Custom Builds"], href: "/services/web-development", cta: "Explore Website Development" },
+  { num: "04", title: "Google Ads Management", lead: "Capture immediate search demand while organic rankings build.", body: ["We manage tightly targeted Google Search campaigns focused on commercial accounting, corporate tax, and advisory queries—tracked directly to qualified consultations rather than wasted clicks."], tags: ["Commercial Search Campaigns", "High-Intent Keywords", "Lead Attribution", "Ongoing Optimization"], href: "/services/google-ads-management", cta: "Explore Google Ads Management" },
+  { num: "05", title: "SEO Audits & Consulting", lead: "A clear technical and commercial roadmap before you commit.", body: ["Our standalone audits uncover crawl bottlenecks, buried service pages, and competitor keyword gaps. You receive a prioritized action plan with zero obligation to sign onto a monthly retainer."], tags: ["Crawling & Indexing", "Site Architecture", "Content & Competitor Gaps", "Technical Roadmap"], href: "/services/seo-audits", cta: "Explore SEO Audits" },
+  { num: "06", title: "National SEO", lead: "Win commercial retainers across major Canadian markets.", body: ["For firms serving remote or multi-city clients across Toronto, Vancouver, Calgary, and beyond, we build scalable location and specialty architectures designed to compete nationally."], tags: ["Multi-City Architecture", "National Commercial Terms", "Scalable Content Hubs"], href: "/services/national-seo", cta: "Explore National SEO Services" },
 ];
 
 const results = [
@@ -209,7 +155,7 @@ const servicesJsonLd = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "Web Development",
+          name: "Website Design & Development",
           url: "https://scaleseo.co/services/web-development",
         },
         {
@@ -270,17 +216,13 @@ export default function ServicesPage() {
           <div className={styles.labelled}>
             <span className={styles.sideLabel}>Our services</span>
             <div>
-              <h1 className={styles.h1}>SEO &amp; Digital Marketing Services in Calgary</h1>
-              <p className={styles.lead}>Practical search strategies, better websites, and the work needed to put them into practice.</p>
-              <div className={styles.cols2}>
-                <p className={v.p}>Scale SEO is an independent Calgary consultancy providing SEO, website development, AI search optimization, and Google Ads for accounting firms and established professional service businesses across Canada and Australia.</p>
-                <p className={v.p}>Our services can work independently or together, depending on your website, market, and business priorities.</p>
-              </div>
+              <h1 className={styles.h1}>SEO &amp; Digital Marketing Services for Accounting Firms</h1>
+              <p className={styles.lead}>Practical search strategies, conversion-focused websites, and senior-level execution built for Canadian CPA practices, tax firms, and bookkeepers.</p>
+              <p className={`${v.p} ${styles.heroBody}`}>Scale SEO is an independent search consultancy based in Calgary, Alberta. We help accounting practices across Canada capture high-intent search demand&mdash;whether you need comprehensive monthly SEO, a custom website rebuild, AI search visibility, or targeted Google Ads.</p>
               <ul className={styles.quick}>
                 {services.map((x) => <li key={x.href}><Link href={x.href}>/ {x.title}</Link></li>)}
-                <li><Link href="/services/national-seo">/ National SEO</Link></li>
               </ul>
-              <a href="#services" className={v.textLink}>Explore Our Services ↓</a>
+              <div className={styles.heroBtn}><Btn href={BOOKING_URL} external>Book a Strategy Call</Btn></div>
             </div>
           </div>
         </div>
@@ -307,14 +249,6 @@ export default function ServicesPage() {
               </li>
             ))}
           </ol>
-          <div className={styles.national}>
-            <div>
-              <h3 className={v.h3}>National SEO</h3>
-              <p className={styles.rowLead}>Reach customers beyond your local market.</p>
-              <p className={v.p}>For businesses serving clients across multiple cities or throughout Canada, our <Link href="/services/national-seo" className={styles.inlineLink}>national SEO services</Link> focus on broader search opportunities, specialized content, and website structures suited to larger markets.</p>
-            </div>
-            <Btn href="/services/national-seo" tone="navy">Explore National SEO Services</Btn>
-          </div>
         </div>
       </section>
 
@@ -322,11 +256,11 @@ export default function ServicesPage() {
         <div className={`${v.wrap} ${styles.labelled}`}>
           <span className={styles.sideLabel}>Who we work with</span>
           <div>
-            <h2 className={styles.statement}>Specialized in Accounting. Experienced Beyond It.</h2>
-            <p className={`${v.lead} ${styles.navyLead}`}>Accounting and professional services are at the centre of our work.</p>
+            <h2 className={styles.statement}>Specialized in Accounting. Built for Growth.</h2>
+            <p className={`${v.lead} ${styles.navyLead}`}>Accounting and financial advisory practices are at the centre of our work.</p>
             <div className={styles.cols2Dark}>
-              <p className={v.p}>We&rsquo;ve developed search strategies and websites for accounting firms in Canada and Australia, alongside businesses in consulting, construction, and other specialist industries.</p>
-              <p className={v.p}>While the markets differ, our starting point remains the same: understand the business, identify where search can make a difference, and carry out the work properly.</p>
+              <p className={v.p}>We partner primarily with Canadian CPA firms, tax specialists, bookkeepers, and fractional CFOs&mdash;understanding how business owners search for, compare, and select financial partners.</p>
+              <p className={v.p}>While accounting is our core specialty, we also take on select engagements with established B2B professional service firms where our search experience fits.</p>
             </div>
             <Btn href="/industries" tone="light">Explore Our Industries</Btn>
           </div>
