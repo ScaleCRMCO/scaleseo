@@ -202,3 +202,7 @@
   .cmpHead { display: none; }
   .cmpRow { grid-template-columns: 1fr; gap: 10px; }
 }
+
+.fitList { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.fitList li { position: relative; padding-left: 22px; }
+.fitList li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; background: #0099FF; }

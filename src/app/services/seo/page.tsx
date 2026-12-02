@@ -273,12 +273,17 @@ export default function SeoServicePage() {
           </section>
         }
         fit={{
-          title: "Is Ongoing SEO Right for Your Business?",
-          label: "Our monthly engagements are designed for established businesses looking to build a stronger, long-term presence in organic search.",
+          title: "Is Monthly SEO Right for Your Firm?",
+          label: "Our ongoing engagements are built for established Canadian accounting firms, CPA practices, and tax specialists ready to build a predictable inbound pipeline.",
           body: (
             <>
-              <p>We work best with businesses that have clear services, defined growth objectives, and a willingness to invest in their website.</p>
-              <p>If you only need a one-time assessment, we also provide <Link href="/services/seo-audits">standalone SEO audits</Link>.</p>
+              <p>We work best with practices that:</p>
+              <ul className={tpl.fitList}>
+                <li>Offer high-value recurring services (such as corporate tax, bookkeeping, or advisory)</li>
+                <li>Have the partner capacity to take on new commercial retainers</li>
+                <li>View their website as a long-term client acquisition asset rather than an online brochure</li>
+              </ul>
+              <p>If you only need a one-time technical assessment before committing to a monthly retainer, we also offer standalone <Link href="/services/seo-audits">SEO Audits</Link>.</p>
             </>
           ),
         }}
