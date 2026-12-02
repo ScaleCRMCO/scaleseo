@@ -8,10 +8,11 @@ import { Btn } from "../sections/v3/ui";
 import { Faq } from "../sections/v3/Sections";
 import styles from "./page.module.css";
 
-const DESC = "Founder-led SEO from $4,500 CAD/month and website development from $6,000 CAD. Individually scoped engagements for accounting firms and professional services.";
+const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";
+const DESC = "Transparent monthly SEO starting at $4,500 CAD and custom accounting websites from $6,000 CAD. Month-to-month terms, founder-led execution, and zero lock-ins.";
 
 export const metadata: Metadata = {
-  title: { absolute: "SEO & Website Development Pricing | Scale SEO" },
+  title: { absolute: TITLE },
   description:
     DESC,
   alternates: { canonical: "/pricing" },
@@ -27,21 +28,20 @@ const plans = [
     unit: "CAD / month",
     tagline: "",
     body: [
-      "We work closely with a select number of businesses, managing everything from strategy and technical SEO to content, website improvements, and authority development.",
-      "Every engagement includes our complete SEO service. The priorities and level of work in each area are tailored to your website, competitive market, and business goals.",
+      "We partner with a select roster of Canadian accounting firms, handling everything from technical fixes and tax-accurate content to authority building and AI search visibility.",
+      "Every retainer includes our complete SEO service, with monthly hours allocated to the exact pages and practice areas that drive your highest-margin retainers.",
     ],
     listLabel: "What’s included in every engagement:",
     includes: [
-      "SEO strategy, keyword research, and competitor analysis",
-      "Technical SEO and ongoing website improvements",
-      "Service-page development and content strategy",
-      "Local and national search optimization",
-      "Digital PR and relevant authority development",
-      "AI search optimization",
-      "Performance monitoring and reporting",
-      "Biweekly strategy calls and direct communication",
+      "Commercial keyword research & competitor gap analysis",
+      "Technical SEO audits, crawl fixes & site speed optimization",
+      "Dedicated service pages for tax, assurance, bookkeeping & advisory",
+      "Local & national Canadian search targeting",
+      "Digital PR & authoritative financial backlink outreach",
+      "AI search optimization (ChatGPT, Perplexity & Google AI Overviews)",
+      "Conversion tracking, lead attribution & biweekly strategy calls",
     ],
-    notes: ["Our ongoing SEO engagements operate month-to-month, without long-term lock-in contracts."],
+    notes: ["Month-to-month agreements with zero long-term lock-ins. You own 100% of your website, content, and analytics from day one."],
     href: "/services/seo",
     cta: "Explore Our SEO Services",
     featured: true,
@@ -51,15 +51,14 @@ const plans = [
     name: "Website Design & Development",
     price: "$6,000",
     unit: "CAD / project",
-    tagline: "Websites built around the businesses behind them.",
+    tagline: "Websites built to turn visitors into signed retainers.",
     body: [
-      "We design and develop websites for accounting firms and established professional service businesses, with a focus on clear content, practical design, and strong technical foundations.",
-      "Projects range from improving existing websites to complete redevelopment, depending on what’s required.",
-      "Every website is individually scoped, with design, functionality, content requirements, and technical implementation agreed upon before work begins.",
+      "We design and build fast, modern websites exclusively structured for accounting firms and financial advisory practices.",
+      "Whether your firm needs a complete site rebuild or high-converting service page architecture, every project is custom-scoped around clean UX, mobile speed, and strict CRA/compliance accuracy.",
     ],
     listLabel: "",
     includes: [] as string[],
-    notes: ["Ongoing website improvements may be included in an SEO engagement. Major redevelopment projects are quoted separately."],
+    notes: ["Routine page updates are included in monthly SEO retainers. Full-scale redesigns are scoped and quoted upfront."],
     href: "/services/web-development",
     cta: "Explore Website Development",
     featured: false,
@@ -67,9 +66,9 @@ const plans = [
 ];
 
 const factors = [
-  { title: "Your Market", body: "The services you’re targeting, the clients you want to attract, and the competition you’re facing." },
-  { title: "Your Website", body: "Its current performance, technical condition, content, and the improvements needed to support your goals." },
-  { title: "The Work Required", body: "The level of ongoing research, implementation, content development, and authority building needed to make meaningful progress." },
+  { title: "Your Target Market", body: "Whether you are competing for local business clients in a single city like Calgary or scaling nationally across Toronto, Vancouver, and Montreal." },
+  { title: "Your Current Website", body: "Your domain’s existing authority, technical debt, site speed, and how many core service pages need to be built from scratch." },
+  { title: "Growth Pace & Scope", body: "How aggressively you want to capture market share across corporate tax, bookkeeping, or fractional CFO searches—and whether you need standalone SEO or a full website rebuild first." },
 ];
 
 const faqs: FaqItem[] = [
@@ -103,7 +102,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://scaleseo.co/pricing#webpage",
       url: "https://scaleseo.co/pricing",
-      name: "SEO & Website Development Pricing | Scale SEO",
+      name: TITLE,
       description: DESC,
       isPartOf: { "@id": "https://scaleseo.co/#website" },
       about: { "@id": "https://scaleseo.co/#organization" },
@@ -116,13 +115,13 @@ const jsonLd = {
       "@type": "OfferCatalog",
       "@id": "https://scaleseo.co/pricing#offers",
       name: "Scale SEO Services & Starting Prices",
-      description: "SEO and website development for accounting firms and professional service businesses.",
+      description: "Founder-led SEO management and custom website development for Canadian CPA practices, tax firms, and bookkeepers.",
       itemListElement: [
       {
         "@type": "Offer",
         name: "Monthly SEO Management",
         url: "https://scaleseo.co/services/seo",
-        description: "Ongoing, individually scoped SEO management starting at $4,500 CAD per month, plus applicable taxes.",
+        description: "Month-to-month SEO management for Canadian accounting firms starting at $4,500 CAD per month, plus applicable taxes. Includes technical SEO, tax-accurate content, authority building, AI search optimization, and biweekly strategy calls.",
         priceSpecification: { "@type": "PriceSpecification", minPrice: 4500, priceCurrency: "CAD", description: "Starting monthly fee, excluding applicable taxes." },
         seller: { "@id": "https://scaleseo.co/#organization" },
         itemOffered: { "@type": "Service", name: "Monthly SEO Management", url: "https://scaleseo.co/services/seo", provider: { "@id": "https://scaleseo.co/#organization" } },
@@ -131,7 +130,7 @@ const jsonLd = {
         "@type": "Offer",
         name: "Website Design & Development",
         url: "https://scaleseo.co/services/web-development",
-        description: "Individually scoped website design and development starting at $6,000 CAD per project, plus applicable taxes.",
+        description: "Custom website design and development for accounting firms starting at $6,000 CAD per project, plus applicable taxes. Full-scale redesigns are scoped and quoted upfront.",
         priceSpecification: { "@type": "PriceSpecification", minPrice: 6000, priceCurrency: "CAD", description: "Starting project fee, excluding applicable taxes." },
         seller: { "@id": "https://scaleseo.co/#organization" },
         itemOffered: { "@type": "Service", name: "Website Design & Development", url: "https://scaleseo.co/services/web-development", provider: { "@id": "https://scaleseo.co/#organization" } },
@@ -173,10 +172,10 @@ export default function PricingPage() {
           <div className={styles.crumbs}>
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Pricing" }]} schema={false} />
           </div>
-          <h1 className={styles.h1}>SEO &amp; Website Development Pricing</h1>
-          <p className={styles.heroP}>Scale SEO provides founder-led SEO and website development for accounting firms and professional service businesses across Canada and Australia.</p>
-          <p className={styles.heroP}>Every engagement is individually scoped around your website, competitive market, and business priorities. We agree on the work and investment before getting started.</p>
-          <div className={styles.heroBtn}><Btn href="/services" tone="blue">Explore Our Services</Btn></div>
+          <h1 className={styles.h1}>SEO &amp; Website Development Pricing for Accounting Firms</h1>
+          <p className={styles.heroP}>Transparent, founder-led search management and custom web development for Canadian CPA practices, tax firms, and bookkeepers.</p>
+          <p className={styles.heroP}>Every engagement is scoped around your firm&rsquo;s practice areas, local market competition, and revenue targets&mdash;with clear deliverables agreed upon before we start.</p>
+          <div className={styles.heroBtn}><Btn href={BOOKING_URL} external tone="blue">Book a Strategy Call</Btn></div>
           <div className={styles.badges}>
             <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" aria-label="Scale SEO — Semrush Certified Agency Partner">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -212,7 +211,7 @@ export default function PricingPage() {
 
       <section className={`${v.white} ${styles.plansSec}`} id="plans">
         <div className={v.wrap}>
-          <p className={styles.plansNote}>All starting prices are in Canadian dollars (CAD), excluding applicable taxes. Australian engagements are quoted separately in AUD.</p>
+          <p className={styles.plansNote}>All starting rates are listed in Canadian dollars (CAD), excluding applicable taxes. One new corporate tax or fractional CFO retainer typically covers the cost of a full campaign.</p>
           {plans.map((p, i) => (
             <article key={p.id} id={p.id} className={`${styles.row} ${i % 2 ? styles.flip : ""}`}>
               <div className={styles.text}>
@@ -242,7 +241,7 @@ export default function PricingPage() {
         <div className={`${v.wrap} ${styles.labelled}`}>
           <div>
             <h2 className={v.h2}>What Determines Your Investment?</h2>
-            <p className={`${v.p} ${styles.asideP}`}>No two businesses start from the same position. We consider three things when preparing a proposal.</p>
+            <p className={`${v.p} ${styles.asideP}`}>No two accounting practices start from the same baseline. We evaluate three factors when scoping your proposal:</p>
           </div>
           <div>
             <ol className={styles.factors}>
@@ -254,10 +253,6 @@ export default function PricingPage() {
                 </li>
               ))}
             </ol>
-            <div className={styles.factorsEnd}>
-              <p className={v.p}>Some businesses require a comprehensive campaign. Others need a smaller, more focused engagement.</p>
-              <p className={v.p}>We&rsquo;ll recommend the scope that makes sense rather than selling work you don&rsquo;t need.</p>
-            </div>
           </div>
         </div>
       </section>
@@ -268,18 +263,16 @@ export default function PricingPage() {
             <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder of Scale SEO" width={985} height={900} sizes="(max-width: 900px) 100vw, 480px" />
           </div>
           <div>
-            <h2 className={styles.personalH2}>A More Personal Way to Work.</h2>
+            <h2 className={styles.personalH2}>Founder-Led Execution. Zero Junior Handoffs.</h2>
             <div className={styles.personalCols}>
               <div className={styles.personal}>
-                <p className={styles.personalLead}>When you work with Scale SEO, you&rsquo;re not passed between account managers.</p>
-                <p className={v.p}>You&rsquo;ll work directly with founder <Link href="/corbin-jensen" className={v.inlineLink}>Corbin Jensen</Link>, who remains involved in your strategy, implementation, and ongoing performance reviews.</p>
+                <p className={styles.personalLead}>When you invest with Scale SEO, you never get passed off to a junior account manager.</p>
               </div>
               <div className={styles.personal}>
-                <p className={v.p}>We keep our client roster selective so we can give each engagement the attention it deserves.</p>
-                <p className={v.p}>That means regular strategy conversations, direct answers to your questions, and someone who understands your business beyond its website.</p>
+                <p className={v.p}>Founder <Link href="/corbin-jensen" className={v.inlineLink}>Corbin Jensen</Link> personally leads your strategy, technical implementation, content architecture, and biweekly performance reviews. We cap our active client roster so every firm gets senior-level focus.</p>
               </div>
             </div>
-            <p className={styles.personalEnd}>One point of contact. Clear priorities. Work that gets done.</p>
+            <p className={styles.personalEnd}>One dedicated strategist. Clear priorities. Measurable ROI.</p>
           </div>
         </div>
       </section>
