@@ -309,10 +309,10 @@ export function Industries() {
 
 /* 8. Process — first-year timeline: phase cards with a filling progress bar */
 const steps = [
-  { name: "Understanding & Building", time: "Months 1–2", body: "We review your firm, website, competitors, and target clients. From there, we prioritize technical fixes, service pages, content, and search opportunities." },
-  { name: "Early Progress", time: "Months 3–6", body: "As improvements are discovered and indexed, search visibility may begin to grow. We review performance, refine pages, and build on what’s working." },
-  { name: "Building Momentum", time: "Months 6–12", body: "With a stronger foundation, we focus on expanding relevant visibility, improving enquiries, and developing lasting search performance." },
-  { name: "Long-Term Growth", time: "12 Months & Beyond", body: "We continue adapting to your market, improving important pages, and finding opportunities to attract more of the clients your firm wants." },
+  { name: "Foundation & Commercial Setup", time: "Months 1–2", body: "We audit your site, fix technical blockers, and set up clean lead tracking. Core service pages for corporate tax, bookkeeping, and advisory are restructured around how business owners actually search." },
+  { name: "Early Traction & Indexing", time: "Months 3–6", body: "Your rebuilt service pages and supporting content get indexed and climb for local and niche queries. Initial search impressions turn into early inbound consultations while we refine underperforming pages." },
+  { name: "Pipeline Growth & ROI", time: "Months 6–12", body: "Rankings solidify for high-intent commercial terms. Stronger search visibility and conversion improvements translate into a predictable flow of qualified business enquiries and signed retainers." },
+  { name: "Market Authority & Scale", time: "12 Months & Beyond", body: "Your firm holds top positions across Google and AI search platforms for your highest-margin services. Acquisition costs drop as your organic presence compounds into a long-term competitive moat." },
 ];
 
 export function Process() {
@@ -341,7 +341,7 @@ export function Process() {
             </li>
           ))}
         </ol>
-        <p className={s.yrNote}>Timelines are illustrative, not guaranteed. Results depend on your starting point, competition, and the work required.</p>
+        <p className={s.yrNote}>Timelines reflect typical B2B accounting engagements. Actual pace depends on your starting domain authority, local market competition, and service scope.</p>
       </div>
     </section>
   );
