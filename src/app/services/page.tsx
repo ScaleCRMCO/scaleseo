@@ -67,17 +67,15 @@ const faqs: FaqItem[] = [
     ],
   },
   {
-    q: "Do you work with businesses outside Calgary?",
+    q: "Do you work with accounting firms outside Calgary?",
     a: [
-      "Yes. Scale SEO is based in Calgary and works with businesses across Canada and Australia.",
-      "We manage projects remotely and tailor our work to the client’s location, competitive market, and business objectives.",
+      "Yes. Scale SEO is headquartered in Calgary, Alberta, and works remotely with CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners.",
     ],
   },
   {
     q: "Do you work exclusively with accounting firms?",
     a: [
-      "No. Accounting is our primary specialization, but we also work with selected professional and established service businesses where our experience is relevant.",
-      "[Explore Our Industries](/industries)",
+      "Accounting and financial advisory firms are our primary specialization. While most of our clients are CPA practices, tax firms, and bookkeepers, we occasionally partner with select B2B professional service firms where our technical search expertise is a strong fit.",
     ],
   },
   {
