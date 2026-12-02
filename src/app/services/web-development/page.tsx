@@ -40,93 +40,86 @@ const faqs: FaqItem[] = [
   { q: "Do you work with accounting firms outside Calgary?", a: ["Yes. While Scale SEO is headquartered in Calgary, Alberta, we design and build websites remotely for CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners."] },
 ];
 
+// Supplied schema. The FAQPage node is built from the `faqs` array above so
+// it always matches the visible FAQ (the FAQ section's own schema is off).
+const PAGE = "https://scaleseo.co/services/web-development";
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://scaleseo.co/services/web-development#webpage",
-      "url": "https://scaleseo.co/services/web-development",
-      "name": "Website Design & Development for Accounting Firms | Scale SEO",
-      "description": "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
-      "isPartOf": {
-        "@id": "https://scaleseo.co/#website"
-      },
-      "about": {
-        "@id": "https://scaleseo.co/services/web-development#service"
-      },
-      "mainEntity": {
-        "@id": "https://scaleseo.co/services/web-development#service"
-      },
-      "publisher": {
-        "@id": "https://scaleseo.co/#organization"
-      },
-      "breadcrumb": {
-        "@id": "https://scaleseo.co/services/web-development#breadcrumb"
-      },
-      "inLanguage": "en-CA"
+      "@id": `${PAGE}#webpage`,
+      url: PAGE,
+      name: "Website Design & Development for Accounting Firms | Scale SEO",
+      description: "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
+      isPartOf: { "@id": "https://scaleseo.co/#website" },
+      about: { "@id": `${PAGE}#service` },
+      mainEntity: { "@id": `${PAGE}#service` },
+      publisher: { "@id": "https://scaleseo.co/#organization" },
+      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
+      inLanguage: "en-CA",
     },
     {
       "@type": "Service",
-      "@id": "https://scaleseo.co/services/web-development#service",
-      "name": "Website Design & Development for Accounting Firms",
-      "serviceType": "Website Design and Development",
-      "url": "https://scaleseo.co/services/web-development",
-      "description": "Custom website design, development, redesigns, and expansion for Canadian accounting firms, CPA practices, tax firms, and bookkeepers. Includes practice area and service page architecture, technical SEO foundations, structured data, flexible CMS builds (including Webflow), and conversion-focused lead capture.",
-      "mainEntityOfPage": {
-        "@id": "https://scaleseo.co/services/web-development#webpage"
-      },
-      "provider": {
-        "@id": "https://scaleseo.co/#organization"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Calgary",
-          "containedInPlace": {
-            "@type": "AdministrativeArea",
-            "name": "Alberta"
-          }
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        }
+      "@id": `${PAGE}#service`,
+      name: "Website Design & Development for Accounting Firms",
+      serviceType: "Website Design and Development",
+      url: PAGE,
+      description: "Custom website design, development, redesigns, and expansion for Canadian accounting firms, CPA practices, tax firms, and bookkeepers. Includes practice area and service page architecture, technical SEO foundations, structured data, flexible CMS builds (including Webflow), and conversion-focused lead capture.",
+      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
+      provider: { "@id": "https://scaleseo.co/#organization" },
+      areaServed: [
+        { "@type": "City", name: "Calgary" },
+        { "@type": "AdministrativeArea", name: "Alberta" },
+        { "@type": "Country", name: "Canada" },
       ],
-      "offers": {
-        "@type": "AggregateOffer",
-        "lowPrice": "6000",
-        "priceCurrency": "CAD",
-        "offerCount": 1,
-        "description": "Custom website development projects start from $6,000 CAD plus GST. Final pricing depends on project scope and requirements."
-      }
+      audience: { "@type": "BusinessAudience", audienceType: "Canadian accounting firms, CPA practices, tax specialists, and bookkeepers" },
+      offers: {
+        "@type": "Offer",
+        url: "https://scaleseo.co/pricing",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          minPrice: 6000,
+          priceCurrency: "CAD",
+          description: "Custom website development projects start from $6,000 CAD plus applicable GST. Final pricing depends on project scope and requirements.",
+        },
+        seller: { "@id": "https://scaleseo.co/#organization" },
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Accounting Website Development Services",
+        itemListElement: [
+          "Custom Website Design & User Experience",
+          "Practice Area & Service Page Architecture",
+          "Technical SEO & Core Web Vitals Foundations",
+          "Flexible CMS & Ongoing Website Expansion",
+          "Conversion-Focused Lead Capture",
+        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+      },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://scaleseo.co/services/web-development#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://scaleseo.co/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "https://scaleseo.co/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Web Development",
-          "item": "https://scaleseo.co/services/web-development"
-        }
-      ]
-    }
-  ]
+      "@id": `${PAGE}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://scaleseo.co/" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://scaleseo.co/services" },
+        { "@type": "ListItem", position: 3, name: "Web Development", item: PAGE },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${PAGE}#faq`,
+      isPartOf: { "@id": `${PAGE}#webpage` },
+      inLanguage: "en-CA",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a.map((x) => x.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")).join(" ") },
+      })),
+    },
+  ],
 };
+
 
 export default function WebDevelopmentPage() {
   return (
@@ -192,6 +185,7 @@ export default function WebDevelopmentPage() {
           cta: "View Website & SEO Pricing",
         }}
         faqs={faqs}
+        faqSchema={false}
         cta={{ title: "Build a Better Website", lead: "Whether you\u2019re planning a new website or looking to improve an existing one, we\u2019ll help you identify the right approach for your business. Tell us about your project, and we\u2019ll discuss the next steps." }}
       />
     </main>
