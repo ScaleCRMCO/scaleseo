@@ -77,12 +77,7 @@ const jsonLd = {
       offers: {
         "@type": "Offer",
         url: "https://scaleseo.co/pricing",
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          minPrice: 6000,
-          priceCurrency: "CAD",
-          description: "Custom website development projects start from $6,000 CAD plus applicable GST. Final pricing depends on project scope and requirements.",
-        },
+        description: "Custom quote. Standalone website projects and major redevelopments are scoped and quoted separately based on project requirements. Routine website improvements can be included in monthly SEO management.",
         seller: { "@id": "https://scaleseo.co/#organization" },
       },
       hasOfferCatalog: {
@@ -175,8 +170,9 @@ export default function WebDevelopmentPage() {
         process={{ title: "Our Website Development Process", lead: "From planning to launch and beyond, each stage builds on the one before it.", items: steps }}
         pricing={{
           title: "Website Development Pricing",
-          price: "$6,000 CAD",
-          unit: "+ applicable GST",
+          from: "Pricing",
+          price: "Custom Quote",
+          unit: "Scoped per project",
           body: [
             "Website projects are quoted individually based on design requirements, page count, functionality, and technical complexity.",
             "We provide a clear scope before development begins. Hosting, ongoing maintenance, and monthly SEO services are available separately.",

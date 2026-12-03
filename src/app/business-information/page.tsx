@@ -40,13 +40,13 @@ const services = [
   {
     name: "SEO Services",
     href: "/services/seo",
-    price: "From $3,800 + GST per month",
+    price: "From $3,000 + GST per month",
     desc: "Ongoing SEO campaigns covering technical SEO, on-page optimization, content, local SEO, internal linking, website improvements, and reporting.",
   },
   {
     name: "National SEO",
     href: "/services/national-seo",
-    price: "From $3,800 + GST per month",
+    price: "From $3,000 + GST per month",
     desc: "SEO for businesses serving customers across Canada or another country rather than one city, including national keyword and competitor research, technical SEO, service page optimization, content strategy, website structure, and reporting.",
   },
   {
@@ -58,7 +58,7 @@ const services = [
   {
     name: "Web Development & Website Design",
     href: "/services/web-development",
-    price: "From $6,000 + GST (one-time project fee)",
+    price: "Custom quote (scoped per project)",
     desc: "New websites, redesigns, and improvements to existing sites, built with responsive layouts and SEO foundations. Platforms include Webflow, custom-coded Next.js sites, and existing platforms such as WordPress.",
   },
   {

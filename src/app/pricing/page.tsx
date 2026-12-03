@@ -9,7 +9,7 @@ import { Faq } from "../sections/v3/Sections";
 import styles from "./page.module.css";
 
 const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";
-const DESC = "Transparent monthly SEO starting at $3,800 CAD and custom accounting websites from $6,000 CAD. Month-to-month terms, founder-led execution, and zero lock-ins.";
+const DESC = "Transparent monthly SEO starting at $3,000 CAD, plus custom-quoted accounting websites. Month-to-month terms, founder-led execution, and zero lock-ins.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -24,7 +24,7 @@ const plans = [
   {
     id: "monthly-seo",
     name: "Monthly SEO Management",
-    price: "$3,800",
+    price: "$3,000",
     unit: "CAD / month",
     tagline: "",
     body: [
@@ -49,8 +49,8 @@ const plans = [
   {
     id: "website",
     name: "Website Design & Development",
-    price: "$6,000",
-    unit: "CAD / project",
+    price: "Custom Quote",
+    unit: "",
     tagline: "Websites built to turn visitors into signed retainers.",
     body: [
       "We design and build fast, modern websites exclusively structured for accounting firms and financial advisory practices.",
@@ -73,7 +73,7 @@ const factors = [
 
 const faqs: FaqItem[] = [
   { q: "How much does monthly SEO cost?", a: [
-    "Our comprehensive monthly SEO engagements generally start at $3,800 CAD, plus applicable taxes.",
+    "Our comprehensive monthly SEO engagements generally start at $3,000 CAD, plus applicable taxes.",
     "Final pricing depends on your website, competition, and the work required. Smaller, focused engagements may be quoted below this amount when a full campaign isn’t necessary.",
   ] },
   { q: "What is included in a monthly SEO engagement?", a: [
@@ -120,8 +120,8 @@ const jsonLd = {
         "@type": "Offer",
         name: "Monthly SEO Management",
         url: "https://scaleseo.co/services/seo",
-        description: "Month-to-month SEO management for Canadian accounting firms starting at $3,800 CAD per month, plus applicable taxes. Includes technical SEO, tax-accurate content, authority building, AI search optimization, and biweekly strategy calls.",
-        priceSpecification: { "@type": "PriceSpecification", minPrice: 3800, priceCurrency: "CAD", description: "Starting monthly fee, excluding applicable taxes." },
+        description: "Month-to-month SEO management for Canadian accounting firms starting at $3,000 CAD per month, plus applicable taxes. Includes technical SEO, tax-accurate content, authority building, AI search optimization, and biweekly strategy calls.",
+        priceSpecification: { "@type": "PriceSpecification", minPrice: 3000, priceCurrency: "CAD", description: "Starting monthly fee, excluding applicable taxes." },
         seller: { "@id": "https://scaleseo.co/#organization" },
         itemOffered: { "@type": "Service", name: "Monthly SEO Management", url: "https://scaleseo.co/services/seo", provider: { "@id": "https://scaleseo.co/#organization" } },
       },
@@ -129,8 +129,7 @@ const jsonLd = {
         "@type": "Offer",
         name: "Website Design & Development",
         url: "https://scaleseo.co/services/web-development",
-        description: "Custom website design and development for accounting firms starting at $6,000 CAD per project, plus applicable taxes. Full-scale redesigns are scoped and quoted upfront.",
-        priceSpecification: { "@type": "PriceSpecification", minPrice: 6000, priceCurrency: "CAD", description: "Starting project fee, excluding applicable taxes." },
+        description: "Custom website design and development for accounting firms, quoted per project. Standalone website projects and major redevelopments are scoped separately; routine website improvements can be included in monthly SEO management.",
         seller: { "@id": "https://scaleseo.co/#organization" },
         itemOffered: { "@type": "Service", name: "Website Design & Development", url: "https://scaleseo.co/services/web-development", provider: { "@id": "https://scaleseo.co/#organization" } },
       },
@@ -227,9 +226,9 @@ export default function PricingPage() {
                 <Link href={p.href} className={`${v.btn} ${v.btn_navy}`}><span>{p.cta}</span><Corner /></Link>
               </div>
               <div className={`${styles.pricePanel} ${p.featured ? styles.panelBlue : ""}`}>
-                <span className={styles.from}>Starting at</span>
+                <span className={styles.from}>{p.unit ? "Starting at" : "Pricing"}</span>
                 <span className={styles.price}>{p.price}</span>
-                <span className={styles.unit}>{p.unit}</span>
+                {p.unit && <span className={styles.unit}>{p.unit}</span>}
               </div>
             </article>
           ))}
