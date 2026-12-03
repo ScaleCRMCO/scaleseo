@@ -479,9 +479,9 @@ export function Cta() {
         <div className={s.ctaBox} data-nav="dark">
           <HeroMark className={s.ctaMark} />
           <Eyebrow>Contact</Eyebrow>
-          <h2 className={s.h2}>Let&rsquo;s Talk About Your Business.</h2>
-          <p className={s.p}>Whether you&rsquo;re an accounting firm or another professional service business, we&rsquo;d be glad to learn about your goals and where you want to grow.</p>
-          <p className={s.p}>Tell us what you&rsquo;re working toward, and we&rsquo;ll discuss whether Scale SEO is the right fit.</p>
+          <h2 className={s.h2}>Let&rsquo;s talk about your business.</h2>
+          <p className={s.p}>Whether you&rsquo;re an accounting firm or another type of business, we&rsquo;d love to learn about your objectives and where you want to go from here.</p>
+          <p className={s.p}>Just let us know what you&rsquo;re aiming for and we&rsquo;ll go through whether Scale SEO is the right option for you.</p>
           <Btn href={CAL} external>Book a Strategy Call</Btn>
         </div>
       </div>
