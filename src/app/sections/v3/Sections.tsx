@@ -295,10 +295,10 @@ export function Industries() {
             <h2 id="ind-h" className={s.h2}>Industries We Work With</h2>
           </div>
           <div className={s.indBody}>
-            <h3 className={s.indLead}>Accounting Is Our Specialty.</h3>
-            <p className={s.p}>We partner primarily with Canadian accounting firms, CPA practices, tax specialists, bookkeepers, and fractional CFOs.</p>
-            <p className={s.p}>Through our work with practices across Canada, we understand how business owners search for, evaluate, and choose financial partners&mdash;and how to position your firm to win high-value retainers.</p>
-            <p className={s.p}>While accounting is our core focus, we also take on select engagements with established B2B professional service firms in consulting, engineering, and commercial construction.</p>
+            <h3 className={s.indLead}>Accounting is our specialty.</h3>
+            <p className={s.p}>We primarily serve Canadian accounting firms, CPA practices, tax professionals, bookkeepers, and fractional CFOs.</p>
+            <p className={s.p}>Our experience with practices across Canada gives us insight into how business owners search for, assess, and select financial partners. We know how to position your firm to secure high-value retainers.</p>
+            <p className={s.p}>While accounting is our core offering, we also work with established B2B &amp; B2C professional services in consulting and trades.</p>
             <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
           </div>
         </div>
