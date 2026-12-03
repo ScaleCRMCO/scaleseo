@@ -309,10 +309,10 @@ export function Industries() {
 
 /* 8. Process — first-year timeline: phase cards with a filling progress bar */
 const steps = [
-  { name: "Foundation & Commercial Setup", time: "Months 1–2", body: "We audit your site, fix technical blockers, and set up clean lead tracking. Core service pages for corporate tax, bookkeeping, and advisory are restructured around how business owners actually search." },
-  { name: "Early Traction & Indexing", time: "Months 3–6", body: "Your rebuilt service pages and supporting content get indexed and climb for local and niche queries. Initial search impressions turn into early inbound consultations while we refine underperforming pages." },
-  { name: "Pipeline Growth & ROI", time: "Months 6–12", body: "Rankings solidify for high-intent commercial terms. Stronger search visibility and conversion improvements translate into a predictable flow of qualified business enquiries and signed retainers." },
-  { name: "Market Authority & Scale", time: "12 Months & Beyond", body: "Your firm holds top positions across Google and AI search platforms for your highest-margin services. Acquisition costs drop as your organic presence compounds into a long-term competitive moat." },
+  { name: "Foundation & Commercial Setup", time: "Months 1–2", body: "We audit your site, resolve technical issues, and implement accurate lead tracking. We also restructure core service pages for corporate tax, bookkeeping, and advisory to align with business owners’ search behavior." },
+  { name: "Early Traction & Indexing", time: "Months 3–6", body: "Your updated service pages and supporting content are indexed and begin ranking for local and niche queries. Early search impressions generate initial inbound consultations as we optimize underperforming pages." },
+  { name: "Pipeline Growth & ROI", time: "Months 6–12", body: "Rankings stabilize for high-intent commercial terms. Improved search visibility and conversion rates lead to a consistent flow of qualified inquiries and signed retainers." },
+  { name: "Market Authority & Scale", time: "12 Months & Beyond", body: "Your firm secures top positions on Google and AI search platforms for your highest-margin services. Acquisition costs decrease as your organic presence builds a lasting competitive advantage." },
 ];
 
 export function Process() {
@@ -325,7 +325,7 @@ export function Process() {
             <h2 id="proc-h" className={s.h2}>What the First Year Looks Like</h2>
           </div>
           <p className={s.p}>
-            Every accounting firm starts from a different position. Some have an established website; others need a stronger foundation. Here&rsquo;s how a typical SEO engagement develops.
+            Accounting firms begin at different stages. Some have established websites, while others require foundational work. Below is a typical SEO engagement timeline.
           </p>
         </div>
         <ol className={s.yr}>
@@ -341,7 +341,7 @@ export function Process() {
             </li>
           ))}
         </ol>
-        <p className={s.yrNote}>Timelines reflect typical B2B accounting engagements. Actual pace depends on your starting domain authority, local market competition, and service scope.</p>
+        <p className={s.yrNote}>These timelines represent typical B2B accounting engagements. Actual progress will vary based on your domain authority, local competition, and service scope.</p>
       </div>
     </section>
   );
