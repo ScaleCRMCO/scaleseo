@@ -81,7 +81,7 @@ export function Intro() {
           <Image src="/images/calgary-downtown-bow-river.webp" alt="Downtown Calgary skyline and the Bow River at sunset, home of Scale SEO" fill sizes="(max-width: 1360px) 100vw, 1280px" />
         </div>
         <div className={s.diffRow}>
-          <h2 className={s.diffLabel}>What Makes Scale SEO Different?</h2>
+          <h2 className={s.diffLabel}>What makes Scale SEO different?</h2>
           {defaultPoints.map((p) => (
             <div key={p.title} className={s.diffPoint}>
               <h3 className={s.h3}>{p.title}</h3>
