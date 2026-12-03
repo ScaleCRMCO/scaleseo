@@ -78,7 +78,7 @@ const pricingPoints = [
 const faqs: FaqItem[] = [
   { q: "What’s included in monthly SEO management for accounting firms?", a: ["Every ongoing engagement includes SEO strategy, technical fixes, on-page optimization, accounting-accurate content development, local and national SEO, digital PR and authority building, AI search optimization, website updates, and conversion reporting.", "Instead of locking you into arbitrary deliverable quotas, we allocate hours each month to the exact work that will move your firm’s highest-margin services up the rankings."] },
   { q: "How long does SEO take to produce results for an accounting practice?", a: ["Most firms begin seeing early movement in search impressions and local rankings within 3 to 4 months, with consistent inbound business enquiries typically building between months 6 and 12.", "Exact timelines depend on your domain’s starting authority, local market competition (such as Toronto or Vancouver versus smaller cities), and the scope of technical rebuilds required."] },
-  { q: "How much do your SEO services cost?", a: ["Our comprehensive monthly SEO engagements start at $4,500 CAD per month, plus applicable taxes, on a flexible month-to-month basis.", "Final scope depends on your firm’s size, target cities, and service lines. If you only need a one-time technical assessment before committing to ongoing work, we also offer standalone [SEO Audits](/services/seo-audits)."] },
+  { q: "How much do your SEO services cost?", a: ["Our comprehensive monthly SEO engagements start at $3,800 CAD per month, plus applicable taxes, on a flexible month-to-month basis.", "Final scope depends on your firm’s size, target cities, and service lines. If you only need a one-time technical assessment before committing to ongoing work, we also offer standalone [SEO Audits](/services/seo-audits)."] },
   { q: "Do you implement the technical and content changes directly?", a: ["Yes. We handle technical fixes, service page builds, on-page SEO, and ongoing content updates directly on your website so your partners and administrative staff never get handed a to-do list.", "Full-scale website redesigns or custom platform migrations are scoped and quoted separately upfront."] },
   { q: "Do you work with accounting firms outside Calgary?", a: ["Yes. While Scale SEO is headquartered in Calgary, Alberta, we work remotely with CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners."] },
   { q: "Do you guarantee specific Google rankings or backlink counts?", a: ["No—and accounting partners should be cautious of any agency that does. No agency controls Google’s algorithm or third-party editorial approvals.", "Instead, we guarantee senior-level execution, transparent biweekly reporting, and ethical authority building focused on qualified client enquiries rather than vanity metrics."] },
@@ -119,7 +119,7 @@ const seoJsonLd = {
         url: "https://scaleseo.co/pricing",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          minPrice: 4500,
+          minPrice: 3800,
           priceCurrency: "CAD",
           unitText: "MONTH",
           description: "Starting monthly fee, excluding applicable taxes.",
@@ -256,7 +256,7 @@ export default function SeoServicePage() {
         }}
         pricing={{
           title: "Monthly SEO Pricing",
-          price: "$4,500 CAD",
+          price: "$3,800 CAD",
           unit: "per month",
           body: ["One comprehensive SEO engagement, individually scoped around your website, market, and business priorities.", "Every client receives our full SEO service, with the level of work in each area determined by the agreed scope."],
           points: pricingPoints,

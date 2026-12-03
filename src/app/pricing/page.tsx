@@ -9,7 +9,7 @@ import { Faq } from "../sections/v3/Sections";
 import styles from "./page.module.css";
 
 const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";
-const DESC = "Transparent monthly SEO starting at $4,500 CAD and custom accounting websites from $6,000 CAD. Month-to-month terms, founder-led execution, and zero lock-ins.";
+const DESC = "Transparent monthly SEO starting at $3,800 CAD and custom accounting websites from $6,000 CAD. Month-to-month terms, founder-led execution, and zero lock-ins.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -24,7 +24,7 @@ const plans = [
   {
     id: "monthly-seo",
     name: "Monthly SEO Management",
-    price: "$4,500",
+    price: "$3,800",
     unit: "CAD / month",
     tagline: "",
     body: [
@@ -73,7 +73,7 @@ const factors = [
 
 const faqs: FaqItem[] = [
   { q: "How much does monthly SEO cost?", a: [
-    "Our comprehensive monthly SEO engagements generally start at $4,500 CAD, plus applicable taxes.",
+    "Our comprehensive monthly SEO engagements generally start at $3,800 CAD, plus applicable taxes.",
     "Final pricing depends on your website, competition, and the work required. Smaller, focused engagements may be quoted below this amount when a full campaign isn’t necessary.",
   ] },
   { q: "What is included in a monthly SEO engagement?", a: [
@@ -120,8 +120,8 @@ const jsonLd = {
         "@type": "Offer",
         name: "Monthly SEO Management",
         url: "https://scaleseo.co/services/seo",
-        description: "Month-to-month SEO management for Canadian accounting firms starting at $4,500 CAD per month, plus applicable taxes. Includes technical SEO, tax-accurate content, authority building, AI search optimization, and biweekly strategy calls.",
-        priceSpecification: { "@type": "PriceSpecification", minPrice: 4500, priceCurrency: "CAD", description: "Starting monthly fee, excluding applicable taxes." },
+        description: "Month-to-month SEO management for Canadian accounting firms starting at $3,800 CAD per month, plus applicable taxes. Includes technical SEO, tax-accurate content, authority building, AI search optimization, and biweekly strategy calls.",
+        priceSpecification: { "@type": "PriceSpecification", minPrice: 3800, priceCurrency: "CAD", description: "Starting monthly fee, excluding applicable taxes." },
         seller: { "@id": "https://scaleseo.co/#organization" },
         itemOffered: { "@type": "Service", name: "Monthly SEO Management", url: "https://scaleseo.co/services/seo", provider: { "@id": "https://scaleseo.co/#organization" } },
       },

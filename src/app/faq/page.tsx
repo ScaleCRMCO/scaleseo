@@ -63,7 +63,7 @@ const groups: { title: string; items: Q[] }[] = [
     title: "Pricing & Agreements",
     items: [
       { q: "6. How much does monthly SEO cost?", a: [
-        "Our comprehensive monthly SEO management starts at $4,500 CAD per month, excluding applicable taxes.",
+        "Our comprehensive monthly SEO management starts at $3,800 CAD per month, excluding applicable taxes.",
         "Every engagement is scoped around your website, competition, target services, and the work required to reach your goals.",
         "Some businesses need a complete SEO campaign. Others may benefit from a smaller, more focused engagement, which can be quoted separately.",
         "We explain the proposed work and investment before you commit.",
