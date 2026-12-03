@@ -798,40 +798,41 @@ export const posts: Post[] = [
     "metaTitle": "Accounting Firm Marketing: How to Attract Better Clients",
     "description": "Learn how to market your accounting firm, attract better-fit clients, and grow your tax, bookkeeping, and advisory services through Google.",
     "date": "2026-11-17T09:00:00-07:00",
-    "readTime": "9 min read",
+    "readTime": "14 min read",
     "category": "Accounting Firm Marketing",
     "excerpt": "A practical guide to attracting the right accounting clients through Google, your website, and a clearer marketing strategy.",
     "schema": {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://scaleseo.co/blog/accounting-firm-marketing#article", "headline": "Accounting Firm Marketing: How to Attract Better-Fit Clients", "description": "Learn how to market your accounting firm, attract better-fit clients, and grow your tax, bookkeeping, and advisory services through Google.", "image": {"@type": "ImageObject", "url": "https://scaleseo.co/images/vancouver-aerial-bw.webp"}, "url": "https://scaleseo.co/blog/accounting-firm-marketing", "mainEntityOfPage": {"@id": "https://scaleseo.co/blog/accounting-firm-marketing#webpage"}, "datePublished": "2026-11-17T12:00:00-07:00", "dateModified": "2026-11-17T12:00:00-07:00", "author": {"@id": "https://scaleseo.co/corbin-jensen#person"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "about": [{"@type": "Thing", "name": "Accounting Firm Marketing"}, {"@type": "Thing", "name": "Search Engine Optimization for Accounting Firms"}, {"@type": "Thing", "name": "Accounting Client Acquisition"}], "mentions": [{"@id": "https://scaleseo.co/industries/accounting-firms#service"}, {"@id": "https://scaleseo.co/services/seo#service"}, {"@id": "https://scaleseo.co/services/web-development#service"}], "inLanguage": "en-CA"}, {"@type": "WebPage", "@id": "https://scaleseo.co/blog/accounting-firm-marketing#webpage", "url": "https://scaleseo.co/blog/accounting-firm-marketing", "name": "Accounting Firm Marketing: How to Attract Better-Fit Clients", "isPartOf": {"@id": "https://scaleseo.co/#website"}, "mainEntity": {"@id": "https://scaleseo.co/blog/accounting-firm-marketing#article"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "breadcrumb": {"@id": "https://scaleseo.co/blog/accounting-firm-marketing#breadcrumb"}, "inLanguage": "en-CA"}, {"@type": "BreadcrumbList", "@id": "https://scaleseo.co/blog/accounting-firm-marketing#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://scaleseo.co/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://scaleseo.co/blog"}, {"@type": "ListItem", "position": 3, "name": "Accounting Firm Marketing: How to Attract Better-Fit Clients", "item": "https://scaleseo.co/blog/accounting-firm-marketing"}]}]},
     "takeaways": [
-      "Start by deciding which accounting clients and services you want to grow.",
-      "Build dedicated website pages for your core services, such as corporate tax, bookkeeping, and advisory.",
-      "Use SEO and local search to reach people already looking for an accountant, and consider Google Ads for priority services.",
-      "Publish content that answers real client questions, and measure enquiries and client quality, not just traffic."
+      "**Decide which clients you want more of.** More enquiries aren’t necessarily better if they don’t fit your firm’s services or capacity.",
+      "**Give your main services room to stand on their own.** Corporate tax, bookkeeping, and advisory clients often need different information.",
+      "**Make trust part of your website.** Real team profiles, professional credentials, and genuine client feedback help people make informed decisions.",
+      "**Use search marketing with a clear purpose.** SEO, Google Maps, and Google Ads can each help, depending on the services you’re trying to grow.",
+      "**Look beyond website traffic.** Track enquiries, client fit, and whether your marketing is bringing the right work into the practice."
     ],
     "body": [
       {
         "type": "p",
-        "text": "If you run an accounting firm, getting more clients may not be your biggest challenge. Getting the right clients often is."
+        "text": "Most accounting firms don’t need to be convinced that marketing matters. The harder question is knowing where to spend their time and money, especially when referrals have worked well for years."
       },
       {
         "type": "p",
-        "text": "You may want fewer one-off tax returns and more businesses that need ongoing bookkeeping, corporate tax, or advisory support."
+        "text": "And then there’s the question of what kind of clients they actually want."
       },
       {
         "type": "p",
-        "text": "Yet your website might still promote every service equally. Or it may rely on referrals without giving new clients a clear way to find you online."
+        "text": "A practice might have no trouble finding people who need personal tax returns but struggle to attract established businesses looking for corporate tax, bookkeeping, or advisory support."
       },
       {
         "type": "p",
-        "text": "Good accounting firm marketing starts with understanding who you want to work with."
+        "text": "That’s quite a different problem from simply needing more leads."
       },
       {
         "type": "p",
-        "text": "From there, you can build a strategy that helps those people find your firm, understand your services, and feel confident getting in touch."
+        "text": "We’ve come across this through our work with accounting firms in Canada and Australia. Often, the issue isn’t that the firm lacks experience or offers the wrong services. It’s that its website and marketing don’t fully reflect the work it wants to attract."
       },
       {
         "type": "p",
-        "text": "Here is where I would start."
+        "text": "So where should an accounting firm begin?"
       },
       {
         "type": "h2",
@@ -839,40 +840,60 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Before spending money on marketing, look at the services you want to grow."
+        "text": "Before spending money on marketing, I’d look at the work your firm already does."
       },
       {
         "type": "p",
-        "text": "Not every enquiry has the same value to your firm."
+        "text": "Which services are profitable? Which ones do your team enjoy delivering? And where would you genuinely like to see more demand?"
       },
       {
         "type": "p",
-        "text": "For example, a personal tax return may be a one-time job. A business that needs bookkeeping, corporate tax, and ongoing advice could become a long-term client."
+        "text": "These are fairly basic questions, but they’re easy to overlook when the conversation turns to website traffic and Google rankings."
       },
       {
         "type": "p",
-        "text": "That does not mean one service is always better than another. It means your marketing should reflect your firm's goals."
+        "text": "Take personal tax returns and corporate accounting, for example."
       },
       {
         "type": "p",
-        "text": "Start by asking:"
+        "text": "A personal tax return might be a straightforward, once-a-year engagement. A growing business could need monthly bookkeeping, corporate tax filings, and financial advice for years to come."
+      },
+      {
+        "type": "p",
+        "text": "Neither is automatically better. It depends on the firm."
+      },
+      {
+        "type": "p",
+        "text": "But if you want more ongoing business clients, it makes little sense to build your entire marketing strategy around personal tax searches."
+      },
+      {
+        "type": "p",
+        "text": "I would start with four questions:"
       },
       {
         "type": "ul",
         "items": [
           "Which services do we want more enquiries for?",
-          "What types of businesses are the best fit for our firm?",
-          "Which clients are most likely to need ongoing support?",
-          "Do we have the capacity to take on more of this work?"
+          "What types of businesses are the best fit for our team?",
+          "Which clients are likely to need ongoing support?",
+          "Can we comfortably take on more of this work?"
         ]
       },
       {
         "type": "p",
-        "text": "A Calgary CPA firm looking to grow corporate tax services should not use the same marketing plan as a Brisbane accounting practice focused on small business bookkeeping."
+        "text": "It’s also worth considering your location."
       },
       {
         "type": "p",
-        "text": "The goal is to attract clients who need the work your firm is best placed to provide."
+        "text": "A Calgary CPA firm trying to attract incorporated businesses will have different priorities from a Brisbane accounting practice looking to grow its small business bookkeeping division."
+      },
+      {
+        "type": "p",
+        "text": "The point is to be selective."
+      },
+      {
+        "type": "p",
+        "text": "You don’t need to market every service with equal effort. You need to make it easier for the right people to find the work your firm wants to do."
       },
       {
         "type": "h2",
@@ -880,27 +901,35 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Your website should make it easy for someone to understand what your firm does."
+        "text": "One thing I’ve noticed when reviewing accounting websites is how often several important services are squeezed onto a single page."
       },
       {
         "type": "p",
-        "text": "One common problem I see with accounting websites is that several important services are grouped onto a single page."
+        "text": "You’ll find a paragraph about corporate tax, a short mention of bookkeeping, and perhaps a few lines about business advice."
       },
       {
         "type": "p",
-        "text": "A visitor might find a short paragraph about corporate tax, followed by a few lines about bookkeeping and business advice."
+        "text": "Technically, the services are there. But does a prospective client really know what they’re getting?"
       },
       {
         "type": "p",
-        "text": "That may be enough to introduce your services, but it often leaves important questions unanswered."
+        "text": "Someone looking for a corporate tax accountant may want to know about year-end filings, tax planning, or support for an incorporated business."
       },
       {
         "type": "p",
-        "text": "I recommend creating dedicated pages for your core services."
+        "text": "A company looking for monthly bookkeeping has an entirely different set of questions."
       },
       {
         "type": "p",
-        "text": "For example, an accounting firm might have separate pages for:"
+        "text": "Trying to answer both on one general services page can leave the visitor with very little useful information."
+      },
+      {
+        "type": "p",
+        "text": "This is why I usually recommend giving important services their own pages."
+      },
+      {
+        "type": "p",
+        "text": "Depending on the practice, that might mean separate pages for:"
       },
       {
         "type": "ul",
@@ -914,108 +943,283 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Each page should clearly explain who the service is for, what support the firm provides, and how someone can get started."
+        "text": "Each page should explain the work involved, who it’s suitable for, and what the client can expect."
       },
       {
         "type": "p",
-        "text": "You do not need a large website filled with hundreds of pages. You need useful pages that match the services people are looking for."
+        "text": "There’s no need to turn a small accounting website into a hundred-page project. In fact, that can create more problems than it solves."
       },
       {
         "type": "p",
-        "text": "When we redeveloped the website for [Jensen CPA](/results/jensen-cpa), a Calgary accounting firm, improving the structure and content of its service pages was an important part of the work."
+        "text": "I’d rather see five well-written service pages than twenty that say much the same thing."
       },
       {
         "type": "p",
-        "text": "The aim was to make the firm's services easier to find and better explain the support it provides to businesses."
+        "text": "When we redeveloped the website for [Jensen CPA](/results/jensen-cpa), a Calgary accounting firm, this was an important part of the project."
       },
       {
         "type": "p",
-        "text": "If your existing website has similar gaps, improving its structure may be a better starting point than paying for a complete redesign."
+        "text": "We worked on making its core services easier to find and giving prospective business clients a clearer explanation of the support available."
       },
       {
         "type": "p",
-        "text": "For more on this process, see our [website design and development services](/services/web-development)."
+        "text": "It’s also worth saying that a full website redesign isn’t always necessary."
       },
-      {"type": "h2", "text": "3. Give Potential Clients a Reason to Trust Your Firm"},
-      {"type": "p", "text": "Choosing a new accountant is a big decision. Business owners want to know who they're working with, what experience they have, and whether they understand their business."},
-      {"type": "p", "text": "Your website should help answer those questions before someone gets in touch."},
-      {"type": "p", "text": "Start with a strong About page. Introduce your partners and team, include real photos, and explain their qualifications and areas of expertise."},
-      {"type": "p", "text": "It also helps to show which industries your firm works with."},
-      {"type": "p", "text": "For example, an accounting firm that regularly supports construction companies could create a page explaining its experience with contractor bookkeeping, tax planning, and cash flow management."},
-      {"type": "p", "text": "This gives business owners a clearer picture of whether your firm understands their needs."},
-      {"type": "p", "text": "Client reviews and case studies can also build confidence. Where appropriate, share genuine feedback or examples of how your firm has helped businesses solve financial challenges."},
-      {"type": "p", "text": "Just remember that accounting firms have strict professional and privacy obligations. Obtain appropriate client consent before publishing identifiable client information, and ensure testimonials and marketing claims are accurate."},
-      {"type": "h2", "text": "4. Make It Easy for Visitors to Become Clients"},
-      {"type": "p", "text": "Getting someone to your website is only part of the job. The next step is making it easy for them to contact your firm."},
-      {"type": "p", "text": "A business owner looking for an accountant may be comparing several practices. If they cannot find a clear next step, they may leave without enquiring."},
-      {"type": "p", "text": "I recommend reviewing three things."},
-      {"type": "h3", "text": "Make Booking Simple"},
-      {"type": "p", "text": "Give visitors an easy way to arrange an introductory call."},
-      {"type": "p", "text": "A clear \"Book a Consultation\" button linked to your calendar can remove the need for several emails."},
-      {"type": "p", "text": "Keep your contact form short and explain what happens after someone submits an enquiry."},
-      {"type": "h3", "text": "Explain How Your Fees Work"},
-      {"type": "p", "text": "You do not need to publish an exact price for every accounting service."},
-      {"type": "p", "text": "However, explaining whether you offer fixed-fee packages, monthly retainers, or hourly billing helps prospective clients understand what to expect."},
-      {"type": "p", "text": "This can also help filter enquiries that are not a good fit for your firm."},
-      {"type": "h3", "text": "Help People Who Aren't Ready Yet"},
-      {"type": "p", "text": "Not everyone visiting your website is ready to hire an accountant."},
-      {"type": "p", "text": "Useful resources, such as a year-end tax preparation checklist or a guide to business bookkeeping, can help those visitors while introducing your expertise."},
-      {"type": "p", "text": "You could also offer an optional email subscription for future updates, provided you obtain the appropriate consent."},
+      {
+        "type": "p",
+        "text": "If the existing website works well, improving its structure, service pages, and content may be a better investment than starting from scratch."
+      },
+      {
+        "type": "p",
+        "text": "We’ve explained this in more detail in our guide to [accounting firm website structure](/blog/accounting-firm-website-structure)."
+      },
+      {
+        "type": "h2",
+        "text": "3. Give Potential Clients a Reason to Trust Your Firm"
+      },
+      {
+        "type": "p",
+        "text": "Choosing an accountant isn’t quite like choosing where to have lunch."
+      },
+      {
+        "type": "p",
+        "text": "Business owners are trusting someone with financial records, tax obligations, and decisions that may affect their livelihood."
+      },
+      {
+        "type": "p",
+        "text": "Naturally, they want to know who they’re dealing with."
+      },
+      {
+        "type": "p",
+        "text": "Yet many accounting websites give visitors very little information about the people behind the practice."
+      },
+      {
+        "type": "p",
+        "text": "There might be a general About page, a stock photograph, and a statement about providing quality service."
+      },
+      {
+        "type": "p",
+        "text": "That doesn’t tell a business owner much."
+      },
+      {
+        "type": "p",
+        "text": "I’d start by introducing the actual team."
+      },
+      {
+        "type": "p",
+        "text": "Show your partners, accountants, and advisers. Explain their qualifications, areas of expertise, and the types of clients they regularly work with."
+      },
+      {
+        "type": "p",
+        "text": "You don’t need lengthy biographies. A few useful paragraphs and a real photograph can go a long way."
+      },
+      {
+        "type": "p",
+        "text": "It’s also helpful to explain which industries your firm understands."
+      },
+      {
+        "type": "p",
+        "text": "For example, an accountant who regularly works with construction businesses may have valuable experience with contractor bookkeeping, cash flow, payroll, and tax planning."
+      },
+      {
+        "type": "p",
+        "text": "That experience is worth explaining. A construction business owner comparing accounting firms may find it particularly relevant."
+      },
+      {
+        "type": "h3",
+        "text": "What About Reviews and Case Studies?"
+      },
+      {
+        "type": "p",
+        "text": "Both are useful, provided they’re genuine."
+      },
+      {
+        "type": "p",
+        "text": "A review can tell prospective clients what it’s like to work with your firm. A case study can show how you’ve approached a particular business problem."
+      },
+      {
+        "type": "p",
+        "text": "And there’s no need for every testimonial to sound like an advertisement."
+      },
+      {
+        "type": "p",
+        "text": "Sometimes a straightforward comment about clear communication, reliable advice, or a positive working relationship is more convincing."
+      },
+      {
+        "type": "p",
+        "text": "Just be mindful of client confidentiality."
+      },
+      {
+        "type": "p",
+        "text": "Accounting firms have professional and privacy obligations. Obtain appropriate consent before sharing identifiable client information, and ensure any claims about results are accurate."
+      },
+      {
+        "type": "p",
+        "text": "Trust is difficult to manufacture, but genuine experience is usually easier to show than firms think."
+      },
+      {
+        "type": "h2",
+        "text": "4. Make It Easy for Visitors to Become Clients"
+      },
+      {
+        "type": "p",
+        "text": "Getting someone onto your website is a good start."
+      },
+      {
+        "type": "p",
+        "text": "The next question is what happens when they decide they’d like to speak with you."
+      },
+      {
+        "type": "p",
+        "text": "I’ve seen websites where finding the contact page feels like more work than it should. Others have long forms asking for information that could easily be discussed during an introductory call."
+      },
+      {
+        "type": "p",
+        "text": "Neither makes a great first impression."
+      },
+      {
+        "type": "p",
+        "text": "A business owner may be comparing several accounting firms. If one makes the process straightforward and another leaves them wondering what to do next, that can influence their decision."
+      },
+      {
+        "type": "p",
+        "text": "There are three areas I’d review."
+      },
+      {
+        "type": "h3",
+        "text": "Make Booking Simple"
+      },
+      {
+        "type": "p",
+        "text": "A clear “Book a Consultation” button can be useful, particularly if your firm offers introductory calls."
+      },
+      {
+        "type": "p",
+        "text": "Linking it to a booking calendar also saves several rounds of emails."
+      },
+      {
+        "type": "p",
+        "text": "If you prefer enquiries through a contact form, keep it reasonably short."
+      },
+      {
+        "type": "p",
+        "text": "Ask for the details you need to understand the enquiry, then explain what happens after someone submits it."
+      },
+      {
+        "type": "h3",
+        "text": "Explain How Your Fees Work"
+      },
+      {
+        "type": "p",
+        "text": "You don’t have to publish a price for every accounting service."
+      },
+      {
+        "type": "p",
+        "text": "However, prospective clients should have some idea of how your firm charges."
+      },
+      {
+        "type": "p",
+        "text": "Do you offer fixed-fee packages? Monthly retainers? Hourly billing for certain work?"
+      },
+      {
+        "type": "p",
+        "text": "A short explanation can help set expectations and reduce enquiries from people looking for something your firm doesn’t offer."
+      },
+      {
+        "type": "h3",
+        "text": "Give People Something Useful to Read"
+      },
+      {
+        "type": "p",
+        "text": "Not every visitor is ready to hire an accountant."
+      },
+      {
+        "type": "p",
+        "text": "Some are researching a tax problem. Others may be thinking about changing firms but haven’t made a decision."
+      },
+      {
+        "type": "p",
+        "text": "A useful article about year-end preparation or monthly bookkeeping can help them understand their options."
+      },
+      {
+        "type": "p",
+        "text": "An optional email newsletter might also be appropriate if your firm regularly shares worthwhile updates and obtains the required consent."
+      },
+      {
+        "type": "p",
+        "text": "You don’t need to turn every visitor into a lead immediately."
+      },
+      {
+        "type": "p",
+        "text": "Sometimes the most helpful thing you can do is answer their question well enough that they remember your firm."
+      },
       {
         "type": "h2",
         "text": "5. Use SEO to Reach People Searching for an Accountant"
       },
       {
         "type": "p",
-        "text": "Search engine optimization, or SEO, helps your website become easier to find through search engines such as Google."
+        "text": "Search engine optimization, or SEO, is about helping your website appear when people look for relevant information and services on search engines such as Google."
       },
       {
         "type": "p",
-        "text": "For accounting firms, this means reaching people who are already looking for the services you provide."
+        "text": "The important word here is relevant."
       },
       {
         "type": "p",
-        "text": "Consider the difference between these searches:"
+        "text": "Consider these two searches:"
       },
       {
         "type": "p",
-        "text": "**\"What does a CPA do?\"**"
+        "text": "**“What does a CPA do?”**"
       },
       {
         "type": "p",
-        "text": "Someone making this search may only want general information."
+        "text": "Someone asking this might be a student, a curious business owner, or a person researching the profession."
       },
       {
         "type": "p",
-        "text": "**\"Corporate tax accountant Calgary\"**"
+        "text": "Now compare that with:"
       },
       {
         "type": "p",
-        "text": "This person may be looking for an accounting firm to help with a specific need."
+        "text": "**“Corporate tax accountant Calgary”**"
       },
       {
         "type": "p",
-        "text": "Both searches have value, but they serve different purposes."
+        "text": "This person may already have a business and need someone to help with its tax obligations."
       },
       {
         "type": "p",
-        "text": "I recommend focusing first on the services most closely tied to your business goals."
+        "text": "Both searches can bring visitors to a website. But they’re unlikely to produce the same type of enquiry."
       },
       {
         "type": "p",
-        "text": "For many accounting firms, that means improving the pages for corporate tax, bookkeeping, and advisory services before publishing large amounts of general content."
+        "text": "That’s why I encourage accounting firms to start with the services they want to grow."
       },
       {
         "type": "p",
-        "text": "A strong SEO strategy should also consider your website's technical health, internal links, and the quality of the information you publish."
+        "text": "If corporate tax is a priority, make sure the website has a useful corporate tax page."
       },
       {
         "type": "p",
-        "text": "Google's own [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) recommends creating useful, well-organized content that helps visitors understand what your website offers."
+        "text": "If you want more bookkeeping clients, explain the work your team does each month and the kinds of businesses you support."
       },
       {
         "type": "p",
-        "text": "If you want to learn more about the work involved, explore our [SEO services for accounting firms](/services/seo)."
+        "text": "From there, look at the technical side of the website, its internal links, and the questions prospective clients are asking."
+      },
+      {
+        "type": "p",
+        "text": "Google’s own guidance places importance on useful, well-organized content that helps visitors understand a website."
+      },
+      {
+        "type": "p",
+        "text": "And while SEO involves much more than writing pages, getting these basics right is a sensible place to begin."
+      },
+      {
+        "type": "p",
+        "text": "For a broader explanation, we’ve put together a [2027 SEO guide for accounting firms](/accounting-seo-guide), covering website structure, local search, content, technical SEO, and measuring results."
       },
       {
         "type": "h2",
@@ -1023,35 +1227,75 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Even when an accounting firm works with clients online, local search can still be an important source of enquiries."
+        "text": "Even firms that work with clients remotely shouldn’t overlook local search."
       },
       {
         "type": "p",
-        "text": "Someone looking for a tax accountant in Calgary or a bookkeeping firm in Brisbane may search Google Maps before visiting a website."
+        "text": "Many business owners still prefer an accountant they can meet in person, or at least someone familiar with their local market."
       },
       {
         "type": "p",
-        "text": "Your Google Business Profile helps people find important details about your practice."
+        "text": "Think about someone searching for a tax accountant in Calgary or a bookkeeper in Brisbane."
       },
       {
         "type": "p",
-        "text": "Make sure it includes your correct business name, address where applicable, contact details, website, and business hours."
+        "text": "Google may show a map with nearby accounting practices before the usual website results."
       },
       {
         "type": "p",
-        "text": "Client reviews also help people understand what it is like to work with your firm."
+        "text": "That’s where your Google Business Profile comes in."
+      },
+      {
+        "type": "h3",
+        "text": "Start With the Basics"
       },
       {
         "type": "p",
-        "text": "Google explains that local search results are mainly influenced by relevance, distance, and prominence. Complete business information and genuine reviews can help support your local presence."
+        "text": "Make sure your profile contains your correct business name, address where applicable, phone number, website, and business hours."
       },
       {
         "type": "p",
-        "text": "Source: [Google Business Profile — Improve Your Local Ranking](https://support.google.com/business/answer/7091)."
+        "text": "Choose categories that genuinely describe your practice."
       },
       {
         "type": "p",
-        "text": "I would start by making sure your profile is accurate before looking for more advanced ways to improve local visibility."
+        "text": "If your office has moved, or an old location has closed, update the information rather than leaving prospective clients with the wrong address."
+      },
+      {
+        "type": "p",
+        "text": "And don’t add keywords to your business name just because you think it might help you rank."
+      },
+      {
+        "type": "p",
+        "text": "Google has guidelines for representing businesses accurately, and those are worth following."
+      },
+      {
+        "type": "h3",
+        "text": "Reviews Are Worth Paying Attention To"
+      },
+      {
+        "type": "p",
+        "text": "A good review can help someone feel more comfortable contacting your firm."
+      },
+      {
+        "type": "p",
+        "text": "It might mention the team’s communication, professionalism, or the kind of support a client received."
+      },
+      {
+        "type": "p",
+        "text": "Encourage genuine feedback, but avoid trying to script reviews around search terms."
+      },
+      {
+        "type": "p",
+        "text": "Google explains that local rankings are mainly influenced by relevance, distance, and prominence. Business information and reviews can contribute to local visibility."
+      },
+      {
+        "type": "p",
+        "text": "Before investing in more complicated local SEO work, I’d make sure the firm’s profile is complete, accurate, and useful."
+      },
+      {
+        "type": "p",
+        "text": "It isn’t the most exciting part of marketing, but it matters."
       },
       {
         "type": "h2",
@@ -1059,47 +1303,79 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "SEO takes time. If your firm wants to reach potential clients sooner, Google Ads may be worth considering."
+        "text": "SEO generally takes time."
       },
       {
         "type": "p",
-        "text": "Google Ads allows your business to appear in sponsored search results for selected searches."
+        "text": "If your firm wants to attract enquiries for a specific service sooner, Google Ads may be worth considering."
       },
       {
         "type": "p",
-        "text": "For example, a firm looking to grow its corporate tax work could run ads targeting people searching for corporate tax accountants in its service area."
+        "text": "Paid search allows your business to appear in sponsored results for selected searches."
       },
       {
         "type": "p",
-        "text": "However, advertising only works well when the campaign matches your business goals."
+        "text": "For example, an accounting firm looking to grow its corporate tax division could advertise to people searching for corporate tax support in its market."
       },
       {
         "type": "p",
-        "text": "Before launching, consider three things."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "**The service:** Is this a service your firm wants more clients for?",
-          "**The budget:** Can you afford to test the campaign while results develop?",
-          "**The website:** Does the landing page clearly explain the service and make it easy to enquire?"
-        ]
+        "text": "But running ads for every service isn’t always a good idea."
       },
       {
         "type": "p",
-        "text": "I would avoid advertising every accounting service at once if the budget is limited."
+        "text": "Particularly when the budget is limited."
       },
       {
         "type": "p",
-        "text": "Start with a clear priority. Track the enquiries coming in, review their quality, and use that information to improve the campaign."
+        "text": "Before starting a campaign, I’d look at three things."
       },
       {
         "type": "p",
-        "text": "SEO and Google Ads can also support each other. Paid search can provide useful data about which searches lead to enquiries, while SEO works toward longer-term organic visibility."
+        "text": "**The service.** Is this work you genuinely want more of?"
       },
       {
         "type": "p",
-        "text": "The right mix depends on your firm's goals, budget, and current search presence."
+        "text": "**The budget.** Can the firm afford to test and improve the campaign before deciding whether it works?"
+      },
+      {
+        "type": "p",
+        "text": "**The website.** Does the landing page clearly explain the service and give visitors an easy way to enquire?"
+      },
+      {
+        "type": "p",
+        "text": "That last point is often overlooked."
+      },
+      {
+        "type": "p",
+        "text": "You can pay to bring people to your website, but if the page doesn’t explain what the firm does, those clicks may achieve very little."
+      },
+      {
+        "type": "p",
+        "text": "I’d normally begin with a clear priority rather than spreading a small budget across every accounting service."
+      },
+      {
+        "type": "p",
+        "text": "Then review the enquiries."
+      },
+      {
+        "type": "p",
+        "text": "Are they coming from suitable businesses? Are they asking about the services you’re promoting? Are any becoming clients?"
+      },
+      {
+        "type": "p",
+        "text": "Paid search can also provide useful information for your broader SEO work."
+      },
+      {
+        "type": "p",
+        "text": "If certain searches consistently lead to good enquiries, that may help you decide which services and pages deserve more attention."
+      },
+      {
+        "type": "p",
+        "text": "SEO and Google Ads don’t have to compete with each other."
+      },
+      {
+        "type": "p",
+        "text": "They can serve different purposes within the same marketing strategy."
       },
       {
         "type": "h2",
@@ -1107,53 +1383,81 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "You do not need to publish a blog every week to build a useful accounting website."
+        "text": "There’s a common idea that a business needs to publish a new blog every week to keep Google happy."
       },
       {
         "type": "p",
-        "text": "Instead, think about the questions your team answers during client meetings."
+        "text": "I wouldn’t build an accounting firm’s content strategy around that."
       },
       {
         "type": "p",
-        "text": "A business owner might ask:"
+        "text": "Your accountants probably answer useful questions every day. Those conversations are a much better place to find article ideas."
+      },
+      {
+        "type": "p",
+        "text": "For example:"
       },
       {
         "type": "ul",
         "items": [
           "When is my corporate tax return due?",
           "Should I pay myself a salary or dividends?",
-          "What does a fractional CFO do?",
+          "What does a fractional CFO actually do?",
           "When should I register for GST?",
-          "What bookkeeping records should my company keep?"
+          "Which bookkeeping records does my company need to keep?"
         ]
       },
       {
         "type": "p",
-        "text": "These are useful starting points for articles."
+        "text": "These are practical questions with real consequences for business owners."
       },
       {
         "type": "p",
-        "text": "Good content gives people a clear answer and helps them understand when professional advice may be needed."
+        "text": "A useful article can explain the issue, show what someone needs to consider, and help them understand when professional advice may be necessary."
       },
       {
         "type": "p",
-        "text": "At Jensen CPA, for example, our content work has covered corporate tax filing, tax planning, and other questions relevant to Canadian business owners."
+        "text": "That is more valuable than publishing a general article about the benefits of accounting simply because a keyword tool recommends it."
+      },
+      {
+        "type": "h3",
+        "text": "Use the Expertise Already in Your Firm"
       },
       {
         "type": "p",
-        "text": "The aim is to make useful accounting information available while supporting the firm's core services."
+        "text": "We’ve taken this approach in our work with Jensen CPA."
       },
       {
         "type": "p",
-        "text": "It is also important that technical accounting content is accurate and kept up to date. Tax rules can change, and articles should be reviewed by someone qualified to advise on the subject."
+        "text": "The firm’s educational content has covered corporate tax filing, tax planning, and other matters relevant to Canadian business owners."
       },
       {
         "type": "p",
-        "text": "Google recommends content that demonstrates firsthand knowledge, uses reliable information, and genuinely helps readers."
+        "text": "The aim is to make the firm’s knowledge accessible while supporting the accounting services it provides."
       },
       {
         "type": "p",
-        "text": "Source: [Google Search Central — Creating Helpful, Reliable Content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)."
+        "text": "Of course, accuracy is important."
+      },
+      {
+        "type": "p",
+        "text": "Tax rules can change, and what applies to one business may not apply to another."
+      },
+      {
+        "type": "p",
+        "text": "Content dealing with accounting and tax matters should be checked by someone qualified to advise on the subject, especially when it involves specific rules or deadlines."
+      },
+      {
+        "type": "p",
+        "text": "Google also encourages publishers to create reliable content that demonstrates genuine knowledge and helps readers."
+      },
+      {
+        "type": "p",
+        "text": "My advice is fairly simple: don’t publish an article just to have another article."
+      },
+      {
+        "type": "p",
+        "text": "Publish it because there’s something useful worth explaining."
       },
       {
         "type": "h2",
@@ -1161,104 +1465,180 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A website getting more traffic is encouraging, but traffic alone does not tell you whether your marketing is working."
+        "text": "It’s satisfying to see website traffic increase."
       },
       {
         "type": "p",
-        "text": "Imagine two campaigns."
+        "text": "But it’s worth asking what those visitors are actually doing."
       },
       {
         "type": "p",
-        "text": "The first brings 100 visitors to your website, mostly people looking for general tax information."
+        "text": "Imagine two accounting marketing campaigns."
       },
       {
         "type": "p",
-        "text": "The second brings 20 visitors, including business owners looking for ongoing accounting support."
+        "text": "The first brings 100 people to your website. Most are searching for general tax information, and very few need an accountant."
       },
       {
         "type": "p",
-        "text": "The second campaign may be more valuable if those visitors become suitable clients."
+        "text": "The second brings 20 visitors. Several are business owners looking for ongoing accounting support."
       },
       {
         "type": "p",
-        "text": "This is why I recommend looking beyond website visits."
+        "text": "Which campaign would you rather have?"
       },
       {
         "type": "p",
-        "text": "Track the number of enquiries, the services people ask about, and how many enquiries become clients."
+        "text": "The answer depends on what happens next, of course. But the smaller group could be far more valuable if those visitors become suitable clients."
       },
       {
         "type": "p",
-        "text": "You can also use Google Search Console to see which pages receive clicks and which searches bring people to your website."
-      },
-      {
-        "type": "p",
-        "text": "But Search Console cannot tell you whether an enquiry becomes a paying client. That information needs to come from your own enquiry and client records."
+        "text": "This is why traffic shouldn’t be your only measure of success."
       },
       {
         "type": "h3",
-        "text": "A Simple Way to Track Lead Quality"
+        "text": "What Should You Track?"
       },
       {
         "type": "p",
-        "text": "When a new enquiry comes in, record:"
+        "text": "Start with the enquiries coming into your firm."
+      },
+      {
+        "type": "p",
+        "text": "Record what service each person needs, where they found you, and whether they’re a good fit."
+      },
+      {
+        "type": "p",
+        "text": "You might track:"
       },
       {
         "type": "ul",
         "items": [
-          "The service the person needs",
-          "Where they found your firm",
-          "Whether they are a good fit",
-          "Whether they become a client"
+          "The service the person enquired about",
+          "Whether they found you through Google, a referral, or another source",
+          "Whether the enquiry fits your preferred client profile",
+          "Whether the person becomes a client"
         ]
       },
       {
         "type": "p",
-        "text": "Over time, this can help you see which marketing activities lead to the types of clients you want."
+        "text": "Over time, this information can help you see which marketing activities are bringing in useful work."
       },
       {
         "type": "p",
-        "text": "You don't need complex reporting to start. A simple spreadsheet or client management system can be enough."
+        "text": "Google Search Console is also valuable."
+      },
+      {
+        "type": "p",
+        "text": "It can show which searches generate impressions, which pages receive clicks, and whether your search visibility is improving."
+      },
+      {
+        "type": "p",
+        "text": "But Search Console can’t tell you whether a visitor becomes a paying client."
+      },
+      {
+        "type": "p",
+        "text": "That information needs to come from your own enquiry records or client management system."
+      },
+      {
+        "type": "p",
+        "text": "And you don’t need an expensive reporting platform to start."
+      },
+      {
+        "type": "p",
+        "text": "A simple spreadsheet can be perfectly adequate until your tracking needs become more complex."
+      },
+      {
+        "type": "p",
+        "text": "The aim is to make better decisions, not produce the most impressive-looking dashboard."
       },
       {
         "type": "h2",
-        "text": "10. What We've Learned From Marketing Accounting Firms"
+        "text": "10. What We’ve Learned From Marketing Accounting Firms"
       },
       {
         "type": "p",
-        "text": "At Scale SEO, our work with accounting firms in Canada and Australia has reinforced one important lesson:"
+        "text": "Through our work with accounting firms in Canada and Australia, one lesson has become increasingly clear."
       },
       {
         "type": "p",
-        "text": "**A good accounting website should reflect the work the firm actually wants to win.**"
+        "text": "The website needs to reflect the work the accounting firm actually wants to win."
       },
       {
         "type": "p",
-        "text": "For [Jensen CPA in Calgary](/results/jensen-cpa), our work has included website redevelopment, technical SEO, and dedicated content for accounting services."
+        "text": "That may sound obvious, but it’s surprising how often the website tells a different story."
       },
       {
         "type": "p",
-        "text": "Comparing the first and latest 30-day periods (June–November 2026), Google Search impressions increased by 395% and organic clicks by 205%, as reported in our case study."
+        "text": "A firm might want established business clients while its homepage gives personal tax the most attention."
       },
       {
         "type": "p",
-        "text": "With [Empire Accountants in Brisbane](/results/empire-accountants), our work has focused on improving visibility for business accounting, tax, and advisory services through technical improvements, service pages, and content strategy."
+        "text": "Another might have strong advisory experience but only a short paragraph explaining what that means for a prospective client."
       },
       {
         "type": "p",
-        "text": "Priority searches have moved from page five to page one of Google."
+        "text": "These are the kinds of gaps we look for."
+      },
+      {
+        "type": "h3",
+        "text": "Jensen CPA — Calgary, Canada"
       },
       {
         "type": "p",
-        "text": "These results show improvements in search visibility. They do not, on their own, prove how many new clients were acquired."
+        "text": "For Jensen CPA, our work has included website redevelopment, technical SEO, and content focused on the firm’s core accounting services."
       },
       {
         "type": "p",
-        "text": "Each firm has different goals, and the marketing strategy needs to reflect them."
+        "text": "We developed a clearer website structure and expanded the information available to business owners looking for corporate tax, bookkeeping, and financial support."
       },
       {
         "type": "p",
-        "text": "That's why I believe understanding the accounting practice should come before choosing keywords or planning new pages."
+        "text": "Comparing the first and latest 30-day reporting periods between June and November 2026, Google Search impressions increased by 395% and organic clicks increased by 205%."
+      },
+      {
+        "type": "p",
+        "text": "These are search visibility results from the wider campaign, not figures attributable to one individual change."
+      },
+      {
+        "type": "p",
+        "text": "You can see more of the work in our [Jensen CPA case study](/results/jensen-cpa)."
+      },
+      {
+        "type": "h3",
+        "text": "Empire Accountants — Brisbane, Australia"
+      },
+      {
+        "type": "p",
+        "text": "Our work with Empire Accountants has focused on helping the firm improve its visibility for business accounting, tax, and advisory services."
+      },
+      {
+        "type": "p",
+        "text": "That has involved technical improvements, service-page development, and content strategy."
+      },
+      {
+        "type": "p",
+        "text": "Some priority searches have moved from page five to page one of Google."
+      },
+      {
+        "type": "p",
+        "text": "Again, those improvements matter, but rankings aren’t the end of the story."
+      },
+      {
+        "type": "p",
+        "text": "What matters to each firm is whether its online presence is helping it reach the businesses it wants to serve."
+      },
+      {
+        "type": "p",
+        "text": "These projects have also reminded us that there isn’t one standard accounting SEO strategy."
+      },
+      {
+        "type": "p",
+        "text": "Different firms have different services, clients, and growth plans."
+      },
+      {
+        "type": "p",
+        "text": "Understanding those differences should come before choosing keywords or planning the next website page."
       },
       {
         "type": "h2",
@@ -1266,11 +1646,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If your firm relies heavily on referrals or your website isn't attracting the clients you want, you don't need to change everything at once."
+        "text": "If your firm depends heavily on referrals, or your website isn’t attracting the clients you’d like to work with, there’s no need to change everything at once."
       },
       {
         "type": "p",
-        "text": "Start with three priorities."
+        "text": "I’d start with three things."
       },
       {
         "type": "p",
@@ -1278,35 +1658,35 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Next, review whether your website explains those services clearly."
+        "text": "Next, look at your website. Does it explain those services properly, or does it leave prospective clients with more questions than answers?"
       },
       {
         "type": "p",
-        "text": "Finally, check whether people can find those pages when searching on Google."
+        "text": "Then check whether people can actually find those pages when they search on Google."
       },
       {
         "type": "p",
-        "text": "From there, you can decide whether SEO, paid advertising, website improvements, or a combination makes the most sense."
+        "text": "You may discover that your website needs better service pages. Perhaps your Google Business Profile needs attention, or maybe paid search would help you reach a specific market while your SEO develops."
       },
       {
         "type": "p",
-        "text": "Good accounting firm marketing is not about reaching everyone. It's about making it easier for the right clients to find and choose your practice."
+        "text": "The right starting point depends on the firm."
       },
       {
         "type": "p",
-        "text": "At Scale SEO, we specialize in SEO and digital marketing for accounting firms, with experience across Canada and Australia."
+        "text": "Good accounting marketing isn’t about trying to reach everyone. It’s about helping the right people understand what you do and why your firm may be a good fit."
       },
       {
         "type": "p",
-        "text": "You can [explore our services](/services) or [get in touch](/contact) to discuss your firm's current search visibility and growth goals."
+        "text": "At [Scale SEO](/), we work with accounting firms across Canada and Australia, helping them improve their websites, search visibility, and ability to attract relevant enquiries."
+      },
+      {
+        "type": "p",
+        "text": "If you’re reviewing your firm’s marketing, you’re welcome to [get in touch](/contact) and tell us what you’re trying to achieve."
       },
       {
         "type": "h2",
         "text": "Sources & Further Reading"
-      },
-      {
-        "type": "p",
-        "text": "The following official resources support the guidance in this article."
       },
       {
         "type": "references",
@@ -1314,23 +1694,29 @@ export const posts: Post[] = [
           {
             "title": "Google Search Central — SEO Starter Guide",
             "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
-            "desc": "Google's guidance on website structure, useful content, links, and helping search engines understand a website."
+            "desc": "Google’s guidance on website structure, useful content, and helping search engines understand a website."
           },
           {
-            "title": "Google Business Profile — Tips to Improve Your Local Ranking",
+            "title": "Google Business Profile — Tips to Improve Your Local Ranking on Google",
             "href": "https://support.google.com/business/answer/7091",
-            "desc": "Explains how Google uses relevance, distance, and prominence when showing local business results."
+            "desc": "How relevance, distance, and prominence influence local search results."
+          },
+          {
+            "title": "Google Business Profile — Guidelines for Representing Your Business on Google",
+            "href": "https://support.google.com/business/answer/3038177",
+            "desc": "Google’s rules for accurate business names, addresses, and categories."
           },
           {
             "title": "Google Search Central — Creating Helpful, Reliable, People-First Content",
             "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
-            "desc": "Guidance on publishing original, accurate, trustworthy content that serves readers."
+            "desc": "Guidance on writing useful, trustworthy content that serves readers."
+          },
+          {
+            "title": "Scale SEO — Jensen CPA Case Study",
+            "href": "https://scaleseo.co/results/jensen-cpa",
+            "desc": "Firsthand details of Jensen CPA’s website redevelopment, content strategy, and reported search performance."
           }
         ]
-      },
-      {
-        "type": "p",
-        "text": "Article by [Corbin Jensen](/corbin-jensen), Founder of Scale SEO. Based on practical SEO and website development experience with accounting firms in Canada and Australia."
       }
     ]
   },
