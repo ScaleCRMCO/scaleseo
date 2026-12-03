@@ -360,7 +360,7 @@ export function Why() {
             <Image src="/images/calgary-skyline-bw.webp" alt="Black and white panorama of the downtown Calgary skyline" fill sizes="(max-width: 900px) 100vw, 620px" />
           </div>
           <div>
-            <p className={s.whyLabel}>Here&rsquo;s what sets us apart.</p>
+            <p className={s.whyLabel}>What sets us apart.</p>
             <div className={s.whyPoints}>
               {whyPoints.map((p) => (
                 <div key={p.title} className={s.whyPoint}>

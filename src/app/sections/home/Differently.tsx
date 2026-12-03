@@ -36,22 +36,22 @@ export const whyPoints: DiffPoint[] = [
   {
     icon: ICONS.chat,
     title: "Direct Communication",
-    body: "Work directly with the specialist managing your campaign. You’ll always know who is executing the work, what we’re focusing on, and how your budget is being used.",
+    body: "You will work directly with the specialist managing your campaign. You will always know who is responsible, what we are focused on, and how your budget is allocated.",
   },
   {
     icon: ICONS.briefcase,
     title: "Deep Experience With Accounting Services",
-    body: "We’ve built websites and search campaigns covering corporate tax, assurance, bookkeeping, fractional CFO, and business advisory services for practices across Canada.",
+    body: "We have developed websites and search campaigns for corporate tax, assurance, bookkeeping, fractional CFO, and business advisory services for practices across Canada and internationally.",
   },
   {
     icon: ICONS.calendar,
     title: "Flexible Monthly Agreements",
-    body: "Our ongoing SEO services operate on straightforward month-to-month agreements, with no lengthy contracts or hidden lock-ins.",
+    body: "We offer month-to-month SEO services, with no long-term contracts or hidden commitments.",
   },
   {
     icon: ICONS.chart,
     title: "Focused on Business Results",
-    body: "We measure progress through high-intent search visibility, relevant traffic, and qualified client enquiries—not vanity metrics or rankings alone.",
+    body: "We measure progress by high-intent search visibility, relevant traffic, and qualified client leads, rather than vanity metrics or rankings.",
   },
 ];
 
