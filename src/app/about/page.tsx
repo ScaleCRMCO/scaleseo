@@ -31,10 +31,22 @@ const CASES: Case[] = [
 ];
 
 const APART = [
-  { title: "100% Accounting & Advisory Focus", body: "We already understand the difference between a Notice to Reader, a Review Engagement, and a corporate tax restructure. You never waste billable hours teaching us what your firm actually sells." },
-  { title: "Founder-Led Execution", body: "You work directly with founder Corbin Jensen from day one. The person building your roadmap is the exact same specialist fixing your technical SEO, structuring your service pages, and tracking your leads." },
-  { title: "Built for Google and AI Search", body: "Search is no longer just ten blue links. We structure your firm’s website and entity signals so you rank on Google and get recommended inside ChatGPT, Perplexity, and Google AI Overviews." },
-  { title: "Month-to-Month Accountability", body: "We do not lock firms into 12-month contracts. You stay because your pipeline is growing, and you retain 100% ownership of your website, content, and analytics from day one." },
+  {
+    "title": "100% Accounting & Advisory Focus",
+    "body": "We understand the difference between a Notice to Reader, a Review Engagement, and a corporate tax restructure. You won’t have to spend your time explaining what your business does."
+  },
+  {
+    "title": "Founder-Led Execution",
+    "body": "From the start, you’ll work directly with founder Corbin Jensen. The same person who plans your strategy also handles your technical SEO, organizes your service pages, and tracks your leads."
+  },
+  {
+    "title": "Built for Google and AI Search",
+    "body": "Search is more than just a list of links. We organize your firm’s website and signals so you show up on Google, ChatGPT, Perplexity, and Google AI Overviews."
+  },
+  {
+    "title": "Month-to-Month Accountability",
+    "body": "We never lock you into a 12-month contract. You stay because your pipeline grows. From day one, you fully own your site, your content, and your analytics."
+  }
 ];
 
 export const metadata: Metadata = {
@@ -50,25 +62,25 @@ const principles = [
   {
     "title": "Understand the Business First",
     "body": [
-      "Before recommending anything, we want to know how your business operates, which clients you want to reach, and what success actually looks like for you."
+      "Before making any recommendations, we take time to learn how your business works, who your audience is, and what success looks like for you."
     ]
   },
   {
     "title": "Strategy Is Only the Beginning",
     "body": [
-      "A good plan means very little if nobody puts it into practice. We take responsibility for the technical improvements, content, and website changes needed to move the work forward."
+      "A good plan only matters if it’s put into action. We handle the technical updates, content, and website changes needed to keep things moving forward."
     ]
   },
   {
     "title": "No Smoke and Mirrors",
     "body": [
-      "You’ll know what we’re working on, why it matters, and how things are progressing. We report on meaningful performance, explain what’s working, and are upfront when something needs to change."
+      "We keep you updated on what we’re doing, why it matters, and how things are going. You’ll see reports on what counts, know what’s working, and get honest feedback when changes are needed."
     ]
   },
   {
     "title": "Relationships Over Contracts",
     "body": [
-      "We work on flexible month-to-month SEO agreements, without unnecessary lock-ins. Your website, content, and business data remain yours.",
+      "We offer flexible month-to-month SEO agreements without unnecessary lock-ins. Your website, content, and business data remain yours.",
       "We believe the work should be the reason you stay."
     ]
   }
@@ -264,7 +276,7 @@ export default function AboutPage() {
               <Eyebrow>Our principles</Eyebrow>
               <h2 className={v.h2}>How We Work</h2>
             </div>
-            <p className={v.p}>Good work doesn&rsquo;t need to be complicated. These are the principles behind every Scale SEO engagement.</p>
+            <p className={v.p}>We believe good work should be simple. This idea guides everything we do at Scale SEO.</p>
           </div>
           <ol className={`${v.cards} ${v.cols4}`}>
             {principles.map((p, i) => (
