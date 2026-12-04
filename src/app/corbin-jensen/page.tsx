@@ -157,56 +157,60 @@ export default function CorbinJensenPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileJsonLd) }} />
 
       {/* Hero — Bilberrry: side label, name, two-column intro, signature */}
-      <header className={styles.hero}>
-        <div className={styles.side}>
-          <div className={styles.crumbs}>
-            <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Corbin Jensen" }]} schema={false} />
+      {/* Hero — Bilberrry approach page: side label + title/intro, then a
+          three-column row (text / tall portrait / bottom-aligned quote) */}
+      <header className={styles.bh}>
+        <div className={styles.bhTop}>
+          <div className={styles.side}>
+            <div className={styles.crumbs}>
+              <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Corbin Jensen" }]} schema={false} />
+            </div>
+            <span className={styles.sideLabel}>Founder bio</span>
           </div>
-          <span className={styles.sideLabel}>Founder bio</span>
+          <div className={styles.bhIntro}>
+            <h1 className={styles.name}>Corbin Jensen</h1>
+            <p className={styles.role}>Founder &amp; SEO Specialist at Scale SEO</p>
+            <p className={styles.bhLead}>Corbin Jensen is the founder of Scale SEO, an independent SEO consultancy based in Calgary, Alberta. He works directly with professional service and B2B businesses across Canada and internationally, helping them improve their Google Search visibility through technical SEO, content strategy, website development, and ongoing optimization.</p>
+            <p className={styles.bhLead2}>His experience includes working with accounting firms, consultants, contractors, and local service businesses in Canadian and Australian markets.</p>
+          </div>
         </div>
-        <div>
-          <h1 className={styles.name}>Corbin Jensen</h1>
-          <p className={styles.role}>Founder &amp; SEO Specialist at Scale SEO</p>
-          <div className={styles.cols}>
-            <div className={styles.col}>
-              <p className={styles.lead}>Corbin Jensen is the founder of Scale SEO, an independent SEO consultancy based in Calgary, Alberta.</p>
-              <p>He works directly with professional service and B2B businesses across Canada and internationally, helping them improve their Google Search visibility through technical SEO, content strategy, website development, and ongoing optimization.</p>
+
+        <div className={styles.bhRow}>
+          <div className={styles.bhText}>
+            <div>
+              <span className={styles.num}>/ 01</span>
+              <h2 className={styles.bhH2}>Background &amp; SEO Experience</h2>
+              <div className={styles.bhBody}>
+                <p>Corbin developed his SEO experience through hands-on work improving business websites, researching search opportunities, and implementing changes directly.</p>
+                <p>Before establishing Scale SEO in Calgary in 2025, he worked with businesses in Australia on local SEO, website development, and organic search strategy.</p>
+                <p>Today, his work focuses primarily on professional service and B2B businesses, particularly accounting and advisory firms.</p>
+                <p>Unlike a traditional agency account manager, Corbin remains directly involved in each client&rsquo;s SEO strategy, website improvements, and performance analysis.</p>
+              </div>
             </div>
-            <div className={styles.col}>
-              <p>His experience includes working with accounting firms, consultants, contractors, and local service businesses in Canadian and Australian markets.</p>
-              <p className={styles.location}>Calgary, Alberta &middot; Serving Canada &amp; International Clients</p>
+            <div className={styles.bhFacts}>
+              <strong>At a glance:</strong>
+              <span>&ndash; Calgary, Alberta</span>
+              <span>&ndash; Serving Canada &amp; International Clients</span>
+              <span>&ndash; Founder &amp; SEO Specialist</span>
+              <div className={styles.btns}>
+                <Btn href="/contact" tone="navy">Contact Corbin</Btn>
+                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={v.textLink}>LinkedIn <VCorner /></a>
+              </div>
             </div>
           </div>
-          <div className={styles.btns}>
-            <Btn href="/contact" tone="navy">Contact Corbin</Btn>
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={v.textLink}>LinkedIn <VCorner /></a>
-          </div>
+
+          <figure className={styles.bhImg}>
+            <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and SEO specialist at Scale SEO" fill priority sizes="(max-width: 900px) 90vw, 480px" />
+          </figure>
+
+          <figure className={styles.bhQuote}>
+            <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V21C0 9.6 6.4 2.4 18 0l2 5.4C13.4 7.6 10.4 11.6 10 17h9v19H0zm28 0V21C28 9.6 34.4 2.4 46 0l2 5.4C41.4 7.6 38.4 11.6 38 17h9v19H28z" fill="currentColor" /></svg>
+            <blockquote>I believe good SEO starts with understanding the business, not simply creating a list of keywords.</blockquote>
+            <figcaption><strong>Corbin Jensen</strong><span>Founder, Scale SEO</span></figcaption>
+            <Link href="/about" className={v.textLink}>Learn More About Scale SEO <VCorner /></Link>
+          </figure>
         </div>
       </header>
-
-      {/* Portrait card + background — Bilberrry leadership card */}
-      <section className={styles.sec}>
-        <div className={styles.side}><span className={styles.sideLabel}>Background</span></div>
-        <div className={styles.bgGrid}>
-          <figure className={styles.card}>
-            <div className={styles.cardImg}>
-              <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and SEO specialist at Scale SEO" fill priority sizes="(max-width: 900px) 90vw, 360px" />
-            </div>
-            <figcaption>
-              <span>Founder &amp; SEO Specialist</span>
-              <strong>Corbin Jensen</strong>
-            </figcaption>
-          </figure>
-          <div className={styles.col}>
-            <h2 className={styles.h2}>Background &amp; SEO Experience</h2>
-            <p className={styles.lead}>Corbin developed his SEO experience through hands-on work improving business websites, researching search opportunities, and implementing changes directly.</p>
-            <p>Before establishing Scale SEO in Calgary in 2025, he worked with businesses in Australia on local SEO, website development, and organic search strategy.</p>
-            <p>Today, his work focuses primarily on professional service and B2B businesses, particularly accounting and advisory firms.</p>
-            <p>Unlike a traditional agency account manager, Corbin remains directly involved in each client&rsquo;s SEO strategy, website improvements, and performance analysis.</p>
-            <Link href="/about" className={v.textLink}>Learn More About Scale SEO <VCorner /></Link>
-          </div>
-        </div>
-      </section>
 
       {/* Expertise — ruled numbered rows */}
       <section className={styles.sec}>

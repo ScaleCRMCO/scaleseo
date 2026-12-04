@@ -71,3 +71,36 @@
   .sec, .navy { padding-top: 64px; padding-bottom: 64px; }
   .sign { align-items: flex-start; text-align: left; }
 }
+
+/* Hero — Bilberrry approach layout */
+.bh { max-width: 1360px; margin: 0 auto; padding: 140px 40px 112px; color: #081423; }
+.bhTop { display: grid; grid-template-columns: 1fr 2.4fr; gap: 64px; }
+.bhIntro { max-width: 820px; }
+.bhLead { margin: 28px 0 0; font-size: 20px; line-height: 1.55; color: rgba(8, 20, 35, 0.72); }
+.bhLead2 { margin: 16px 0 0; font-size: 17px; line-height: 1.65; color: rgba(8, 20, 35, 0.6); }
+.bhRow { display: grid; grid-template-columns: 1fr 1.05fr 0.85fr; gap: 56px; margin: 112px 0 0 8%; align-items: stretch; }
+.bhText { display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
+.bhH2 { margin: 14px 0 20px; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
+.bhBody { display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.7; color: rgba(8, 20, 35, 0.72); }
+.bhBody p { margin: 0; }
+.bhFacts { display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.5; color: rgba(8, 20, 35, 0.72); }
+.bhFacts strong { color: #081423; font-weight: 600; margin-bottom: 2px; }
+.bhFacts .btns { margin-top: 24px; }
+.bhImg { position: relative; margin: 0; min-height: 560px; overflow: hidden; background: #F1F3F6; }
+.bhImg img { object-fit: cover; object-position: center top; filter: grayscale(1); transition: filter 0.4s ease; }
+.bhImg:hover img { filter: none; }
+.bhQuote { align-self: end; display: flex; flex-direction: column; gap: 16px; margin: 0; padding-left: 32px; border-left: 1px solid rgba(8, 20, 35, 0.15); }
+.bhQuote > svg { width: 30px; height: 22px; color: #0099FF; }
+.bhQuote blockquote { margin: 0; font-size: 19px; line-height: 1.5; font-weight: 500; letter-spacing: -0.01em; color: #081423; }
+.bhQuote figcaption { display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: rgba(8, 20, 35, 0.6); }
+.bhQuote figcaption strong { font-size: 16px; color: #081423; }
+@media (max-width: 1000px) {
+  .bhRow { grid-template-columns: 1fr 1fr; margin-left: 0; }
+  .bhQuote { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .bh { padding: 112px 20px 72px; }
+  .bhTop, .bhRow { grid-template-columns: 1fr; gap: 32px; }
+  .bhRow { margin-top: 56px; }
+  .bhImg { min-height: 0; aspect-ratio: 4 / 5; order: -1; }
+}
