@@ -88,3 +88,16 @@
   .apartRows { margin-left: 0; }
   .apartRow { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* Swapped sections: founder on navy, "What Sets" on white */
+.founderDark .role { color: #0099FF; }
+.founderDark .linkedin { color: #FEFEFE; }
+.founderDark .linkedin:hover { color: #0099FF; }
+.founderDark .signature { color: #FEFEFE; }
+.founderDark .card figcaption strong { color: #FEFEFE; }
+.apartLight { padding-top: 112px; }
+.apartLight .apartH2, .apartLight .apartTitle { color: #081423; }
+.apartLight .apartRow { border-top-color: rgba(8, 20, 35, 0.12); }
+.apartLight .apartRow:last-child { border-bottom-color: rgba(8, 20, 35, 0.12); }
+.apartLight .apartRow p { color: rgba(8, 20, 35, 0.72); }
+@media (max-width: 900px) { .apartLight { padding-top: 72px; } }

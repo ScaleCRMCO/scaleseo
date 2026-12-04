@@ -8,12 +8,6 @@ import Signature from "../components/Signature";
 import { Cases, type Case } from "../sections/v3/Sections";
 import styles from "./page.module.css";
 
-const LOGOS = [
-  { src: "/images/client-logo-jensen-cpa.png", alt: "Jensen CPA", h: 24 },
-  { src: "/images/client-logo-kinsmen-consulting.png", alt: "Kinsmen Consulting Limited", h: 28 },
-  { src: "/images/client-logo-empire-accountants.png", alt: "Empire Accountants", h: 40 },
-];
-
 const CASES: Case[] = [
   {
     href: "/results/jensen-cpa",
@@ -196,38 +190,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* What sets us apart — Mamba about page: logo marquee, corner mark +
-          large heading, then ruled label/answer rows on navy */}
-      <section className={`${v.navy} ${styles.apartSec}`} data-nav="dark">
-        <div className={styles.marquee} aria-label="Selected clients">
-          <div className={styles.track}>
-            {[0, 1, 2, 3].map((n) => LOGOS.map((l) => (
-              <div key={`${n}${l.src}`} className={styles.logoCell} aria-hidden={n > 0 || undefined}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={l.src} alt={n ? "" : l.alt} style={{ height: l.h }} />
-              </div>
-            )))}
-          </div>
-        </div>
-        <div className={v.wrap}>
-          <svg className={styles.apartMark} viewBox="0 0 366 366" fill="none" stroke="#0099FF" aria-hidden="true">
-            <circle cx="183" cy="183" r="164" strokeWidth="44" />
-            <path d="M101 139 H224.5 V262" strokeWidth="46" />
-          </svg>
-          <h2 className={styles.apartH2}>What Sets Our Work Apart</h2>
-          <div className={styles.apartRows}>
-            {APART.map((x) => (
-              <div key={x.title} className={styles.apartRow}>
-                <h3 className={styles.apartTitle}>{x.title}</h3>
-                <p>{x.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Founder — Bilberrry: side label, title, two-column text, signature, profile card */}
-      <section className={`${v.white} ${v.sec}`}>
+      {/* Founder — Bilberrry: side label, title, two-column text, signature, profile card (navy) */}
+      <section className={`${v.navy} ${v.sec} ${styles.founderDark}`} data-nav="dark">
         <div className={v.wrap}>
           <div className={styles.labelled}>
             <span className={styles.sideLabel}>The founder</span>
@@ -255,12 +219,32 @@ export default function AboutPage() {
                     <strong>Corbin Jensen</strong>
                   </figcaption>
                   <div className={styles.cardBtns}>
-                    <Btn href="https://www.linkedin.com/in/corbin-jensen-seo/" external tone="navy">Connect on LinkedIn</Btn>
+                    <Btn href="https://www.linkedin.com/in/corbin-jensen-seo/" external tone="light">Connect on LinkedIn</Btn>
                     <Link href="/corbin-jensen" className={styles.linkedin}>Read Full Bio</Link>
                   </div>
                 </figure>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* What sets us apart — Mamba about page: corner mark + large heading,
+          then ruled label/answer rows (white) */}
+      <section className={`${v.white} ${styles.apartSec} ${styles.apartLight}`}>
+        <div className={v.wrap}>
+          <svg className={styles.apartMark} viewBox="0 0 366 366" fill="none" stroke="#0099FF" aria-hidden="true">
+            <circle cx="183" cy="183" r="164" strokeWidth="44" />
+            <path d="M101 139 H224.5 V262" strokeWidth="46" />
+          </svg>
+          <h2 className={styles.apartH2}>What Sets Our Work Apart</h2>
+          <div className={styles.apartRows}>
+            {APART.map((x) => (
+              <div key={x.title} className={styles.apartRow}>
+                <h3 className={styles.apartTitle}>{x.title}</h3>
+                <p>{x.body}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
