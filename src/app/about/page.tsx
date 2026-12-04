@@ -177,14 +177,19 @@ export default function AboutPage() {
       {/* Statement — narrow centred column, rule, two paragraphs */}
       <section className={`${v.white} ${styles.statementSec}`}>
         <div className={`${v.wrap} ${styles.narrow}`}>
-          <h2 className={styles.big}>Why We Focus Exclusively on Accounting</h2>
+          <h2 className={styles.big}>The Story Behind Scale SEO</h2>
           <div className={styles.mambaCols}>
             <div>
-              <p>Most SEO agencies treat CPA firms just like they would a local plumber or an online store. They focus on getting lots of cheap blog traffic, but that kind of traffic rarely turns into corporate tax or fractional CFO clients.</p>
+              <p>Scale SEO began in 2025 with just an idea and a laptop at a café in Australia.</p>
+              <p>When he was 24, Corbin Jensen wanted to start something of his own. He got interested in digital marketing and web development, and saw a chance to create a different kind of agency. He wanted it to be more personal and practical, and to really get involved with the businesses it helped.</p>
+              <p>What began as a solo project soon turned into a consultancy working with businesses across Australia and Canada.</p>
+              <p>As Corbin moved between the two countries, he kept building his skills in SEO, website development, and digital marketing by working with accounting firms, professional services, and trade businesses.</p>
             </div>
             <div>
-              <p>Scale SEO was created to solve this problem. We&rsquo;re based in Calgary and help accounting firms across Canada reach business owners who are ready to switch accountants, plan a corporate sale, or hire an outsourced controller.</p>
-              <p>We never assign junior account managers, charge inflated retainers, or use recycled content templates. Instead, we build every campaign from scratch, focusing on your firm&rsquo;s margins, compliance needs, and ideal clients.</p>
+              <p>Those first projects were part of the business&rsquo;s early days. Working with so many different industries made it clear that good marketing isn&rsquo;t about using the same approach for everyone. It&rsquo;s about understanding each business, what it does, and the value it offers to the people who need it.</p>
+              <p>Over time, we started to focus more on accounting firms. Working with companies like Jensen CPA in Calgary and Empire Accountants in Brisbane gave us real insight into the marketing challenges that accounting and financial services firms face.</p>
+              <p>Today, Scale SEO remains an independent consultancy based in Calgary, and we work with clients across Canada and internationally.</p>
+              <p>We&rsquo;ve grown since those early days, but our approach hasn&rsquo;t changed much: stay involved, do good work, and build real relationships with the businesses we help.</p>
             </div>
           </div>
           <Btn href="/contact">I&rsquo;m ready to be impressed</Btn>
