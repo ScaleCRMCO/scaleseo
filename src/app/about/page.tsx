@@ -200,10 +200,10 @@ export default function AboutPage() {
               <p className={styles.role}><em>Founder &amp; Principal SEO Strategist</em></p>
               <div className={styles.founderGrid}>
                 <div className={styles.founderText}>
-                  <p className={v.p}>Corbin Jensen founded Scale SEO in Calgary with a straightforward standard: accounting firms deserve senior-level search execution without agency runaround.</p>
-                  <p className={v.p}>His background spans technical SEO, custom web development, content architecture, and paid search&mdash;working directly with accounting and advisory practices across Canada and internationally to turn underperforming websites into reliable client acquisition channels.</p>
+                  <p className={v.p}>Corbin Jensen founded Scale SEO in Calgary with one simple idea: accounting firms deserve senior-level search expertise without the usual agency hassle.</p>
+                  <p className={v.p}>He has experience in technical SEO, custom web development, content architecture, and paid search. Corbin has worked with accounting and advisory firms across Canada and abroad, helping them turn their websites into real client acquisition tools.</p>
                   <blockquote className={v.quote}>
-                    <p>&ldquo;Accounting partners are analytical by nature. They do not want marketing jargon or vague promises&mdash;they want a clear plan, clean execution, and a measurable return on their investment. That is how we run every single engagement.&rdquo;</p>
+                    <p>&ldquo;Accounting partners are analytical by nature. They prefer straightforward communication over marketing jargon and vague promises. They want a clear plan, solid execution, and proof of results. That&rsquo;s how we approach every project.&rdquo;</p>
                   </blockquote>
                   <div className={styles.sign}>
                     <Signature className={styles.signature} />
