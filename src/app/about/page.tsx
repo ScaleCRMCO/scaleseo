@@ -154,7 +154,7 @@ export default function AboutPage() {
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} schema={false} />
           </div>
           <h1 className={styles.h1}>About Scale SEO</h1>
-          <p className={styles.heroLead}>We are a Calgary-based search consultancy helping CPA practices, tax firms, and bookkeepers win high-value business clients through technical SEO, AI search visibility, and conversion-focused web development.</p>
+          <p className={styles.heroLead}>We&rsquo;re a Calgary-based search consultancy helping CPA practices, tax firms, and bookkeepers attract high-value clients through technical SEO, AI search visibility, and conversion-focused web development across Canada &amp; internationally.</p>
           <div className={styles.heroCta}>
             <Btn href="/results">View Our Client Results</Btn>
           </div>
@@ -180,11 +180,11 @@ export default function AboutPage() {
           <h2 className={styles.big}>Why We Focus Exclusively on Accounting</h2>
           <div className={styles.mambaCols}>
             <div>
-              <p>Most SEO agencies treat a CPA firm the exact same way they treat a local plumber or an e-commerce store. They chase cheap, high-volume blog traffic that never turns into a corporate tax or fractional CFO retainer.</p>
+              <p>Most SEO agencies treat CPA firms just like they would a local plumber or an online store. They focus on getting lots of cheap blog traffic, but that kind of traffic rarely turns into corporate tax or fractional CFO clients.</p>
             </div>
             <div>
-              <p>Scale SEO exists to fix that. Based in Calgary, we partner with accounting practices across Canada to capture high-intent search demand&mdash;the exact moments a business owner is looking to switch accountants, structure a corporate sale, or hire an outsourced controller.</p>
-              <p>We do not use junior account managers, bloated retainers, or recycled content templates. Every campaign is built from the ground up around your firm&rsquo;s margins, compliance standards, and ideal client profile.</p>
+              <p>Scale SEO was created to solve this problem. We&rsquo;re based in Calgary and help accounting firms across Canada reach business owners who are ready to switch accountants, plan a corporate sale, or hire an outsourced controller.</p>
+              <p>We never assign junior account managers, charge inflated retainers, or use recycled content templates. Instead, we build every campaign from scratch, focusing on your firm&rsquo;s margins, compliance needs, and ideal clients.</p>
             </div>
           </div>
           <Btn href="/contact">I&rsquo;m ready to be impressed</Btn>
