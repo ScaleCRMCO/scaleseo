@@ -104,3 +104,10 @@
   .bhRow { margin-top: 56px; }
   .bhImg { min-height: 0; aspect-ratio: 4 / 5; order: -1; }
 }
+
+/* Navy hero (About page founder design) */
+.navyHero { padding-top: 140px !important; }
+.heroCrumbs { margin-bottom: 40px; }
+.heroCrumbs a, .heroCrumbs span, .heroCrumbs li { color: rgba(254, 254, 254, 0.6) !important; }
+@media (max-width: 900px) { .navyHero { padding-top: 112px !important; } }
+.col .h2 { color: #081423; }
