@@ -33,7 +33,7 @@ export const posts: Post[] = [
     "metaTitle": "Accounting Firm Website Structure: SEO Guide | Scale SEO",
     "description": "Learn how to structure an accounting firm website with dedicated service pages, clear navigation, and internal links. Includes practical CPA website examples.",
     "date": "2026-11-27T09:00:00-07:00",
-    "readTime": "11 min read",
+    "readTime": "12 min read",
     "category": "Accounting Firm Marketing",
     "excerpt": "How to organize an accounting firm website around its services, with dedicated service pages, clear navigation, and useful internal links.",
     "schema": {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://scaleseo.co/blog/accounting-firm-website-structure#article", "headline": "How to Structure an Accounting Firm Website for SEO", "description": "Learn how to structure an accounting firm website with dedicated service pages, clear navigation, internal links, and practical examples from a Canadian CPA firm.", "url": "https://scaleseo.co/blog/accounting-firm-website-structure", "datePublished": "2026-11-27T09:00:00-07:00", "dateModified": "2026-11-27T09:00:00-07:00", "inLanguage": "en-CA", "author": {"@id": "https://scaleseo.co/corbin-jensen#person"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "mainEntityOfPage": {"@id": "https://scaleseo.co/blog/accounting-firm-website-structure#webpage"}, "isPartOf": {"@id": "https://scaleseo.co/#website"}, "articleSection": "Accounting Firm SEO", "keywords": ["Accounting Firm Website Structure", "Accounting Firm SEO", "CPA Website SEO", "Accounting Website Architecture", "Internal Linking", "Accounting Service Pages"], "about": [{"@type": "Thing", "name": "Search Engine Optimization"}, {"@type": "Thing", "name": "Website Architecture"}, {"@type": "Thing", "name": "Accounting Firm Marketing"}], "mentions": [{"@type": "Organization", "name": "Jensen CPA", "url": "https://www.jensencpa.ca/"}], "citation": ["https://developers.google.com/search/docs/fundamentals/seo-starter-guide", "https://developers.google.com/search/docs/crawling-indexing/links-crawlable", "https://developers.google.com/search/docs/fundamentals/creating-helpful-content", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations.html", "https://scaleseo.co/results/jensen-cpa"]}, {"@type": "WebPage", "@id": "https://scaleseo.co/blog/accounting-firm-website-structure#webpage", "url": "https://scaleseo.co/blog/accounting-firm-website-structure", "name": "How to Structure an Accounting Firm Website for SEO | Scale SEO", "description": "A practical guide to accounting firm website structure, service pages, internal linking, and SEO, with examples from Jensen CPA.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://scaleseo.co/#website"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "mainEntity": {"@id": "https://scaleseo.co/blog/accounting-firm-website-structure#article"}, "breadcrumb": {"@id": "https://scaleseo.co/blog/accounting-firm-website-structure#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://scaleseo.co/blog/accounting-firm-website-structure#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://scaleseo.co/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://scaleseo.co/blog"}, {"@type": "ListItem", "position": 3, "name": "How to Structure an Accounting Firm Website for SEO", "item": "https://scaleseo.co/blog/accounting-firm-website-structure"}]}, {"@type": "Person", "@id": "https://scaleseo.co/corbin-jensen#person", "name": "Corbin Jensen", "url": "https://scaleseo.co/corbin-jensen", "jobTitle": "Founder & SEO Specialist", "worksFor": {"@id": "https://scaleseo.co/#organization"}, "sameAs": ["https://www.linkedin.com/in/corbin-jensen-seo/"]}]},
@@ -47,31 +47,31 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "An accounting firm can offer excellent services and still struggle to attract new clients through Google."
+        "text": "An accounting firm might offer excellent service but still struggle to attract new clients through Google."
       },
       {
         "type": "p",
-        "text": "Sometimes, the problem isn’t the quality of the work or even the amount of information on the website. It’s how that information is organized."
+        "text": "Often, the issue isn’t the quality of work or the amount of information on the website. The real challenge is how that information is organized."
       },
       {
         "type": "p",
-        "text": "Corporate tax, bookkeeping, payroll, and business advisory services all meet different needs. When they’re grouped onto one general page, potential clients may struggle to find the help they’re looking for."
+        "text": "Corporate tax, bookkeeping, payroll, and business advisory each have their own requirements. If you list them all on one general page, potential clients may struggle to understand exactly what your firm offers."
       },
       {
         "type": "p",
-        "text": "Search engines can also have a harder time understanding which pages are most relevant to each service."
+        "text": "Search engines can also have trouble figuring out which pages are most relevant to each service."
       },
       {
         "type": "p",
-        "text": "A clear website structure helps solve both problems."
+        "text": "A clear website structure can solve both of these problems."
       },
       {
         "type": "p",
-        "text": "For Canadian accounting firms, that means building a website around the services they provide, the clients they want to reach, and the questions those clients ask."
+        "text": "For Canadian accounting firms, this means building a website focused on the services you offer, the clients you want to reach, and the questions those clients are likely to ask."
       },
       {
         "type": "p",
-        "text": "Here’s how to approach it."
+        "text": "Here’s how you can approach this."
       },
       {
         "type": "h2",
@@ -79,39 +79,39 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Your website structure is the way its pages are organized and connected."
+        "text": "Website structure refers to how your pages are arranged and linked together."
       },
       {
         "type": "p",
-        "text": "Think of it as a map."
+        "text": "You can think of it like a map."
       },
       {
         "type": "p",
-        "text": "A visitor should be able to start on your homepage, find the accounting service they need, and understand how to contact your firm without searching through several unrelated pages."
+        "text": "A visitor should be able to start at your homepage and easily find the accounting service they need, along with clear contact information. They shouldn’t have to sift through unrelated pages to get what they’re looking for."
       },
       {
         "type": "p",
-        "text": "Google also follows links to discover pages and understand how they relate to one another."
+        "text": "Google also uses links to understand your pages and how they relate to each other."
       },
       {
         "type": "p",
-        "text": "When important services have clear pages and useful internal links, it’s easier for both visitors and search engines to navigate the website."
+        "text": "When your important services have clear pages and helpful internal links, it’s much easier for both users and search engines to navigate your site."
       },
       {
         "type": "p",
-        "text": "This is especially important for accounting firms offering a wide range of services."
+        "text": "This is especially important for accounting firms that offer a wide range of services."
       },
       {
         "type": "p",
-        "text": "Someone looking for a corporate tax accountant may have little interest in personal tax preparation. A business seeking a fractional CFO may need a very different level of support from someone looking for basic bookkeeping."
+        "text": "Someone over 30 searching for a corporate tax accountant probably isn’t interested in personal tax. A business seeking a fractional CFO needs something very different from someone just looking for bookkeeping help."
       },
       {
         "type": "p",
-        "text": "Your website should reflect those differences."
+        "text": "Your website should reflect these differences."
       },
       {
         "type": "p",
-        "text": "The goal isn’t to create as many pages as possible. It’s to give every important service a clear place on the website."
+        "text": "The aim isn’t to produce as many pages as we can. It’s to ensure that every key service has a clear home on the site."
       },
       {
         "type": "h2",
@@ -119,19 +119,19 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Before changing your website, consider which services matter most to your practice."
+        "text": "Before you go changing your website, think about which services are most important to your practice."
       },
       {
         "type": "p",
-        "text": "Not every accounting firm wants the same type of client."
+        "text": "Not every accounting firm is looking for the same type of client."
       },
       {
         "type": "p",
-        "text": "Some focus on personal tax returns. Others want ongoing relationships with established businesses that need corporate tax, bookkeeping, payroll, or financial advice."
+        "text": "Some are after the personal tax returns, others are after the ongoing relationship with the businesses that they already have in place (the ones that require corporate tax, bookkeeping, payroll and all the various bits of financial advice)."
       },
       {
         "type": "p",
-        "text": "Your website should reflect the direction of your firm."
+        "text": "Your site should be in line with the direction of your company."
       },
       {
         "type": "p",
@@ -150,23 +150,23 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "These services should be easy to find from the main navigation or a dedicated services section."
+        "text": "These should be easily discoverable from the main navigation or a dedicated Services section."
       },
       {
         "type": "p",
-        "text": "Personal tax can still have its own page, but it doesn’t need to receive the same emphasis if it isn’t a growth priority."
+        "text": "Personal tax can of course still have its own page, it just doesn’t need the same level of emphasis if it’s not a growth priority."
       },
       {
         "type": "p",
-        "text": "This decision should come before keyword research or website design."
+        "text": "This should be the decision taken prior to any keyword research or website design."
       },
       {
         "type": "p",
-        "text": "As we discuss in our guide to [marketing an accounting firm](/blog/accounting-firm-marketing), attracting the right clients often matters more than attracting the highest number of visitors."
+        "text": "As we discuss in our guide to [marketing an accounting firm](/blog/accounting-firm-marketing), getting the right clients is often far more important than just getting the highest number of visitors."
       },
       {
         "type": "p",
-        "text": "Website structure is only one part of a successful strategy. Our guide to [how accounting firms can rank on Google in Canada](/blog/how-accounting-firms-rank-on-google-in-canada) explains the wider role of content, technical SEO, and search visibility."
+        "text": "Website structure is only one element of a successful strategy. Our guide on [how accounting firms can get ranked on Google in Canada](/blog/how-accounting-firms-rank-on-google-in-canada) goes beyond website structure to look at the role of content, technical SEO and search visibility."
       },
       {
         "type": "h2",
@@ -174,11 +174,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A useful accounting website doesn’t need a complicated menu."
+        "text": "A useful accounting website won’t need a complicated menu."
       },
       {
         "type": "p",
-        "text": "For many firms, a simple structure is enough."
+        "text": "For a lot of organizations a simple structure is quite sufficient."
       },
       {
         "type": "h3",
@@ -186,11 +186,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "**Homepage** — An introduction to the firm, its main services, team, and the types of clients it supports."
+        "text": "**Homepage** - an intro to the company, its main services, the team and the types of clients it works with."
       },
       {
         "type": "p",
-        "text": "**Accounting Services** — A central page introducing the firm’s services, with links to more detailed pages."
+        "text": "**Accounting Services** (a central page with links to the various service pages)."
       },
       {
         "type": "p",
@@ -209,39 +209,39 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "**Industries Served** — Pages or sections explaining the firm’s experience with relevant types of businesses, where there is enough useful information to justify them."
+        "text": "**Industries Served** — pages/sections detailing the firm’s experience with various types of businesses where there is sufficient useful content to warrant their inclusion."
       },
       {
         "type": "p",
-        "text": "**About the Firm** — Background, team members, professional qualifications, and the firm’s approach."
+        "text": "**About the Firm** — background, team members, professional qualifications and the firm’s approach."
       },
       {
         "type": "p",
-        "text": "**Resources or Blog** — Helpful articles answering common accounting and tax questions."
+        "text": "**Resources or Blog** - useful articles answering common accounting and tax questions."
       },
       {
         "type": "p",
-        "text": "**Contact** — Office details, contact options, and a clear way to enquire about services."
+        "text": "**Contact** — office details, contact options and a clear way to enquire about the services."
       },
       {
         "type": "p",
-        "text": "This structure gives visitors a logical path through the website."
+        "text": "This gives the visitor a clear logical route through the site."
       },
       {
         "type": "p",
-        "text": "For example, a business owner looking for year-end tax support might visit the homepage, open the accounting services section, and select corporate tax."
+        "text": "For instance a business owner looking for year end tax support would go to the home page, open up the accounting services section and select corporate tax."
       },
       {
         "type": "p",
-        "text": "From there, they can learn what the firm provides, who the service is for, and how to get started."
+        "text": "From there they can work out what the firm offers, who the service is for and how to get started."
       },
       {
         "type": "p",
-        "text": "Google can follow many of those same links to discover the website’s content."
+        "text": "Google can follow all of those same links to find out what’s on the site."
       },
       {
         "type": "p",
-        "text": "The exact URLs aren’t what make this structure useful. Clear navigation, relevant pages, and links between related information are more important."
+        "text": "The actual URLs aren’t what makes this structure useful at all. What matters is clear navigation, relevant pages and links between the relevant information."
       },
       {
         "type": "h2",
@@ -249,15 +249,15 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "One of the most common problems with smaller accounting websites is placing every service on one page."
+        "text": "One of the most common problems with smaller accounting websites is having every service on one page."
       },
       {
         "type": "p",
-        "text": "A firm might have a page titled “Our Services” with a short paragraph about tax, another about bookkeeping, and a few lines about business advice."
+        "text": "A company might have a page called ‘Our Services’ with a short paragraph on tax, another on bookkeeping and a few lines on business advice."
       },
       {
         "type": "p",
-        "text": "This can work as an introduction. However, it often leaves important questions unanswered."
+        "text": "This can work as an intro. It often leaves the crucial questions unaddressed though."
       },
       {
         "type": "p",
@@ -265,23 +265,23 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The first needs a monthly bookkeeper to manage transactions, reconcile accounts, and prepare financial reports."
+        "text": "The first one requires a monthly bookkeeper to deal with the transactions, reconcile the accounts and produce the financial statements."
       },
       {
         "type": "p",
-        "text": "The second needs help filing a corporate tax return and planning for future tax obligations."
+        "text": "The second requires assistance with filing their corporate tax return and with planning for future tax liabilities."
       },
       {
         "type": "p",
-        "text": "These clients are looking for different services."
+        "text": "These clients are after a range of different services."
       },
       {
         "type": "p",
-        "text": "They may use different search terms and expect different information when they reach your website."
+        "text": "They may be using different search terms and expecting different information when they get to your site."
       },
       {
         "type": "p",
-        "text": "Separate pages give the firm room to explain each service properly."
+        "text": "Separate pages are provided to allow the firm the space to properly explain each of their services."
       },
       {
         "type": "h3",
@@ -316,7 +316,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Each page should have its own purpose."
+        "text": "Each page should serve a specific purpose."
       },
       {
         "type": "p",
@@ -340,19 +340,19 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Once the main service pages are in place, the next step is connecting them."
+        "text": "Once the main service pages are in place the next step is to connect them."
       },
       {
         "type": "p",
-        "text": "An internal link takes a visitor from one page of your website to another."
+        "text": "An internal link takes users from one page on your site to another."
       },
       {
         "type": "p",
-        "text": "These links help people find related information. They also help Google discover pages and understand the relationships between them."
+        "text": "These links help people discover other services. They also help Google find pages and understand the relationships between them."
       },
       {
         "type": "p",
-        "text": "For accounting websites, internal links should follow natural connections between services."
+        "text": "For accounting sites, internal links should follow the natural links between the various services."
       },
       {
         "type": "h3",
@@ -364,7 +364,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A bookkeeping page could include a sentence such as:"
+        "text": "For example, a bookkeeping page might include a sentence like:"
       },
       {
         "type": "p",
@@ -372,11 +372,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The words “corporate tax team” could link to the firm’s corporate tax service page."
+        "text": "The phrase “corporate tax team” could link to your firm’s corporate tax service page."
       },
       {
         "type": "p",
-        "text": "That link makes sense because the services are closely related."
+        "text": "This link works well because the services are closely related."
       },
       {
         "type": "h3",
@@ -384,19 +384,19 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A business receiving financial planning support may also need help with tax planning."
+        "text": "A business getting financial planning assistance may also find themselves in need of tax planning assistance."
       },
       {
         "type": "p",
-        "text": "A fractional CFO page could explain how financial forecasts and tax planning fit into the firm’s broader advisory work, with a link to its corporate tax page."
+        "text": "A fractional CFO page could explain how financial forecasting and tax planning fit with your broader advisory services, and include a link to the corporate tax page."
       },
       {
         "type": "p",
-        "text": "The same principle applies to payroll, bookkeeping, year-end accounting, and business advisory."
+        "text": "The same approach applies to payroll, bookkeeping, year-end accounts, and business advisory."
       },
       {
         "type": "h3",
-        "text": "What Makes a Good Internal Link?"
+        "text": "What makes a good internal link?"
       },
       {
         "type": "p",
@@ -405,28 +405,28 @@ export const posts: Post[] = [
       {
         "type": "ul",
         "items": [
-          "Lead to information that helps the reader.",
-          "Use clear words that describe the linked page.",
-          "Appear naturally within relevant content.",
+          "Guide readers to information that will help them.",
+          "Use clear language to describe the linked page.",
+          "Make sure links appear naturally within relevant content.",
           "Avoid sending every page back to the homepage.",
-          "Connect important service pages with related articles."
+          "Link your key service pages to relevant articles."
         ]
       },
       {
         "type": "p",
-        "text": "For example, “learn more about our corporate tax services” is generally more helpful than “click here.”"
+        "text": "For example, “learn more about our corporate tax services” is much more helpful than just saying “click here.”"
       },
       {
         "type": "p",
-        "text": "Google recommends using descriptive link text and linking to related pages where they can help readers."
+        "text": "Google recommend using descriptive link text and linking to related pages where they can help the user."
       },
       {
         "type": "p",
-        "text": "There isn’t a required number of internal links per page."
+        "text": "There’s no required number of internal links per page."
       },
       {
         "type": "p",
-        "text": "A few useful links are better than a large number added without a clear purpose."
+        "text": "A few useful links are better than a lot of links thrown in without any real purpose."
       },
       {
         "type": "h2",
@@ -434,11 +434,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A blog can support an accounting firm’s website, but it shouldn’t exist simply to publish more content."
+        "text": "A blog can be a useful addition to an accounting firm’s website, but it shouldn’t just be there to produce more content."
       },
       {
         "type": "p",
-        "text": "The most useful articles answer questions clients genuinely have."
+        "text": "The most useful articles are the ones that answer the questions that people actually have."
       },
       {
         "type": "p",
@@ -480,15 +480,15 @@ export const posts: Post[] = [
       },
       {
         "type": "h3",
-        "text": "Keep the Accounting Advice Accurate"
+        "text": "Make Sure Your Accounting Advice Is Accurate"
       },
       {
         "type": "p",
-        "text": "Tax rules can change, and different situations may require different advice."
+        "text": "Tax rules often change, and different situations might need different advice."
       },
       {
         "type": "p",
-        "text": "Accounting content should be developed with input from qualified professionals, supported by reliable sources, and reviewed when relevant rules change."
+        "text": "Work with qualified professionals to create your accounting content, use reliable sources, and review it whenever the rules change."
       },
       {
         "type": "p",
@@ -512,19 +512,19 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "When the engagement began, Jensen CPA had an established team and a range of accounting services, but its website didn’t fully reflect that expertise."
+        "text": "When we started working together, Jensen CPA already had an experienced team and a variety of accounting services, but their website didn’t show that expertise clearly."
       },
       {
         "type": "p",
-        "text": "The original website used a basic template, with limited content and relatively few dedicated service pages."
+        "text": "Their original website used a basic template, had limited content, and only a few dedicated service pages."
       },
       {
         "type": "p",
-        "text": "Important services weren’t explained in the depth they deserved."
+        "text": "Important services didn’t get the detailed explanations they needed."
       },
       {
         "type": "p",
-        "text": "We approached the project as both a website redevelopment and an ongoing SEO campaign."
+        "text": "We treated the project as both a website redevelopment and an ongoing SEO campaign."
       },
       {
         "type": "h3",
@@ -603,11 +603,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A well-organized website doesn’t need hundreds of pages. In some cases, fewer and better pages are the right approach."
+        "text": "A well-organized website doesn’t need hundreds of pages. Sometimes, having fewer but better pages is the best approach."
       },
       {
         "type": "p",
-        "text": "Here are several problems worth checking."
+        "text": "Here are some common problems to look out for."
       },
       {
         "type": "h3",
@@ -667,15 +667,15 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A service page may exist but receive few internal links."
+        "text": "A service page may well exist but get very few internal links."
       },
       {
         "type": "p",
-        "text": "If visitors can’t reach it easily, the page may be difficult for search engines to discover as well."
+        "text": "If it’s not easily reachable by visitors then it’s likely to be equally difficult for search engines to find."
       },
       {
         "type": "p",
-        "text": "Check your main menu, services hub, and related content to make sure important pages are accessible."
+        "text": "Check the main menu, the services hub and the related content to ensure that the key pages are all accessible."
       },
       {
         "type": "h3",
@@ -683,15 +683,15 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "An attractive website is valuable, but appearance alone doesn’t explain what a firm offers."
+        "text": "An attractive website is of course valuable, but the fact that it’s attractive doesn’t in itself explain what the company actually does."
       },
       {
         "type": "p",
-        "text": "Important services should be easy to find, headings should be clear, and pages should work well on mobile devices."
+        "text": "Key services should be easy to find, headings should be clear, and pages should be mobile-friendly."
       },
       {
         "type": "p",
-        "text": "Our approach to [website design and development](/services/web-development) starts with these practical needs, alongside the visual design."
+        "text": "Our approach to [website design and development](/services/web-development) is all about the practical requirements, as well as the visual design."
       },
       {
         "type": "h2",
@@ -704,16 +704,16 @@ export const posts: Post[] = [
       {
         "type": "ul",
         "items": [
-          "Can visitors find our main accounting services from the homepage?",
+          "Can you find our core accounting services from the home page?",
           "Do our most important services have useful, dedicated pages?",
-          "Does each page explain who the service is for?",
-          "Are related services connected through natural internal links?",
-          "Do educational articles link to relevant accounting services?",
-          "Can visitors find information about our team and qualifications?",
+          "Does each page make it clear who the service is for?",
+          "Are related services linked together via natural internal links?",
+          "Do educational articles link out to relevant accounting services?",
+          "Can visitors find out about our team and our qualifications?",
           "Are our contact details easy to find?",
-          "Are our pages accessible and useful on mobile devices?",
-          "Have we avoided duplicate or unnecessary location pages?",
-          "Can we explain why every important page deserves to exist?"
+          "Are our pages accessible and useful on mobile?",
+          "Have we managed to avoid the creation of any duplicate or redundant location pages?",
+          "Can we justify the fact that every significant page should exist?"
         ]
       },
       {
@@ -722,7 +722,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Start with the pages that matter most to your business and the problems that make it difficult for visitors to find what they need."
+        "text": "Start with the pages that are most important to your business and the problems that stop people from finding what they’re looking for."
       },
       {
         "type": "h2",
@@ -730,7 +730,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "An accounting website should do more than list services."
+        "text": "An accounting website should offer more than just a list of services."
       },
       {
         "type": "p",
@@ -746,11 +746,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "At Scale SEO, our work with [Canadian accounting firms](/industries/accounting-firms) combines industry knowledge with practical website improvements and [ongoing SEO management](/services/seo)."
+        "text": "At Scale SEO, we combine industry knowledge with practical website improvements and [ongoing SEO management for Canadian accounting firms](/services/seo)."
       },
       {
         "type": "p",
-        "text": "Our starting point is straightforward: understand the firm’s services, organize the website around them, and make it easier for the right people to find the information they need."
+        "text": "We start by understanding your firm’s services, organizing the website around them, and making it easier for the right people to find what they need."
       },
       {
         "type": "h2",
