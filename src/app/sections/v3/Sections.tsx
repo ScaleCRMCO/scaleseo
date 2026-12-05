@@ -373,7 +373,7 @@ export function Compare() {
     </ul>
   );
   return (
-    <section className={`${s.white} ${s.sec}`} aria-labelledby="cmp-h">
+    <section className={`${s.navy} ${s.sec}`} data-nav="dark" aria-labelledby="cmp-h">
       <div className={s.wrap}>
         <div className={s.cmpHead}>
           <h2 id="cmp-h" className={s.cmpH2}>Welcome to your new competitive edge.</h2>

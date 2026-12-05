@@ -264,7 +264,7 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .cmpPanels { display: grid; grid-template-columns: 1fr 1fr; margin-top: 48px; }
 .cmpPanel { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 32px; padding: 48px 40px 64px; }
 .cmpThem { background: #F1F3F6; }
-.cmpUs { background: linear-gradient(160deg, rgba(0, 153, 255, 0.16), rgba(0, 153, 255, 0.07)); }
+.cmpUs { background: linear-gradient(160deg, #CFE9FF, #EEF7FF); }
 .cmpTitle { margin: 0; font-size: clamp(26px, 2.4vw, 36px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; color: #081423; }
 .cmpArrow { display: inline-block; margin-right: 12px; font-size: 0.7em; vertical-align: 0.12em; color: #0099FF; }
 .cmpItems { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 36px; }
@@ -280,3 +280,5 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
   .cmpPanels { grid-template-columns: 1fr; }
   .cmpPanel { padding: 36px 24px 44px; }
 }
+.cmpH2 { color: #FEFEFE; }
+.cmpLead { color: rgba(254, 254, 254, 0.72); }
