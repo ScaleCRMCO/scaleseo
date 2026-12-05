@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
 import Signature from "../components/Signature";
+import { Cases, type Case } from "../sections/v3/Sections";
 import v from "../sections/v3/v3.module.css";
 import { Btn, Corner as VCorner } from "../sections/v3/ui";
 import styles from "./bio.module.css";
@@ -25,31 +26,34 @@ const expertise: [string, string][] = [
   ["Website Development", "Building and improving websites, including their structure, content, navigation, and technical foundations."],
 ];
 
-const work = [
+const work: Case[] = [
   {
-    name: "Jensen CPA — Calgary, Canada",
-    body: [
-      "Website redevelopment and SEO for a Calgary accounting firm, including technical improvements, service-page optimization, and content strategy.",
-      "Comparing the first and latest 30-day periods (June\u2013November 2026), Google Search impressions increased by 395% and organic clicks increased by 205%.",
-    ],
     href: "/results/jensen-cpa",
-    cta: "View Jensen CPA Case Study",
+    client: "Jensen CPA \u00b7 Calgary, Canada",
+    services: "SEO / Website Development / Content Strategy",
+    image: "/images/jensen-cpa-cover.webp",
+    metric: { to: 395, prefix: "+", suffix: "%" },
+    metricLabel: "Google Search Impressions",
+    metricNote: "+205% organic clicks over the same comparison",
+    summary: "Website redevelopment and SEO for a Calgary accounting firm, including technical improvements, service-page optimization, and content strategy. Comparing the first and latest 30-day periods (June\u2013November 2026), Google Search impressions increased by 395% and organic clicks increased by 205%.",
   },
   {
-    name: "Empire Accountants — Brisbane, Australia",
-    body: [
-      "Ongoing SEO and website improvements for an accounting and advisory firm, including service-page development, industry content, structured data, and technical optimization.",
-    ],
     href: "/results/empire-accountants",
-    cta: "View Empire Accountants Case Study",
+    client: "Empire Accountants \u00b7 Brisbane, Australia",
+    services: "SEO / Technical SEO / Structured Data",
+    image: "/images/empire-accountants-cover.webp",
+    metric: { from: 5, to: 1, prefix: "Page " },
+    metricLabel: "Rankings (Up from Page 5)",
+    summary: "Ongoing SEO and website improvements for an accounting and advisory firm, including service-page development, industry content, structured data, and technical optimization.",
   },
   {
-    name: "MSV Plumbing Services — Brisbane, Australia",
-    body: [
-      "Website development and local SEO for a plumbing business, including a website of approximately 100 pages covering plumbing services and locations across Brisbane.",
-    ],
     href: "/results/msv-plumbing-services",
-    cta: "View MSV Plumbing Services Case Study",
+    client: "MSV Plumbing Services \u00b7 Brisbane, Australia",
+    services: "Website Development / Local SEO",
+    image: "/images/msv-plumbing-cover.webp",
+    metric: { from: 0, to: 100, prefix: "~" },
+    metricLabel: "Pages Built",
+    summary: "Website development and local SEO for a plumbing business, including a website of approximately 100 pages covering plumbing services and locations across Brisbane.",
   },
 ];
 
@@ -249,7 +253,6 @@ export default function CorbinJensenPage() {
                 <p>I prefer working directly on client websites rather than producing recommendations that never get implemented.</p>
                 <p>The goal is to improve visibility for searches that are relevant to the business and create more opportunities for qualified enquiries.</p>
                 <div className={styles.sign}>
-                  <Signature className={`${styles.signature} ${styles.signLight}`} />
                   <span className={styles.signName}>Corbin Jensen</span>
                   <span className={styles.signRole}>Founder, Scale SEO</span>
                 </div>
@@ -260,23 +263,13 @@ export default function CorbinJensenPage() {
       </section>
 
       {/* Client work */}
-      <section className={styles.sec}>
-        <div className={styles.side}><span className={styles.sideLabel}>Selected client work</span></div>
-        <div>
-          <h2 className={styles.h2}>Selected Client Work</h2>
-          <p className={styles.lead}>Corbin has worked on SEO and website development projects for businesses across Canada and Australia.</p>
-          <div className={styles.work}>
-            {work.map((w) => (
-              <Link key={w.href} href={w.href} className={styles.workCard}>
-                <h3>{w.name}</h3>
-                {w.body.map((p) => <p key={p}>{p}</p>)}
-                <span className={v.textLink}>{w.cta} <VCorner /></span>
-              </Link>
-            ))}
-          </div>
-          <div className={styles.btns}><Btn href="/results" tone="navy">View All Client Projects</Btn></div>
-        </div>
-      </section>
+      <Cases
+        cases={work}
+        eyebrow="Selected client work"
+        title="Selected Client Work"
+        lead="Corbin has worked on SEO and website development projects for businesses across Canada and Australia."
+        button="View All Client Projects"
+      />
 
       {/* Articles — Bilberrry related list */}
       <section className={styles.sec}>
