@@ -386,7 +386,7 @@ export function Compare() {
             {col(STARTS)}
           </div>
           <div className={`${s.cmpPanel} ${s.cmpUs}`}>
-            <h3 className={s.cmpTitle}>Working With Scale SEO</h3>
+            <h3 className={s.cmpTitle}>With Scale SEO</h3>
             {col(WITH_US)}
           </div>
         </div>

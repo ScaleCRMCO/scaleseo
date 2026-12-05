@@ -286,3 +286,15 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .cmpUs .cmpTitle, .cmpUs .cmpItems strong { color: #081423; }
 .cmpUs .cmpItems p { color: #081423; }
 .cmpUs .cmpIcon { color: #0099FF; }
+
+/* Comparison icons — larger two-tone tiles with a hover lift */
+.cmpIcon { position: relative; width: 68px; height: 68px; box-shadow: 0 10px 24px -14px rgba(8, 20, 35, 0.45); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.cmpIcon svg { width: 28px; height: 28px; stroke-width: 1.8; transition: transform 0.3s ease; }
+.cmpIcon::after { content: ""; position: absolute; top: 8px; right: 8px; width: 7px; height: 7px; border-radius: 50%; }
+.cmpThem .cmpIcon { background: #FEFEFE; color: rgba(8, 20, 35, 0.55); }
+.cmpThem .cmpIcon::after { background: #E5484D; }
+.cmpUs .cmpIcon { background: #081423; color: #FEFEFE; box-shadow: 0 14px 28px -14px rgba(8, 20, 35, 0.6); }
+.cmpUs .cmpIcon::after { background: #5FD38D; }
+.cmpItems li:hover .cmpIcon { transform: translateY(-3px); }
+.cmpItems li:hover .cmpIcon svg { transform: scale(1.08) rotate(-4deg); }
+@media (prefers-reduced-motion: reduce) { .cmpIcon, .cmpIcon svg { transition: none; } }
