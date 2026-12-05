@@ -354,9 +354,9 @@ const STARTS = [
   { icon: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5", title: "Unclear Priorities", body: "Marketing activity continues without a clear connection to the firm\u2019s growth goals." },
 ];
 const WITH_US = [
-  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We build campaigns around the services and businesses your firm wants to attract." },
-  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Explains Your Expertise", body: "We improve service pages, content, and navigation so prospective clients can understand what you offer." },
-  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear Plan, Properly Executed", body: "We handle the ongoing work, review performance, and explain what we\u2019re doing and why." },
+  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We create campaigns that target the services and businesses your firm wants to attract." },
+  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Explains Your Expertise", body: "We update your service pages, content, and navigation so potential clients can easily see what you offer." },
+  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear Plan, Properly Executed", body: "We take care of the ongoing work, review results, and keep you informed about what we\u2019re doing and why." },
 ];
 
 export function Compare() {
