@@ -376,8 +376,8 @@ export function Compare() {
     <section className={`${s.navy} ${s.sec}`} data-nav="dark" aria-labelledby="cmp-h">
       <div className={s.wrap}>
         <div className={s.cmpHead}>
-          <h2 id="cmp-h" className={s.cmpH2}>Welcome to your new competitive edge.</h2>
-          <Btn href={CAL} external>Book a Strategy Call</Btn>
+          <h2 id="cmp-h" className={s.cmpH2}>Your Practice&rsquo;s New Competitive Edge</h2>
+          <Btn href="/contact">Talk With an Expert</Btn>
         </div>
         <p className={s.cmpLead}>Many accounting firms have invested in their websites without seeing the enquiries they expected. The work often begins with understanding what&rsquo;s missing and deciding where to focus.</p>
         <div className={s.cmpPanels}>
@@ -386,7 +386,7 @@ export function Compare() {
             {col(STARTS)}
           </div>
           <div className={`${s.cmpPanel} ${s.cmpUs}`}>
-            <h3 className={s.cmpTitle}><span className={s.cmpArrow} aria-hidden="true">&rarr;</span>Working With Scale SEO</h3>
+            <h3 className={s.cmpTitle}>Working With Scale SEO</h3>
             {col(WITH_US)}
           </div>
         </div>
