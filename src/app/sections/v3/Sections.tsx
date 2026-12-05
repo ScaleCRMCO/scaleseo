@@ -347,6 +347,54 @@ export function Process() {
   );
 }
 
+/* 9a. Compare — Mamba "The Others vs. Mamba": two panels, icon tiles */
+const STARTS = [
+  { icon: "M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6M3 3l18 18M9.9 9.9a3 3 0 0 0 4.2 4.2", title: "Visibility Without Enquiries", body: "The website attracts visitors, but few are looking for the firm\u2019s priority services." },
+  { icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8.5 8.5l5 5M13.5 8.5l-5 5", title: "Services Hard to Find", body: "Corporate tax, bookkeeping, and advisory work receive little attention on the website." },
+  { icon: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5", title: "Unclear Priorities", body: "Marketing activity continues without a clear connection to the firm\u2019s growth goals." },
+];
+const WITH_US = [
+  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We build campaigns around the services and businesses your firm wants to attract." },
+  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Explains Your Expertise", body: "We improve service pages, content, and navigation so prospective clients can understand what you offer." },
+  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear Plan, Properly Executed", body: "We handle the ongoing work, review performance, and explain what we\u2019re doing and why." },
+];
+
+export function Compare() {
+  const col = (items: typeof STARTS) => (
+    <ul className={s.cmpItems}>
+      {items.map((x) => (
+        <li key={x.title}>
+          <span className={s.cmpIcon} aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={x.icon} /></svg>
+          </span>
+          <p><strong>{x.title}</strong> &ndash; {x.body}</p>
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <section className={`${s.white} ${s.sec}`} aria-labelledby="cmp-h">
+      <div className={s.wrap}>
+        <div className={s.cmpHead}>
+          <h2 id="cmp-h" className={s.cmpH2}>Welcome to your new competitive edge.</h2>
+          <Btn href={CAL} external>Book a Strategy Call</Btn>
+        </div>
+        <p className={s.cmpLead}>Many accounting firms have invested in their websites without seeing the enquiries they expected. The work often begins with understanding what&rsquo;s missing and deciding where to focus.</p>
+        <div className={s.cmpPanels}>
+          <div className={`${s.cmpPanel} ${s.cmpThem}`}>
+            <h3 className={s.cmpTitle}>Where Firms Often Start</h3>
+            {col(STARTS)}
+          </div>
+          <div className={`${s.cmpPanel} ${s.cmpUs}`}>
+            <h3 className={s.cmpTitle}><span className={s.cmpArrow} aria-hidden="true">&rarr;</span>Working With Scale SEO</h3>
+            {col(WITH_US)}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* 9. Why choose — Mamba: heading top, image left, label + 2x2 ruled points right */
 export function Why() {
   return (
