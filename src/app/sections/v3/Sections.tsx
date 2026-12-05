@@ -379,7 +379,7 @@ export function Compare() {
           <h2 id="cmp-h" className={s.cmpH2}>Your Practice&rsquo;s New Competitive Edge</h2>
           <Btn href="/contact">Talk With an Expert</Btn>
         </div>
-        <p className={s.cmpLead}>Many accounting firms have invested in their websites without seeing the enquiries they expected. The work often begins with understanding what&rsquo;s missing and deciding where to focus.</p>
+        <p className={s.cmpLead}>Many accounting firms have put time and money into their websites but haven&rsquo;t seen as many inquiries as they hoped. Improving results usually starts by figuring out what&rsquo;s missing and choosing where to focus.</p>
         <div className={s.cmpPanels}>
           <div className={`${s.cmpPanel} ${s.cmpThem}`}>
             <h3 className={s.cmpTitle}>Where Firms Often Start</h3>
