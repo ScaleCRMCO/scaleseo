@@ -282,6 +282,6 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 }
 .cmpH2 { color: #FEFEFE; }
 .cmpLead { color: rgba(254, 254, 254, 0.72); }
-.cmpUs .cmpTitle, .cmpUs .cmpItems strong { color: #FEFEFE; }
-.cmpUs .cmpItems p { color: rgba(254, 254, 254, 0.85); }
+.cmpUs .cmpTitle, .cmpUs .cmpItems strong { color: #081423; }
+.cmpUs .cmpItems p { color: #081423; }
 .cmpUs .cmpIcon { color: #0099FF; }
