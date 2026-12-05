@@ -298,3 +298,4 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .cmpItems li:hover .cmpIcon { transform: translateY(-3px); }
 .cmpItems li:hover .cmpIcon svg { transform: scale(1.08) rotate(-4deg); }
 @media (prefers-reduced-motion: reduce) { .cmpIcon, .cmpIcon svg { transition: none; } }
+.nowrap { white-space: nowrap; }
