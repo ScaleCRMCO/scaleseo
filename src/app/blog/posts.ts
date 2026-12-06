@@ -2516,35 +2516,35 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "It’s satisfying to see website traffic increase."
+        "text": "Watching your website traffic go up always feels good."
       },
       {
         "type": "p",
-        "text": "But it’s worth asking what those visitors are actually doing."
+        "text": "But it’s worth asking what the visitors are actually doing."
       },
       {
         "type": "p",
-        "text": "Imagine two accounting marketing campaigns."
+        "text": "Think about two different accounting marketing campaigns."
       },
       {
         "type": "p",
-        "text": "The first brings 100 people to your website. Most are searching for general tax information, and very few need an accountant."
+        "text": "The first campaign brings 100 people to your site. Most of them just want general tax information, and only a few are actually searching for an accountant."
       },
       {
         "type": "p",
-        "text": "The second brings 20 visitors. Several are business owners looking for ongoing accounting support."
+        "text": "The second campaign brings in 20 visitors. Several of these are business owners who need ongoing accounting help."
       },
       {
         "type": "p",
-        "text": "Which campaign would you rather have?"
+        "text": "Which campaign sounds better to you?"
       },
       {
         "type": "p",
-        "text": "The answer depends on what happens next, of course. But the smaller group could be far more valuable if those visitors become suitable clients."
+        "text": "The answer depends on what happens next. Still, the smaller group might be much more valuable if those visitors turn into good clients."
       },
       {
         "type": "p",
-        "text": "This is why traffic shouldn’t be your only measure of success."
+        "text": "That’s why you shouldn’t judge success by traffic alone."
       },
       {
         "type": "h3",
@@ -2552,52 +2552,52 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Start with the enquiries coming into your firm."
+        "text": "Begin by looking at the inquiries your firm receives."
       },
       {
         "type": "p",
-        "text": "Record what service each person needs, where they found you, and whether they’re a good fit."
+        "text": "Keep track of what service each person needs, how they found you, and if they’re a good fit."
       },
       {
         "type": "p",
-        "text": "You might track:"
+        "text": "For example, you could track:"
       },
       {
         "type": "ul",
         "items": [
           "The service the person enquired about",
           "Whether they found you through Google, a referral, or another source",
-          "Whether the enquiry fits your preferred client profile",
+          "Whether the inquiry fits your preferred client profile",
           "Whether the person becomes a client"
         ]
       },
       {
         "type": "p",
-        "text": "Over time, this information can help you see which marketing activities are bringing in useful work."
+        "text": "Over time, this information helps you see which marketing efforts bring in valuable work."
       },
       {
         "type": "p",
-        "text": "Google Search Console is also valuable."
+        "text": "Google Search Console can also be helpful."
       },
       {
         "type": "p",
-        "text": "It can show which searches generate impressions, which pages receive clicks, and whether your search visibility is improving."
+        "text": "It shows which searches bring up your site, which pages get clicks, and whether your search visibility is getting better."
       },
       {
         "type": "p",
-        "text": "But Search Console can’t tell you whether a visitor becomes a paying client."
+        "text": "But Search Console won’t tell you if a visitor becomes a paying client."
       },
       {
         "type": "p",
-        "text": "That information needs to come from your own enquiry records or client management system."
+        "text": "That information needs to come from your own inquiry records or client management system."
       },
       {
         "type": "p",
-        "text": "And you don’t need an expensive reporting platform to start."
+        "text": "You also don’t need a pricey reporting platform to get started."
       },
       {
         "type": "p",
-        "text": "A simple spreadsheet can be perfectly adequate until your tracking needs become more complex."
+        "text": "A simple spreadsheet works just fine until your tracking needs get more complicated."
       },
       {
         "type": "p",
