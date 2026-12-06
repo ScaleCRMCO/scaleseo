@@ -299,3 +299,11 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .cmpItems li:hover .cmpIcon svg { transform: scale(1.08) rotate(-4deg); }
 @media (prefers-reduced-motion: reduce) { .cmpIcon, .cmpIcon svg { transition: none; } }
 .nowrap { white-space: nowrap; }
+
+/* Trust row under the Calgary photo (Mamba accreditations style) */
+.trustMedia { display: flex; align-items: center; height: 68px; margin-bottom: 20px; }
+.trustMedia img { display: block; width: 68px; height: 68px; }
+.trustStat { font-size: 56px; line-height: 1; font-weight: 600; letter-spacing: -0.04em; color: #0099FF; }
+.trustIcon { justify-content: center; width: 68px; background: #081423; color: #FEFEFE; clip-path: polygon(0 0, 100% 0, 100% 100%, 12px 100%, 0 calc(100% - 12px)); }
+.trustIcon svg { width: 30px; height: 30px; }
+.trustTitle { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: #081423; }

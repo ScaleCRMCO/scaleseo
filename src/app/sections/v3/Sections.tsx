@@ -6,7 +6,7 @@ import ClientLogos from "../../components/ClientLogos";
 import CountUp from "../../components/CountUp";
 import Signature from "../../components/Signature";
 import HeroMark from "../home/HeroMark";
-import { defaultPoints, whyPoints, type DiffPoint } from "../home/Differently";
+import { whyPoints, type DiffPoint } from "../home/Differently";
 import { testimonials } from "../../components/testimonials";
 import { posts } from "../../blog/posts";
 import PostCard from "../../blog/PostCard";
@@ -81,13 +81,27 @@ export function Intro() {
           <Image src="/images/calgary-downtown-bow-river.webp" alt="Downtown Calgary skyline and the Bow River at sunset, home of Scale SEO" fill sizes="(max-width: 1360px) 100vw, 1280px" />
         </div>
         <div className={s.diffRow}>
-          <h2 className={s.diffLabel}>What makes Scale SEO different?</h2>
-          {defaultPoints.map((p) => (
-            <div key={p.title} className={s.diffPoint}>
-              <h3 className={s.h3}>{p.title}</h3>
-              <p className={s.p}>{p.body}</p>
-            </div>
-          ))}
+          <h2 className={s.diffLabel}>The Experience Behind Our Work.</h2>
+          <div className={s.diffPoint}>
+            <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" className={s.trustMedia} aria-label="Scale SEO on Semrush Agency Partners">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/semrush-agency-partner.svg" alt="Semrush Certified Agency Partner badge" width={68} height={68} />
+            </a>
+            <h3 className={s.trustTitle}>Semrush Certified Agency Partner</h3>
+            <p className={s.p}>Certified through Semrush&rsquo;s agency partner program.</p>
+          </div>
+          <div className={s.diffPoint}>
+            <span className={`${s.trustMedia} ${s.trustStat}`}>$1M+</span>
+            <h3 className={s.trustTitle}>Client Revenue Generated</h3>
+            <p className={s.p}>Revenue attributed to our client marketing campaigns.</p>
+          </div>
+          <div className={s.diffPoint}>
+            <span className={`${s.trustMedia} ${s.trustIcon}`} aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12v18H6zM9 7h6M9 11h2M13 11h2M9 15h2M13 15h2" /></svg>
+            </span>
+            <h3 className={s.trustTitle}>Accounting Industry Experience</h3>
+            <p className={s.p}>SEO experience with accounting firms across Canada and internationally.</p>
+          </div>
         </div>
         <div className={s.endRow}>
           <Btn href="/about" tone="navy">More About Scale SEO</Btn>
