@@ -2210,11 +2210,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Search engine optimization, or SEO, is about helping your website appear when people look for relevant information and services on search engines such as Google."
+        "text": "Search engine optimization, or SEO, helps your website show up when people search for information and services like yours on Google."
       },
       {
         "type": "p",
-        "text": "The important word here is relevant."
+        "text": "The key word here is relevant."
       },
       {
         "type": "p",
@@ -2226,7 +2226,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Someone asking this might be a student, a curious business owner, or a person researching the profession."
+        "text": "Someone searching this could be a student, a business owner who’s curious, or anyone researching the profession."
       },
       {
         "type": "p",
@@ -2238,39 +2238,39 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "This person may already have a business and need someone to help with its tax obligations."
+        "text": "This person probably already has a business and needs help with taxes."
       },
       {
         "type": "p",
-        "text": "Both searches can bring visitors to a website. But they’re unlikely to produce the same type of enquiry."
+        "text": "Both searches can bring people to your website, but they probably won’t lead to the same kind of enquiry."
       },
       {
         "type": "p",
-        "text": "That’s why I encourage accounting firms to start with the services they want to grow."
+        "text": "That’s why I suggest accounting firms focus first on the services they want to grow."
       },
       {
         "type": "p",
-        "text": "If corporate tax is a priority, make sure the website has a useful corporate tax page."
+        "text": "If corporate tax is important to you, make sure your website has a helpful page about it."
       },
       {
         "type": "p",
-        "text": "If you want more bookkeeping clients, explain the work your team does each month and the kinds of businesses you support."
+        "text": "If you want more bookkeeping clients, describe what your team does each month and the types of businesses you help."
       },
       {
         "type": "p",
-        "text": "From there, look at the technical side of the website, its internal links, and the questions prospective clients are asking."
+        "text": "After that, review your website’s technical setup, internal links, and the questions your potential clients are asking."
       },
       {
         "type": "p",
-        "text": "Google’s own guidance places importance on useful, well-organized content that helps visitors understand a website."
+        "text": "Google recommends having useful, well-organized content that helps visitors understand your website."
       },
       {
         "type": "p",
-        "text": "And while SEO involves much more than writing pages, getting these basics right is a sensible place to begin."
+        "text": "SEO is about more than just writing pages, but starting with these basics is a smart first step."
       },
       {
         "type": "p",
-        "text": "For a broader explanation, we’ve put together a [2027 SEO guide for accounting firms](/accounting-seo-guide), covering website structure, local search, content, technical SEO, and measuring results."
+        "text": "If you want to learn more, check out our [2027 SEO guide for accounting firms](/accounting-seo-guide). It covers website structure, local search, content, technical SEO, and how to measure your results."
       },
       {
         "type": "h2",
