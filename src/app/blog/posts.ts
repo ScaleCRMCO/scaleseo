@@ -47,31 +47,31 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "An accounting firm might offer excellent service but still struggle to attract new clients through Google."
+        "text": "An accounting firm can provide a fantastic service and yet still find it very difficult to get new business via Google."
       },
       {
         "type": "p",
-        "text": "Often, the issue isn’t the quality of work or the amount of information on the website. The real challenge is how that information is organized."
+        "text": "Often the problem isn’t the quality of the work or the amount of information on the site. The real issue is how that information is structured."
       },
       {
         "type": "p",
-        "text": "Corporate tax, bookkeeping, payroll, and business advisory each have their own requirements. If you list them all on one general page, potential clients may struggle to understand exactly what your firm offers."
+        "text": "Corporate tax, bookkeeping, payroll and business advisory all have their own set of requirements. If you just throw them all on one general page then your prospective client is going to have no idea what you actually do."
       },
       {
         "type": "p",
-        "text": "Search engines can also have trouble figuring out which pages are most relevant to each service."
+        "text": "Search engines can also have the same problem in that they don’t always work out which pages are the most relevant to each service."
       },
       {
         "type": "p",
-        "text": "A clear website structure can solve both of these problems."
+        "text": "A clear website structure can deal with both of those issues."
       },
       {
         "type": "p",
-        "text": "For Canadian accounting firms, this means building a website focused on the services you offer, the clients you want to reach, and the questions those clients are likely to ask."
+        "text": "For Canadian accounting firms that means building a website around the services you provide, the type of client you’re after and the questions that client is going to be asking."
       },
       {
         "type": "p",
-        "text": "Here’s how you can approach this."
+        "text": "Here’s how you can do it."
       },
       {
         "type": "h2",
@@ -79,39 +79,39 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Website structure refers to how your pages are arranged and linked together."
+        "text": "Website structure means how your pages are organized and connected."
       },
       {
         "type": "p",
-        "text": "You can think of it like a map."
+        "text": "Think of your website structure like a map."
       },
       {
         "type": "p",
-        "text": "A visitor should be able to start at your homepage and easily find the accounting service they need, along with clear contact information. They shouldn’t have to sift through unrelated pages to get what they’re looking for."
+        "text": "Visitors should be able to start at your home page and quickly find the accounting service they need, along with clear contact details. They shouldn’t have to click through lots of unrelated pages to get there."
       },
       {
         "type": "p",
-        "text": "Google also uses links to understand your pages and how they relate to each other."
+        "text": "Google also looks at your links to understand your pages and how they connect."
       },
       {
         "type": "p",
-        "text": "When your important services have clear pages and helpful internal links, it’s much easier for both users and search engines to navigate your site."
+        "text": "When your key services have clear pages and helpful internal links, it’s much easier for both users and search engines to move around your site."
       },
       {
         "type": "p",
-        "text": "This is especially important for accounting firms that offer a wide range of services."
+        "text": "This is especially important for accounting firms that offer many different services."
       },
       {
         "type": "p",
-        "text": "Someone over 30 searching for a corporate tax accountant probably isn’t interested in personal tax. A business seeking a fractional CFO needs something very different from someone just looking for bookkeeping help."
+        "text": "For example, a person over 30 searching for a corporate tax accountant probably isn’t interested in personal tax. A business looking for a fractional CFO needs something very different from someone who just wants help with bookkeeping."
       },
       {
         "type": "p",
-        "text": "Your website should reflect these differences."
+        "text": "Your website needs to show these differences clearly."
       },
       {
         "type": "p",
-        "text": "The aim isn’t to produce as many pages as we can. It’s to ensure that every key service has a clear home on the site."
+        "text": "The goal isn’t to create as many pages as possible. It’s to make sure every important service has its own clear spot on your site."
       },
       {
         "type": "h2",
