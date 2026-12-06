@@ -27,7 +27,7 @@ export default function ContactPage() {
             <Eyebrow>Contact</Eyebrow>
             <h1 className={styles.title}>How can we help</h1>
             <p className={styles.lead}>
-              Tell us about your practice and the services you want to grow. You&rsquo;ll hear back directly, usually within 24 hours.
+              Tell us about your practice and the services you want to grow. You&rsquo;ll hear back directly within 24 hours.
             </p>
 
             <div className={styles.clutchRow}>
