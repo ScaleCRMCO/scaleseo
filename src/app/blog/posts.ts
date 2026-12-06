@@ -28,6 +28,1056 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    "slug": "what-does-an-seo-agency-do-for-accountants",
+    "title": "What Does an SEO Agency Actually Do for an Accounting Firm?",
+    "metaTitle": "What Does an SEO Agency Do for Accountants? | Scale SEO",
+    "description": "What does an SEO agency actually do for an accounting firm? Learn about SEO services, monthly work, costs, results, and what to expect.",
+    "date": "2026-12-06T09:00:00-07:00",
+    "readTime": "16 min read",
+    "category": "Accounting Firm Marketing",
+    "excerpt": "What an SEO agency actually does each month for an accounting firm, what to expect, and how to tell whether it’s working.",
+    "takeaways": [
+      "**SEO starts with your business objectives.** The aim is to attract the type of clients your accounting firm wants to attract, not simply to get more website traffic.",
+      "**Your website is of course paramount.** An agency should be looking at improving the website structure, the service pages, the content and the technical performance.",
+      "**Local SEO gets your clients in your area to find you.** That’s your Google Business Profile, your website and your online reputation.",
+      "**SEO requires constant attention.** You need to be doing the research, the updates, the improvements and the performance reviews.",
+      "**Results should be judged by more than just rankings.** Search traffic is important, but qualified inquiries and the creation of new client relationships are better indicators of success."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Hiring an SEO agency might seem straightforward. You hire someone to improve your website, your Google rankings improve, and more clients discover your accounting firm."
+      },
+      {
+        "type": "p",
+        "text": "But what does the agency actually do each month? How can you know if their work is helping your business?"
+      },
+      {
+        "type": "p",
+        "text": "The answer is about much more than just adding keywords to your website."
+      },
+      {
+        "type": "p",
+        "text": "A good SEO agency will help your business get in front of the right people, present your offering in the best possible light online and improve your position in Google search."
+      },
+      {
+        "type": "p",
+        "text": "In this guide we’ll explain what an SEO agency does, what you should expect from one and how you can work out whether you actually need one."
+      },
+      {
+        "type": "h2",
+        "text": "1. Understanding Your Firm Comes First"
+      },
+      {
+        "type": "p",
+        "text": "Before you do anything at all to your website an SEO agency should have a full understanding of how your accounting firm operates."
+      },
+      {
+        "type": "p",
+        "text": "Not every practice will want the same type of client."
+      },
+      {
+        "type": "p",
+        "text": "One firm may be all about growing their personal tax client base. Another may be all about the established business client that needs ongoing bookkeeping, audit and advisory support."
+      },
+      {
+        "type": "p",
+        "text": "Some firms are very much industry specialists. Others are looking to expand into new cities or to grow a particular service."
+      },
+      {
+        "type": "p",
+        "text": "These details matter as your SEO strategy should be one that reflects the work you actually want."
+      },
+      {
+        "type": "p",
+        "text": "A good agency should start by asking questions like:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which services are most important to your firm?",
+          "What kind of client do you want to see more of?",
+          "Where are those clients based?",
+          "Which services have scope for improvement?",
+          "How do new clients currently find you?",
+          "What would make SEO a worthwhile investment?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "From there the agency can decide where to concentrate its efforts."
+      },
+      {
+        "type": "p",
+        "text": "For instance a firm that’s looking to grow its corporate tax client base could benefit from optimizing its corporate tax services page and producing some useful guides for the incorporated business owner."
+      },
+      {
+        "type": "p",
+        "text": "A firm specializing in personal tax would probably need a different approach."
+      },
+      {
+        "type": "p",
+        "text": "Neither approach is automatically better. It depends on the business."
+      },
+      {
+        "type": "p",
+        "text": "We’ve covered this in more detail in our guide to [marketing an accounting firm](/blog/accounting-firm-marketing), including how to choose the clients and services you want to attract."
+      },
+      {
+        "type": "h2",
+        "text": "2. Reviewing Your Website and Finding Problems"
+      },
+      {
+        "type": "p",
+        "text": "Once the agency have a clear understanding of your objectives the next step is typically a website review or an SEO audit."
+      },
+      {
+        "type": "p",
+        "text": "This is where the agency look at what’s working, what’s missing and what might be holding your site back."
+      },
+      {
+        "type": "p",
+        "text": "You may well already have a beautifully designed website that looks absolutely fantastic on a phone or a PC."
+      },
+      {
+        "type": "p",
+        "text": "But that doesn’t necessarily mean it’s easy for Google to find and index all the important pages."
+      },
+      {
+        "type": "p",
+        "text": "An SEO audit may look at:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Indexing:** Can Google index your important pages (i.e. find and include them in its search results)?",
+          "**Website structure:** Are your services easy to find and easy to navigate?",
+          "**Page speed:** does your site load well on all the different devices?",
+          "**Content:** do your pages answer the questions potential clients have?",
+          "**Internal links:** do the relevant pages link in a natural way?",
+          "**Existing rankings:** which searches are already bringing you traffic?",
+          "**Technical errors:** are broken links, redirects and all the other sorts of thing that can be going on with your site?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "An agency should then go on to explain which problems are most important and how it intends to deal with them."
+      },
+      {
+        "type": "p",
+        "text": "Not every issue needs to be resolved in one go."
+      },
+      {
+        "type": "p",
+        "text": "For example, if Google cannot properly access your main service pages, fixing that problem may be more important than publishing another blog article."
+      },
+      {
+        "type": "p",
+        "text": "Google’s [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) explains how website structure, useful content, and technical accessibility help search engines understand a site."
+      },
+      {
+        "type": "h3",
+        "text": "What should you expect?"
+      },
+      {
+        "type": "p",
+        "text": "A clear review of your website, a list of priorities, and an explanation of why those improvements matter."
+      },
+      {
+        "type": "p",
+        "text": "You shouldn’t need to understand every technical term to know what your agency is working on."
+      },
+      {
+        "type": "h2",
+        "text": "3. Improving Your Accounting Service Pages"
+      },
+      {
+        "type": "p",
+        "text": "Your service pages are some of the most important bits of your site."
+      },
+      {
+        "type": "p",
+        "text": "They’re often the point at which someone decides whether your firm can help with their accounting."
+      },
+      {
+        "type": "p",
+        "text": "Yet a great many accounting websites give their service absolutely no space at all."
+      },
+      {
+        "type": "p",
+        "text": "You might see a single page listing everything the firm offers, with only a short paragraph about each service."
+      },
+      {
+        "type": "p",
+        "text": "That isn’t always a problem. Smaller practices with a limited range of services may not need many separate pages."
+      },
+      {
+        "type": "p",
+        "text": "However, when different services meet different client needs, dedicated pages can make the website much more useful."
+      },
+      {
+        "type": "p",
+        "text": "For example, someone looking for help with a business tax return may have very different questions from someone who needs an independent financial statement audit."
+      },
+      {
+        "type": "p",
+        "text": "A good service page should explain:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Who the service is for.",
+          "What the firm helps with.",
+          "What the process involves.",
+          "Common questions clients ask.",
+          "Why someone might choose the firm.",
+          "How to get in touch."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "An SEO agency may rewrite existing pages, create new ones where needed, improve headings, add internal links, or make the next step clearer."
+      },
+      {
+        "type": "p",
+        "text": "The goal isn’t to repeat the same keywords as many times as possible."
+      },
+      {
+        "type": "p",
+        "text": "It’s to help people understand your services and make an informed decision."
+      },
+      {
+        "type": "p",
+        "text": "We explain this process in our guide to [structuring an accounting firm website](/blog/accounting-firm-website-structure)."
+      },
+      {
+        "type": "h3",
+        "text": "A Real Example From Jensen CPA"
+      },
+      {
+        "type": "p",
+        "text": "When we began working with Jensen CPA in Calgary, its website had limited content and only a small number of service pages."
+      },
+      {
+        "type": "p",
+        "text": "The firm already offered a range of accounting services, but the website didn’t fully explain them."
+      },
+      {
+        "type": "p",
+        "text": "As part of the redevelopment, we created dedicated pages for areas such as corporate tax, bookkeeping, and fractional CFO services."
+      },
+      {
+        "type": "p",
+        "text": "We also improved the website’s navigation and connected those pages to relevant accounting articles."
+      },
+      {
+        "type": "p",
+        "text": "That gave visitors clearer information about the firm’s services while creating more opportunities to appear for relevant Google searches."
+      },
+      {
+        "type": "p",
+        "text": "You can see the work and results in our [Jensen CPA SEO case study](/results/jensen-cpa)."
+      },
+      {
+        "type": "h2",
+        "text": "4. Finding the Right Keywords"
+      },
+      {
+        "type": "p",
+        "text": "Keyword research is another key part of an SEO agency’s remit."
+      },
+      {
+        "type": "p",
+        "text": "A keyword is just a word or phrase that someone types into Google."
+      },
+      {
+        "type": "p",
+        "text": "For an accounting firm that could be the name of a service, it could be a question about tax or it could be a search for an accountant in a particular city."
+      },
+      {
+        "type": "p",
+        "text": "But not every keyword is of equal value."
+      },
+      {
+        "type": "p",
+        "text": "Someone searching for a basic accounting definition may only want a quick answer."
+      },
+      {
+        "type": "p",
+        "text": "Someone searching for an accountant to prepare their company’s year-end financial statements may be looking to hire a professional."
+      },
+      {
+        "type": "p",
+        "text": "An SEO agency should consider both the topic and the reason behind the search. This is often called search intent."
+      },
+      {
+        "type": "p",
+        "text": "For example:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "“What is a T2 tax return?” suggests someone wants information.",
+          "“Corporate tax accountant Calgary” suggests someone may be looking for a service.",
+          "“How to change accountants for my business” could suggest someone is considering switching firms."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These searches serve different purposes."
+      },
+      {
+        "type": "p",
+        "text": "The agency’s job is to decide which ones are relevant to your services and where they belong on your website."
+      },
+      {
+        "type": "p",
+        "text": "A useful approach is to focus first on the searches that closely match your firm’s work."
+      },
+      {
+        "type": "p",
+        "text": "From there, supporting articles can help answer related questions and guide readers toward the right service."
+      },
+      {
+        "type": "p",
+        "text": "That brings us to the next part of SEO."
+      },
+      {
+        "type": "h2",
+        "text": "5. Publishing Helpful Accounting Content"
+      },
+      {
+        "type": "p",
+        "text": "A blog can help with your site’s search visibility but blogging in itself isn’t a full blown SEO strategy."
+      },
+      {
+        "type": "p",
+        "text": "An agency should be able to help your business produce content that actually answers the questions that your target audience are asking."
+      },
+      {
+        "type": "p",
+        "text": "For an accounting practice, useful topics might include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "When a corporation needs to file its tax return.",
+          "How business owners can prepare for year-end.",
+          "What to consider before changing accountants.",
+          "Common bookkeeping problems for growing businesses.",
+          "When a business may need financial reporting or advisory support."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The right topics depend on your firm’s services and expertise."
+      },
+      {
+        "type": "p",
+        "text": "An agency may research these questions, prepare article drafts, improve existing content, and add links to related pages."
+      },
+      {
+        "type": "p",
+        "text": "But your firm’s professional knowledge still matters."
+      },
+      {
+        "type": "p",
+        "text": "Tax rules, accounting standards, and filing requirements can change. Content involving those subjects should be checked by someone qualified before publication."
+      },
+      {
+        "type": "p",
+        "text": "Google also recommends creating content primarily to help readers, rather than producing large amounts of material just to attract search traffic."
+      },
+      {
+        "type": "h3",
+        "text": "How Articles Support Your Services"
+      },
+      {
+        "type": "p",
+        "text": "Let’s say your firm provides corporate tax services."
+      },
+      {
+        "type": "p",
+        "text": "You could publish an article on the common year end tax deadlines."
+      },
+      {
+        "type": "p",
+        "text": "A business owner comes across the article via Google as part of his research into a forthcoming filing."
+      },
+      {
+        "type": "p",
+        "text": "If the article answers their question then they’ll probably go on to look at your related corporate tax services."
+      },
+      {
+        "type": "p",
+        "text": "This is where internal links come in handy."
+      },
+      {
+        "type": "p",
+        "text": "An internal link is a link on one page of your site which links to another page on your site. It helps the user discover related content and it helps Google to find and understand your pages."
+      },
+      {
+        "type": "p",
+        "text": "The important part is making the connection natural."
+      },
+      {
+        "type": "p",
+        "text": "An article about business tax deadlines should link to your corporate tax page when that page would genuinely help the reader."
+      },
+      {
+        "type": "p",
+        "text": "It doesn’t need to link to every service your firm offers."
+      },
+      {
+        "type": "p",
+        "text": "For a more detailed look at content, search intent, and website planning, see our [complete guide to SEO for accounting firms](/accounting-seo-guide)."
+      },
+      {
+        "type": "h2",
+        "text": "6. Helping Local Clients Find Your Firm"
+      },
+      {
+        "type": "p",
+        "text": "Many accounting firms work with clients in a particular city or region."
+      },
+      {
+        "type": "p",
+        "text": "Local SEO helps your practice become easier to find when people search for nearby accounting services."
+      },
+      {
+        "type": "p",
+        "text": "This is the business listing that can appear in Google Search and Maps, showing details such as your location, opening hours, reviews, and contact information."
+      },
+      {
+        "type": "p",
+        "text": "An SEO agency may help improve your profile by:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Checking that your business information is accurate.",
+          "Choosing relevant business categories.",
+          "Keeping your services and contact details up to date.",
+          "Improving location information on your website.",
+          "Reviewing your local search visibility.",
+          "Helping you develop a process for requesting genuine client reviews."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Google explains that local rankings are mainly influenced by relevance, distance, and prominence."
+      },
+      {
+        "type": "p",
+        "text": "This means an agency can’t simply guarantee that your firm will appear first in Google Maps."
+      },
+      {
+        "type": "p",
+        "text": "Your location, how well your business matches the search, and your wider online reputation all play a role."
+      },
+      {
+        "type": "h3",
+        "text": "What About Firms Serving Clients Across Canada?"
+      },
+      {
+        "type": "p",
+        "text": "Not all accounting firms are solely reliant on local clients."
+      },
+      {
+        "type": "p",
+        "text": "Some of the practices provide their services remotely or work with businesses in several provinces."
+      },
+      {
+        "type": "p",
+        "text": "In those cases the agency may also be creating pages and content for a wider audience."
+      },
+      {
+        "type": "p",
+        "text": "However you have clients all over Canada that doesn’t mean you need to be creating dozens of virtually identical city pages."
+      },
+      {
+        "type": "p",
+        "text": "Those pages should only be there if they’re of genuine value to people in those locations."
+      },
+      {
+        "type": "p",
+        "text": "We’ve explained the difference between local and wider search strategies in our article on [ranking a business across Canada](/blog/how-to-rank-business-across-canada)."
+      },
+      {
+        "type": "h2",
+        "text": "7. Building Trust Beyond Your Website"
+      },
+      {
+        "type": "p",
+        "text": "Your website is just one element of your online presence."
+      },
+      {
+        "type": "p",
+        "text": "People may also find out about your company via business directories, industry publications, professional bodies, reviews and other reputable websites."
+      },
+      {
+        "type": "p",
+        "text": "An SEO agency can help to improve your company’s presence in these sources."
+      },
+      {
+        "type": "p",
+        "text": "This can include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Correcting inconsistent business information.",
+          "Finding relevant industry directories.",
+          "Earning links from useful, reputable websites.",
+          "Promoting original research or professional insights.",
+          "Making sure your firm’s expertise is clearly presented online."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Links from other websites are often called backlinks."
+      },
+      {
+        "type": "p",
+        "text": "For example, a local business publication might reference an accountant’s comments about changes to business tax rules and link to the firm’s website."
+      },
+      {
+        "type": "p",
+        "text": "That kind of mention can introduce the firm to a new audience and will also help search engines to find the content."
+      },
+      {
+        "type": "p",
+        "text": "However not all backlinks are of value."
+      },
+      {
+        "type": "p",
+        "text": "An agency that’s promising hundreds of cheap links a month should in itself be a bit of a red flag as to where those links are coming from."
+      },
+      {
+        "type": "p",
+        "text": "Quality, relevance and credibility are more important than just amassing links."
+      },
+      {
+        "type": "p",
+        "text": "The same applies to AI search tools really. Good business information, good content and good sources will go some way to helping the system to understand your business but no agency can guarantee that a particular recommendation will come from ChatGPT or that you’ll be at a particular position in Google’s AI results."
+      },
+      {
+        "type": "h2",
+        "text": "8. What Does an SEO Agency Do Each Month?"
+      },
+      {
+        "type": "p",
+        "text": "One of the most common questions about SEO is what actually happens after the first month."
+      },
+      {
+        "type": "p",
+        "text": "Once the initial research and website review are complete, the work should move into implementation."
+      },
+      {
+        "type": "p",
+        "text": "This may include fixing technical problems, improving service pages, publishing articles, earning relevant links, and checking results."
+      },
+      {
+        "type": "p",
+        "text": "The priorities should change as the website improves."
+      },
+      {
+        "type": "h3",
+        "text": "What the First Few Months Might Look Like"
+      },
+      {
+        "type": "p",
+        "text": "**Month 1: Research and Planning**"
+      },
+      {
+        "type": "p",
+        "text": "The agency reviews your website, learns about your services, studies relevant searches, and identifies the most important improvements."
+      },
+      {
+        "type": "p",
+        "text": "Some urgent issues may also be fixed during this stage."
+      },
+      {
+        "type": "p",
+        "text": "**Months 2–3: Website Improvements**"
+      },
+      {
+        "type": "p",
+        "text": "Work may focus on technical fixes, service pages, navigation, internal links, and content updates."
+      },
+      {
+        "type": "p",
+        "text": "The aim is to build a stronger foundation before expanding into more topics."
+      },
+      {
+        "type": "p",
+        "text": "**Months 4–6: Content and Authority Development**"
+      },
+      {
+        "type": "p",
+        "text": "The agency may continue improving core pages, publish useful articles, and work on relevant industry mentions or links."
+      },
+      {
+        "type": "p",
+        "text": "Google Search Console data can help show which topics and pages are beginning to gain visibility."
+      },
+      {
+        "type": "p",
+        "text": "**Month 6 and Beyond: Review and Refine**"
+      },
+      {
+        "type": "p",
+        "text": "The work continues based on performance."
+      },
+      {
+        "type": "p",
+        "text": "Pages that are gaining impressions may need further improvement. Other pages may need new content, clearer information, or stronger internal links."
+      },
+      {
+        "type": "p",
+        "text": "These periods are examples, not fixed rules. Some websites need more technical work at the start, while others already have a strong foundation."
+      },
+      {
+        "type": "h3",
+        "text": "What Should You Receive Each Month?"
+      },
+      {
+        "type": "p",
+        "text": "You should know what’s in the pipeline and why."
+      },
+      {
+        "type": "p",
+        "text": "That could be a brief summary of the changes that have been completed, an update on search performance, a look at the priorities for the coming period and an opportunity to ask any questions you may have."
+      },
+      {
+        "type": "p",
+        "text": "Some agencies will send out lengthy reports. Others will simply send you an update and have a regular call."
+      },
+      {
+        "type": "p",
+        "text": "Either approach will work, as long as the information is of use and the work is actually getting done."
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO we’re doing [ongoing SEO management](/services/seo) which encompasses technical improvements, content, website development, authority and performance monitoring, with the priorities being driven by what each individual firm requires."
+      },
+      {
+        "type": "h2",
+        "text": "9. How Do You Know If SEO Is Working?"
+      },
+      {
+        "type": "p",
+        "text": "SEO results don’t necessarily appear straight away."
+      },
+      {
+        "type": "p",
+        "text": "Google will need time to find and assess the new or updated pages. The level of competition, your existing site and the work you’re doing will all have an effect on how quickly things progress."
+      },
+      {
+        "type": "p",
+        "text": "This is why it’s important to measure more than keyword rankings."
+      },
+      {
+        "type": "h3",
+        "text": "Search Impressions"
+      },
+      {
+        "type": "p",
+        "text": "An impression is counted when your site appears in a Google search result (subject to Google’s reporting rules)."
+      },
+      {
+        "type": "p",
+        "text": "Growing impressions can be an early indicator that more people have the opportunity to come across your site."
+      },
+      {
+        "type": "p",
+        "text": "However impressions in themselves don’t mean that people are getting to your site."
+      },
+      {
+        "type": "h3",
+        "text": "Organic Clicks"
+      },
+      {
+        "type": "p",
+        "text": "Organic clicks show you how often people visit your site via organic Google Search results."
+      },
+      {
+        "type": "p",
+        "text": "An increase in relevant clicks is of course encouraging, particularly if those visitors are in fact finding your service pages."
+      },
+      {
+        "type": "h3",
+        "text": "Keyword Visibility"
+      },
+      {
+        "type": "p",
+        "text": "An agency should be looking at how your key services are appearing in search."
+      },
+      {
+        "type": "p",
+        "text": "For example, are your business accounting pages becoming any easier to find for the relevant searches?"
+      },
+      {
+        "type": "p",
+        "text": "Are we seeing more of your pages appearing outside of the homepage?"
+      },
+      {
+        "type": "p",
+        "text": "These changes can be used to determine whether the site is in fact reaching a wider audience."
+      },
+      {
+        "type": "h3",
+        "text": "Qualified Enquiries"
+      },
+      {
+        "type": "p",
+        "text": "This is one of the most significant measures."
+      },
+      {
+        "type": "p",
+        "text": "Are potential clients getting in touch with your firm to enquire about the services that you actually want to offer?"
+      },
+      {
+        "type": "p",
+        "text": "A practice may get far fewer visits than a big general information site but will still generate far more worthwhile inquiries."
+      },
+      {
+        "type": "p",
+        "text": "The aim isn’t necessarily to get the most traffic."
+      },
+      {
+        "type": "p",
+        "text": "It’s all about getting to the right people."
+      },
+      {
+        "type": "h3",
+        "text": "New Clients and Revenue"
+      },
+      {
+        "type": "p",
+        "text": "Over time, your firm should consider whether SEO is helping create profitable client relationships."
+      },
+      {
+        "type": "p",
+        "text": "This may require tracking where inquiries came from and connecting them to new engagements."
+      },
+      {
+        "type": "p",
+        "text": "Not every new client can be traced to one website visit. Someone may discover your firm on Google, read your reviews, and contact you weeks later."
+      },
+      {
+        "type": "p",
+        "text": "Still, the agency should help you understand whether the work is contributing to your business goals."
+      },
+      {
+        "type": "h3",
+        "text": "Real Results From Jensen CPA"
+      },
+      {
+        "type": "p",
+        "text": "Our work with Jensen CPA provides an example of how SEO can develop over time."
+      },
+      {
+        "type": "p",
+        "text": "We redeveloped the firm’s website, expanded its accounting service pages, and published content around the questions business owners search for."
+      },
+      {
+        "type": "p",
+        "text": "Comparing the first and latest 30-day reporting periods between June and November 2026, the website recorded:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**395% more** Google Search impressions.",
+          "**205% more** organic search clicks."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These figures reflect Google Search Console data, not a guaranteed outcome for other firms."
+      },
+      {
+        "type": "p",
+        "text": "They also measure organic search visibility and traffic, rather than the number of new clients acquired."
+      },
+      {
+        "type": "p",
+        "text": "The wider result was a more complete website, with clearer service information and more opportunities for prospective clients to discover the firm."
+      },
+      {
+        "type": "p",
+        "text": "You can explore the [full Jensen CPA case study](/results/jensen-cpa) for the work involved and the reporting periods used."
+      },
+      {
+        "type": "p",
+        "text": "If you’re wondering how soon you might see progress, our article on [how long SEO takes](/blog/how-long-does-seo-take) explains what affects the timeline."
+      },
+      {
+        "type": "h2",
+        "text": "10. When Is Hiring an SEO Agency Worth It?"
+      },
+      {
+        "type": "p",
+        "text": "Not every accounting firm needs an SEO agency."
+      },
+      {
+        "type": "p",
+        "text": "If your practice is at capacity, most new clients come from trusted referrals, and you aren’t planning to grow, investing in ongoing SEO might not be a priority."
+      },
+      {
+        "type": "p",
+        "text": "But there are situations where it may make sense."
+      },
+      {
+        "type": "p",
+        "text": "**You want more clients for specific services.**"
+      },
+      {
+        "type": "p",
+        "text": "Perhaps your firm wants to grow its corporate tax, audit, bookkeeping, or advisory work, rather than take on every type of inquiry."
+      },
+      {
+        "type": "p",
+        "text": "**Your website no longer reflects your practice.**"
+      },
+      {
+        "type": "p",
+        "text": "The firm may have expanded its services or changed its target market without updating the website."
+      },
+      {
+        "type": "p",
+        "text": "**You’re relying heavily on referrals.**"
+      },
+      {
+        "type": "p",
+        "text": "Referrals can be an excellent source of clients. SEO can provide another way for people to discover your firm, rather than replacing relationships that already work."
+      },
+      {
+        "type": "p",
+        "text": "**You don’t have time to manage the work internally.**"
+      },
+      {
+        "type": "p",
+        "text": "SEO involves research, technical changes, writing, website updates, and ongoing reviews."
+      },
+      {
+        "type": "p",
+        "text": "Hiring an agency can make sense when your team needs to focus on serving clients."
+      },
+      {
+        "type": "h3",
+        "text": "Do You Always Need Ongoing SEO?"
+      },
+      {
+        "type": "p",
+        "text": "No."
+      },
+      {
+        "type": "p",
+        "text": "Some companies will just need a one off website review or a small number of tweaks."
+      },
+      {
+        "type": "p",
+        "text": "Others may benefit from a redesigned website, while some want ongoing SEO and content development."
+      },
+      {
+        "type": "p",
+        "text": "If you need quicker visibility for certain searches, Google Ads may also be worth considering alongside SEO."
+      },
+      {
+        "type": "p",
+        "text": "The right choice depends on your website, budget, goals, and available time."
+      },
+      {
+        "type": "p",
+        "text": "You can explore the different [SEO and digital marketing services](/services) available to see which type of support may suit your firm."
+      },
+      {
+        "type": "h2",
+        "text": "11. Questions to Ask Before Hiring an SEO Agency"
+      },
+      {
+        "type": "p",
+        "text": "Before you sign an agreement make sure you know exactly what you’re paying for."
+      },
+      {
+        "type": "p",
+        "text": "You don’t need to know how to do the SEO yourself, you just need to be comfortable asking the questions."
+      },
+      {
+        "type": "p",
+        "text": "Here are some useful ones:"
+      },
+      {
+        "type": "p",
+        "text": "**Who will actually work on our website?**"
+      },
+      {
+        "type": "p",
+        "text": "Find out whether the work is handled by an experienced specialist, an account manager, or several different contractors."
+      },
+      {
+        "type": "p",
+        "text": "**What will you focus on first?**"
+      },
+      {
+        "type": "p",
+        "text": "A good agency should be able to explain its starting priorities and why they matter to your firm."
+      },
+      {
+        "type": "p",
+        "text": "**Have you worked with accounting firms before?**"
+      },
+      {
+        "type": "p",
+        "text": "Relevant experience can help, especially when it comes to understanding professional services, technical terminology, and how accounting clients make decisions."
+      },
+      {
+        "type": "p",
+        "text": "**What work is included each month?**"
+      },
+      {
+        "type": "p",
+        "text": "Ask about technical improvements, content, website changes, authority building, and reporting."
+      },
+      {
+        "type": "p",
+        "text": "Also find out which tasks may involve extra costs."
+      },
+      {
+        "type": "p",
+        "text": "**How will we measure the results?**"
+      },
+      {
+        "type": "p",
+        "text": "Look for a clear way of tracking relevant search visibility, website visits, inquiries and all the other KPIs you’d want to be able to measure."
+      },
+      {
+        "type": "p",
+        "text": "**Do you guarantee first-page rankings?**"
+      },
+      {
+        "type": "p",
+        "text": "Be cautious of anyone who promises a specific Google position."
+      },
+      {
+        "type": "p",
+        "text": "No agency controls Google’s rankings, and results can change for many reasons."
+      },
+      {
+        "type": "p",
+        "text": "**What happens if we stop working together?**"
+      },
+      {
+        "type": "p",
+        "text": "Make sure you understand contract terms, access to your website, ownership of content, and what work will remain in place."
+      },
+      {
+        "type": "p",
+        "text": "A good working relationship should involve clear expectations from the beginning."
+      },
+      {
+        "type": "h2",
+        "text": "12. The Goal Is More Than Better Rankings"
+      },
+      {
+        "type": "p",
+        "text": "SEO can sometimes feel like a long list of technical tasks, reports, and keywords."
+      },
+      {
+        "type": "p",
+        "text": "But for an accounting firm, the purpose is much simpler."
+      },
+      {
+        "type": "p",
+        "text": "You want the right people to find your practice, understand what you offer, and feel confident enough to get in touch."
+      },
+      {
+        "type": "p",
+        "text": "A good SEO agency helps make that possible by improving the website, creating useful content, addressing technical problems, and building visibility over time."
+      },
+      {
+        "type": "p",
+        "text": "The best starting point is understanding your firm."
+      },
+      {
+        "type": "p",
+        "text": "Which clients do you want more of? What services are important to your business? And what is stopping those clients from finding you today?"
+      },
+      {
+        "type": "p",
+        "text": "Once those questions are answered, SEO becomes much easier to plan and measure."
+      },
+      {
+        "type": "h2",
+        "text": "Looking for Help With Your Accounting Firm’s SEO?"
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO, we work with accounting firms to improve their websites, build stronger search visibility, and reach clients looking for their services."
+      },
+      {
+        "type": "p",
+        "text": "Our work includes the research, technical improvements, content, and ongoing website development needed to support a long-term search strategy."
+      },
+      {
+        "type": "p",
+        "text": "If you’re reviewing your firm’s online presence or planning your next stage of growth, we’d be happy to discuss where we can help."
+      },
+      {
+        "type": "p",
+        "text": "**[Explore Our SEO Services](/services/seo)**"
+      },
+      {
+        "type": "h2",
+        "text": "References & Further Reading"
+      },
+      {
+        "type": "p",
+        "text": "The following resources support the technical SEO, content, indexing, internal linking, and local search guidance discussed in this article."
+      },
+      {
+        "type": "references",
+        "items": [
+          {
+            "title": "Google Search Central — SEO Starter Guide",
+            "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+            "desc": ""
+          },
+          {
+            "title": "Google Search Central — Creating Helpful, Reliable, People-First Content",
+            "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "desc": ""
+          },
+          {
+            "title": "Google Search Central — Link Best Practices for Google",
+            "href": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+            "desc": ""
+          },
+          {
+            "title": "Google Business Profile Help — Tips to Improve Your Local Ranking on Google",
+            "href": "https://support.google.com/business/answer/7091",
+            "desc": ""
+          },
+          {
+            "title": "Google Search Central — Technical SEO Techniques and Strategies",
+            "href": "https://developers.google.com/search/docs/fundamentals/get-started",
+            "desc": ""
+          },
+          {
+            "title": "Scale SEO — Jensen CPA SEO Case Study",
+            "href": "https://scaleseo.co/results/jensen-cpa",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Jensen CPA case study is included as a first-hand example of Scale SEO’s work. The other references are official Google resources."
+      }
+    ]
+  },
+  {
     "slug": "accounting-firm-website-structure",
     "title": "How to Structure an Accounting Firm Website for SEO",
     "metaTitle": "Accounting Firm Website Structure: SEO Guide | Scale SEO",

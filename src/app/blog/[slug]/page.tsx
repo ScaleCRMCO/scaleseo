@@ -268,7 +268,7 @@ export default function BlogPostPage({
                       <a href={ref.href} target="_blank" rel="noopener noreferrer">
                         {ref.title} <span aria-hidden="true">↗</span>
                       </a>
-                      <p>{ref.desc}</p>
+                      {ref.desc && <p>{ref.desc}</p>}
                     </li>
                   ))}
                 </ul>

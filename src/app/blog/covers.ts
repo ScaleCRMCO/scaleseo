@@ -2,6 +2,11 @@
 // fill: true stretches the image across the full cover width (photos);
 // otherwise it sits centred on navy (3D illustrations).
 export const covers: Record<string, { src: string; alt: string; fill?: boolean }> = {
+  "what-does-an-seo-agency-do-for-accountants": {
+    src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",
+    fill: true,
+    alt: "Aerial view of downtown Vancouver office towers at sunset, representing SEO agency work for accounting firms",
+  },
   "accounting-firm-website-structure": {
     src: "/images/blog-accounting-firm-website-structure.webp",
     fill: true,
