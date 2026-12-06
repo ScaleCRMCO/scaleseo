@@ -2697,7 +2697,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If your firm depends heavily on referrals, or your website isn’t attracting the clients you’d like to work with, there’s no need to change everything at once."
+        "text": "If your business is very much referral driven or your website isn’t bringing in the clients you’d like to be working with then there’s no need to go at it all at once."
       },
       {
         "type": "p",
@@ -2705,35 +2705,35 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "First, decide which services you want to grow."
+        "text": "Firstly decide which services you want to grow."
       },
       {
         "type": "p",
-        "text": "Next, look at your website. Does it explain those services properly, or does it leave prospective clients with more questions than answers?"
+        "text": "Next have a look at your website. Does it properly explain those services or are you just leaving the prospective client with more questions than answers?"
       },
       {
         "type": "p",
-        "text": "Then check whether people can actually find those pages when they search on Google."
+        "text": "Then check that people can actually get to those pages when they do a Google search."
       },
       {
         "type": "p",
-        "text": "You may discover that your website needs better service pages. Perhaps your Google Business Profile needs attention, or maybe paid search would help you reach a specific market while your SEO develops."
+        "text": "You might find that your site needs better service pages. Your Google Business Profile may need work, or paid search could be the answer to get to a particular market whilst your SEO gets going."
       },
       {
         "type": "p",
-        "text": "The right starting point depends on the firm."
+        "text": "The appropriate starting point is going to be firm specific."
       },
       {
         "type": "p",
-        "text": "Good accounting marketing isn’t about trying to reach everyone. It’s about helping the right people understand what you do and why your firm may be a good fit."
+        "text": "Good accounting marketing isn’t about trying to reach everybody. It’s about helping the right people understand what you do and why your firm might be the right one for them."
       },
       {
         "type": "p",
-        "text": "At [Scale SEO](/), we work with accounting firms across Canada and Australia, helping them improve their websites, search visibility, and ability to attract relevant enquiries."
+        "text": "At [Scale SEO](/) we work with accounting firms all over Canada and internationally, helping them to improve their websites, their search visibility, and their ability to get the right kind of inquiries."
       },
       {
         "type": "p",
-        "text": "If you’re reviewing your firm’s marketing, you’re welcome to [get in touch](/contact) and tell us what you’re trying to achieve."
+        "text": "If you’re looking at your firm’s marketing then do [get in touch](/contact) and let us know what you’re aiming to achieve."
       },
       {
         "type": "h2",
