@@ -81,7 +81,7 @@ export function Intro() {
           <Image src="/images/calgary-downtown-bow-river.webp" alt="Downtown Calgary skyline and the Bow River at sunset, home of Scale SEO" fill sizes="(max-width: 1360px) 100vw, 1280px" />
         </div>
         <div className={s.diffRow}>
-          <h2 className={s.diffLabel}>The Experience Behind Our Work.</h2>
+          <h2 className={s.diffLabel}>Not to Mention Our Credentials &amp; Track Record.</h2>
           <div className={s.diffPoint}>
             <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" className={s.trustMedia} aria-label="Scale SEO on Semrush Agency Partners">
               {/* eslint-disable-next-line @next/next/no-img-element */}
