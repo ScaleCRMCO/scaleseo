@@ -316,9 +316,9 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 /* Services — image cards (wide lead + four) */
 .svcCards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; list-style: none; margin: 56px 0 0; padding: 0; }
 .svcWide { grid-column: 1 / -1; }
-.svcCard { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 500px; padding: 28px; overflow: hidden; color: #FEFEFE; text-decoration: none; background: #0F2033; }
-.svcWide .svcCard { min-height: 500px; padding: 36px; }
-.svcImg { object-fit: cover; filter: grayscale(1); transform: scale(1); transition: transform 0.7s cubic-bezier(.2,.8,.2,1), filter 0.5s ease; }
+.svcCard { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 460px; padding: 28px; overflow: hidden; color: #FEFEFE; text-decoration: none; background: #0F2033; }
+.svcWide .svcCard { min-height: 420px; padding: 36px; }
+.svcImg { object-fit: contain; filter: grayscale(1); transform: scale(1); transition: transform 0.7s cubic-bezier(.2,.8,.2,1), filter 0.5s ease; }
 .svcShade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 20, 35, 0.55) 0%, rgba(8, 20, 35, 0.35) 40%, rgba(8, 20, 35, 0.92) 100%), rgba(0, 61, 110, 0.35); mix-blend-mode: normal; transition: background-color 0.4s ease; }
 .svcTop, .svcText { position: relative; z-index: 1; }
 .svcTop { display: flex; align-items: flex-start; justify-content: space-between; }
@@ -338,3 +338,8 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
   .svcCard, .svcWide .svcCard { min-height: 380px; padding: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .svcImg, .svcBtn { transition: none; } }
+/* Zoomed-out photo: whole image shown (contain) over a blurred fill of itself */
+.svcBg { object-fit: cover; filter: grayscale(1) blur(22px) brightness(0.8); transform: scale(1.15); }
+.svcFrame { position: absolute; inset: 0; -webkit-mask-image: radial-gradient(ellipse 75% 80% at 50% 45%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 75% 80% at 50% 45%, #000 55%, transparent 100%); }
+.svcWide .svcImg { object-fit: cover; transform: scale(0.9); }
+.svcWide .svcFrame { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }

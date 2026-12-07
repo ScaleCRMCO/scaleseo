@@ -182,7 +182,8 @@ export function Services() {
           {services.map((x, i) => (
             <li key={x.href} className={i === 0 ? s.svcWide : undefined}>
               <Link href={x.href} className={s.svcCard}>
-                <Image src={SVC_IMAGES[x.href]} alt="" fill sizes={i === 0 ? "(max-width: 1360px) 100vw, 1280px" : "(max-width: 900px) 100vw, 320px"} className={s.svcImg} />
+                <Image src={SVC_IMAGES[x.href]} alt="" fill sizes={i === 0 ? "(max-width: 1360px) 100vw, 1280px" : "(max-width: 900px) 100vw, 320px"} className={s.svcBg} aria-hidden="true" />
+                <span className={s.svcFrame}><Image src={SVC_IMAGES[x.href]} alt="" fill sizes={i === 0 ? "(max-width: 1360px) 100vw, 1280px" : "(max-width: 900px) 100vw, 320px"} className={s.svcImg} /></span>
                 <span className={s.svcShade} aria-hidden="true" />
                 <span className={s.svcTop}>
                   <span className={s.svcBtn} aria-hidden="true"><Corner /></span>
