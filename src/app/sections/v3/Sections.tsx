@@ -146,6 +146,15 @@ const SVC_GLYPHS: Record<string, React.ReactNode> = {
   ),
 };
 
+// Placeholder photography until final service images are supplied
+const SVC_IMAGES: Record<string, string> = {
+  "/services/seo": "/images/toronto-cn-tower.webp",
+  "/services/geo": "/images/geo-ai-search-phone.webp",
+  "/services/web-development": "/images/web-development-hero.webp",
+  "/services/google-ads-management": "/images/google-ads-search-results.webp",
+  "/services/seo-audits": "/images/vancouver-aerial-bw.webp",
+};
+
 const services = [
   { href: "/services/seo", icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8 13l2-2 2 2 3-3", title: "Search Engine Optimization", desc: "Technical SEO, content strategy, and ongoing website improvements designed to increase relevant organic visibility and attract better-fit enquiries." },
   { href: "/services/geo", icon: "M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z", title: "AI Search Optimization", desc: "Helping search engines and AI-powered platforms better understand your business through clear content, structured information, and a stronger online presence." },
@@ -168,13 +177,21 @@ export function Services() {
             <p className={s.p}>We bring these elements together through practical SEO strategies.</p>
           </div>
         </div>
-        <ol className={s.list}>
+        {/* Image cards: SEO as the wide lead card, four services below */}
+        <ol className={s.svcCards}>
           {services.map((x, i) => (
-            <li key={x.href}>
-              <Link href={x.href} className={s.listRow}>
-                <span className={`${s.listIcon} ${s[`tile${i % 3}`]}`} aria-hidden="true">{SVC_GLYPHS[x.href]}</span>
-                <span className={s.listName}>{x.title} <Corner /></span>
-                <span className={s.listDesc}>{x.desc}</span>
+            <li key={x.href} className={i === 0 ? s.svcWide : undefined}>
+              <Link href={x.href} className={s.svcCard}>
+                <Image src={SVC_IMAGES[x.href]} alt="" fill sizes={i === 0 ? "(max-width: 1360px) 100vw, 1280px" : "(max-width: 900px) 100vw, 320px"} className={s.svcImg} />
+                <span className={s.svcShade} aria-hidden="true" />
+                <span className={s.svcTop}>
+                  <span className={s.svcBtn} aria-hidden="true"><Corner /></span>
+                  <span className={s.svcNum}>0{i + 1}</span>
+                </span>
+                <span className={s.svcText}>
+                  <span className={s.svcTitle}>{x.title}</span>
+                  <span className={s.svcDesc}>{x.desc}</span>
+                </span>
               </Link>
             </li>
           ))}

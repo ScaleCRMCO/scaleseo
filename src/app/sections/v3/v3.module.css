@@ -312,3 +312,29 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .trustIcon { justify-content: center; width: 68px; background: #081423; color: #FEFEFE; clip-path: polygon(0 0, 100% 0, 100% 100%, 12px 100%, 0 calc(100% - 12px)); }
 .trustIcon svg { width: 30px; height: 30px; }
 .trustTitle { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: #081423; }
+
+/* Services — image cards (wide lead + four) */
+.svcCards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; list-style: none; margin: 56px 0 0; padding: 0; }
+.svcWide { grid-column: 1 / -1; }
+.svcCard { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 460px; padding: 28px; overflow: hidden; color: #FEFEFE; text-decoration: none; background: #0F2033; }
+.svcWide .svcCard { min-height: 420px; padding: 36px; }
+.svcImg { object-fit: cover; filter: grayscale(1); transform: scale(1.01); transition: transform 0.7s cubic-bezier(.2,.8,.2,1), filter 0.5s ease; }
+.svcShade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 20, 35, 0.55) 0%, rgba(8, 20, 35, 0.35) 40%, rgba(8, 20, 35, 0.92) 100%), rgba(0, 61, 110, 0.35); mix-blend-mode: normal; transition: background-color 0.4s ease; }
+.svcTop, .svcText { position: relative; z-index: 1; }
+.svcTop { display: flex; align-items: flex-start; justify-content: space-between; }
+.svcBtn { display: grid; place-items: center; width: 52px; height: 52px; background: #0099FF; color: #FEFEFE; transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease; }
+.svcBtn svg { width: 14px; height: 14px; }
+.svcNum { font-size: 22px; font-weight: 500; letter-spacing: -0.01em; color: rgba(254, 254, 254, 0.9); }
+.svcText { display: flex; flex-direction: column; gap: 12px; }
+.svcTitle { font-size: clamp(24px, 2.2vw, 30px); line-height: 1.12; font-weight: 600; letter-spacing: -0.025em; }
+.svcWide .svcTitle { font-size: clamp(32px, 3.6vw, 48px); }
+.svcDesc { font-size: 15px; line-height: 1.55; color: rgba(254, 254, 254, 0.78); }
+.svcWide .svcDesc { max-width: 640px; font-size: 17px; }
+.svcCard:hover .svcImg { transform: scale(1.06); filter: grayscale(0.2); }
+.svcCard:hover .svcBtn { background: #FEFEFE; color: #081423; transform: translate(2px, -2px); }
+@media (max-width: 1000px) { .svcCards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) {
+  .svcCards { grid-template-columns: 1fr; gap: 16px; }
+  .svcCard, .svcWide .svcCard { min-height: 380px; padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .svcImg, .svcBtn { transition: none; } }
