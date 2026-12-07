@@ -278,7 +278,7 @@ A useful service page should explain:
 
 For example, a corporate tax page could explain which returns the firm prepares, the types of businesses it supports, and the other services that may be relevant.
 
-A bookkeeping page should explain the actual work involved, such as reconciliations, financial reporting, payroll support, or cloud accounting.
+When creating a bookkeeping page, describe the specific tasks you handle, like reconciliations, financial reporting, payroll support, or cloud accounting. If your team uses platforms such as [QuickBooks Online](https://quickbooks.intuit.com/ca/) or [Xero](https://www.xero.com/ca/), include those details. This way, potential clients can see what tools you use and decide if your services match their needs.
 
 A page becomes useful when it helps someone make an informed decision.
 
