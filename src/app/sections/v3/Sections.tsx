@@ -150,9 +150,9 @@ const SVC_GLYPHS: Record<string, React.ReactNode> = {
 const SVC_IMAGES: Record<string, string> = {
   "/services/seo": "/images/toronto-cn-tower.webp",
   "/services/geo": "/images/geo-ai-search-phone.webp",
-  "/services/web-development": "/images/web-development-hero.webp",
+  "/services/web-development": "/images/web-development-tablets.webp",
   "/services/google-ads-management": "/images/google-ads-search-results.webp",
-  "/services/seo-audits": "/images/vancouver-aerial-bw.webp",
+  "/services/seo-audits": "/images/web-development-hero.webp",
 };
 
 const services = [
