@@ -396,7 +396,7 @@ Where content deals with specific rules, deadlines, or financial decisions, a qu
 
 Articles should also identify the author or reviewer where appropriate.
 
-Use trustworthy references, such as the Canada Revenue Agency, the Australian Taxation Office, and relevant professional accounting bodies.
+Use trustworthy references to support important claims. For Canadian firms, this could include the [Canada Revenue Agency](https://www.canada.ca/en/revenue-agency.html) for tax rules or [CPA Canada](https://www.cpacanada.ca/) for relevant professional resources.
 
 Update articles when the rules change.
 
