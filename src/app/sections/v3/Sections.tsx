@@ -126,23 +126,69 @@ function Points({ points, cols }: { points: DiffPoint[]; cols: 3 | 4 }) {
 }
 
 /* 3. Services — Bilberrry numbered list on navy */
-/* Filled two-tone service pictograms (Outil-style tiles) */
-const N = "#081423";
+/* Illustrated service icons (Rankings.io-style): light-blue gradients, no tile */
+const G = ({ id }: { id: string }) => (
+  <defs>
+    <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stopColor="#DFF1FF" />
+      <stop offset="1" stopColor="#5DB8FF" />
+    </linearGradient>
+  </defs>
+);
+const LB = "#0099FF";
 const SVC_GLYPHS: Record<string, React.ReactNode> = {
   "/services/seo": (
-    <svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="14" fill={N} /><circle cx="21" cy="21" r="8.5" fill="var(--acc)" /><rect x="30" y="31" width="7" height="15" rx="3.5" transform="rotate(-45 33.5 38.5)" fill={N} /><rect x="16" y="21" width="3" height="5" rx="1" fill={N} /><rect x="20" y="18" width="3" height="8" rx="1" fill={N} /><rect x="24" y="15" width="3" height="11" rx="1" fill={N} /></svg>
+    <svg viewBox="0 0 64 64"><G id="g-seo" />
+      <rect x="6" y="36" width="8" height="16" rx="2" fill={LB} opacity=".55" />
+      <rect x="18" y="28" width="8" height="24" rx="2" fill={LB} opacity=".75" />
+      <path d="M8 30l12-10 8 6 14-14" fill="none" stroke="#DFF1FF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M36 10h8v8" fill="none" stroke="#DFF1FF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="42" cy="38" r="13" fill="url(#g-seo)" />
+      <circle cx="42" cy="38" r="7.5" fill="#0B1E33" />
+      <circle cx="39.5" cy="35.5" r="2.4" fill="#FEFEFE" opacity=".85" />
+      <rect x="50" y="47" width="6" height="15" rx="3" transform="rotate(-45 53 54.5)" fill={LB} />
+    </svg>
   ),
   "/services/geo": (
-    <svg viewBox="0 0 48 48"><path d="M20 4c1.6 8.8 5.2 12.4 14 14-8.8 1.6-12.4 5.2-14 14-1.6-8.8-5.2-12.4-14-14 8.8-1.6 12.4-5.2 14-14z" fill={N} /><path d="M36 26c.9 4.6 2.8 6.5 7.4 7.4-4.6.9-6.5 2.8-7.4 7.4-.9-4.6-2.8-6.5-7.4-7.4 4.6-.9 6.5-2.8 7.4-7.4z" fill={N} /><circle cx="20" cy="18" r="3.2" fill="var(--acc)" /></svg>
+    <svg viewBox="0 0 64 64"><G id="g-geo" />
+      <path d="M10 14h30a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H24l-9 8v-8h-5a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" fill="url(#g-geo)" />
+      <rect x="12" y="22" width="20" height="3.5" rx="1.75" fill="#0B1E33" opacity=".7" />
+      <rect x="12" y="29" width="13" height="3.5" rx="1.75" fill="#0B1E33" opacity=".7" />
+      <path d="M48 24c1.3 7 4.2 9.9 11.2 11.2-7 1.3-9.9 4.2-11.2 11.2-1.3-7-4.2-9.9-11.2-11.2 7-1.3 9.9-4.2 11.2-11.2z" fill={LB} />
+      <path d="M54 6c.7 3.6 2.2 5.1 5.8 5.8-3.6.7-5.1 2.2-5.8 5.8-.7-3.6-2.2-5.1-5.8-5.8 3.6-.7 5.1-2.2 5.8-5.8z" fill="#DFF1FF" />
+    </svg>
   ),
   "/services/web-development": (
-    <svg viewBox="0 0 48 48"><rect x="3" y="7" width="42" height="28" rx="4" fill={N} /><rect x="7" y="11" width="34" height="20" rx="2" fill="var(--acc)" /><path d="M17 40h14l2 4H15z" fill={N} /><path d="M19 16l-5 5 5 5M29 16l5 5-5 5" fill="none" stroke={N} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+    <svg viewBox="0 0 64 64"><G id="g-web" />
+      <rect x="4" y="10" width="50" height="34" rx="4" fill="url(#g-web)" />
+      <rect x="4" y="10" width="50" height="7" rx="3" fill={LB} />
+      <circle cx="10" cy="13.5" r="1.6" fill="#FEFEFE" /><circle cx="15" cy="13.5" r="1.6" fill="#FEFEFE" opacity=".7" />
+      <path d="M22 24l-6 6 6 6M36 24l6 6-6 6M31 22l-4 16" fill="none" stroke="#0B1E33" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M22 50h14l2 6H20z" fill={LB} opacity=".8" />
+      <rect x="44" y="30" width="16" height="26" rx="3" fill="#0B1E33" stroke="#DFF1FF" strokeWidth="2.5" />
+      <rect x="48" y="36" width="8" height="2.5" rx="1.25" fill={LB} /><rect x="48" y="41" width="5" height="2.5" rx="1.25" fill="#DFF1FF" />
+    </svg>
   ),
   "/services/google-ads-management": (
-    <svg viewBox="0 0 48 48"><path d="M6 18h8l22-10v32L14 30H6z" fill={N} /><rect x="2" y="17" width="6" height="14" rx="3" fill={N} /><path d="M13 31h8l2 11h-7z" fill={N} /><rect x="39" y="20" width="6" height="8" rx="3" fill="var(--acc)" /><circle cx="25" cy="24" r="4" fill="var(--acc)" /></svg>
+    <svg viewBox="0 0 64 64"><G id="g-ads" />
+      <path d="M10 24h10l26-12v40L20 40H10z" fill="url(#g-ads)" />
+      <rect x="5" y="23" width="8" height="18" rx="4" fill={LB} />
+      <path d="M19 40h9l3 16h-9z" fill={LB} opacity=".8" />
+      <circle cx="31" cy="32" r="5" fill="#0B1E33" opacity=".75" />
+      <path d="M52 22l6-4M54 32h7M52 42l6 4" fill="none" stroke="#DFF1FF" strokeWidth="3" strokeLinecap="round" />
+    </svg>
   ),
   "/services/seo-audits": (
-    <svg viewBox="0 0 48 48"><rect x="7" y="6" width="34" height="40" rx="4" fill={N} /><rect x="16" y="2" width="16" height="9" rx="3" fill="var(--acc)" /><rect x="16" y="2" width="16" height="9" rx="3" fill="none" stroke={N} strokeWidth="2.5" /><path d="M15 27l6 6 12-13" fill="none" stroke="var(--acc)" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+    <svg viewBox="0 0 64 64"><G id="g-aud" />
+      <rect x="10" y="9" width="36" height="48" rx="4" fill="url(#g-aud)" />
+      <rect x="19" y="4" width="18" height="10" rx="3" fill={LB} />
+      <path d="M17 27l4 4 7-8" fill="none" stroke="#0B1E33" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="31" y="25" width="10" height="3" rx="1.5" fill="#0B1E33" opacity=".55" />
+      <path d="M17 41l4 4 7-8" fill="none" stroke="#0B1E33" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="31" y="39" width="10" height="3" rx="1.5" fill="#0B1E33" opacity=".55" />
+      <circle cx="48" cy="46" r="9" fill="#0B1E33" stroke={LB} strokeWidth="3.5" />
+      <rect x="54" y="52" width="5" height="11" rx="2.5" transform="rotate(-45 56.5 57.5)" fill={LB} />
+    </svg>
   ),
 };
 
@@ -186,8 +232,8 @@ export function Services() {
                 <span className={s.svcFrame}><Image src={SVC_IMAGES[x.href]} alt="" fill sizes={i === 0 ? "(max-width: 1360px) 100vw, 1280px" : "(max-width: 900px) 100vw, 320px"} className={s.svcImg} /></span>
                 <span className={s.svcShade} aria-hidden="true" />
                 <span className={s.svcTop}>
+                  <span className={s.svcIco} aria-hidden="true">{SVC_GLYPHS[x.href]}</span>
                   <span className={s.svcBtn} aria-hidden="true"><Corner /></span>
-                  <span className={s.svcNum}>0{i + 1}</span>
                 </span>
                 <span className={s.svcText}>
                   <span className={s.svcTitle}>{x.title}</span>

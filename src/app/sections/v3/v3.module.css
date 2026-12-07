@@ -343,3 +343,12 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .svcFrame { position: absolute; inset: 0; -webkit-mask-image: radial-gradient(ellipse 75% 80% at 50% 45%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 75% 80% at 50% 45%, #000 55%, transparent 100%); }
 .svcWide .svcImg { object-fit: cover; transform: scale(0.9); }
 .svcWide .svcFrame { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+
+/* Service card icon (left) + plain white corner arrow (right) */
+.svcIco { display: block; width: 64px; height: 64px; filter: drop-shadow(0 8px 18px rgba(0, 153, 255, 0.35)); transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
+.svcIco svg { width: 100%; height: 100%; overflow: visible; }
+.svcWide .svcIco { width: 76px; height: 76px; }
+.svcBtn { width: auto; height: auto; padding: 6px; background: none !important; color: #FEFEFE !important; }
+.svcBtn svg { width: 20px !important; height: 20px !important; }
+.svcCard:hover .svcBtn { transform: translate(3px, -3px); color: #0099FF !important; }
+.svcCard:hover .svcIco { transform: translateY(-3px) scale(1.05); }
