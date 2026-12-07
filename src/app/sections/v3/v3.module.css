@@ -208,9 +208,14 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .ctaBox div.p { display: flex; flex-direction: column; gap: 12px; }
 .ctaBox div.p p { margin: 0; }
 .ctaBox .btn_line { border-color: rgba(254,254,254,0.35); color: #FEFEFE; }
-.listIcon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 0; background: rgba(254, 254, 254, 0.07); border: 1px solid rgba(254, 254, 254, 0.12); color: #FEFEFE; transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease; }
-.listIcon svg { width: 26px; height: 26px; }
-.listRow:hover .listIcon { background: var(--blue); border-color: var(--blue); transform: translateY(-2px); }
+.listIcon { display: grid; place-items: center; width: 68px; height: 68px; border-radius: 14px; transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s ease; box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.6); }
+.listIcon svg { width: 46px; height: 46px; overflow: visible; transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
+.tile0 { background: #0099FF; --acc: #FEFEFE; }
+.tile1 { background: #BFE3FF; --acc: #0099FF; }
+.tile2 { background: #FEFEFE; --acc: #0099FF; }
+.listRow:hover .listIcon { transform: translateY(-3px) rotate(-6deg); box-shadow: 0 18px 34px -16px rgba(0, 153, 255, 0.55); }
+.listRow:hover .listIcon svg { transform: scale(1.08); }
+@media (prefers-reduced-motion: reduce) { .listIcon, .listIcon svg { transition: none; } }
 .diffImg { position: relative; aspect-ratio: 3 / 1; margin-top: 96px; overflow: hidden; background: var(--grey); }
 .diffImg img { object-fit: cover; object-position: center 60%; }
 .diffRow { display: grid; grid-template-columns: 0.8fr 1fr 1fr 1fr; margin-top: 56px; }

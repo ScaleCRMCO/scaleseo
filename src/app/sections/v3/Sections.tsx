@@ -126,6 +126,26 @@ function Points({ points, cols }: { points: DiffPoint[]; cols: 3 | 4 }) {
 }
 
 /* 3. Services — Bilberrry numbered list on navy */
+/* Filled two-tone service pictograms (Outil-style tiles) */
+const N = "#081423";
+const SVC_GLYPHS: Record<string, React.ReactNode> = {
+  "/services/seo": (
+    <svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="14" fill={N} /><circle cx="21" cy="21" r="8.5" fill="var(--acc)" /><rect x="30" y="31" width="7" height="15" rx="3.5" transform="rotate(-45 33.5 38.5)" fill={N} /><rect x="16" y="21" width="3" height="5" rx="1" fill={N} /><rect x="20" y="18" width="3" height="8" rx="1" fill={N} /><rect x="24" y="15" width="3" height="11" rx="1" fill={N} /></svg>
+  ),
+  "/services/geo": (
+    <svg viewBox="0 0 48 48"><path d="M20 4c1.6 8.8 5.2 12.4 14 14-8.8 1.6-12.4 5.2-14 14-1.6-8.8-5.2-12.4-14-14 8.8-1.6 12.4-5.2 14-14z" fill={N} /><path d="M36 26c.9 4.6 2.8 6.5 7.4 7.4-4.6.9-6.5 2.8-7.4 7.4-.9-4.6-2.8-6.5-7.4-7.4 4.6-.9 6.5-2.8 7.4-7.4z" fill={N} /><circle cx="20" cy="18" r="3.2" fill="var(--acc)" /></svg>
+  ),
+  "/services/web-development": (
+    <svg viewBox="0 0 48 48"><rect x="3" y="7" width="42" height="28" rx="4" fill={N} /><rect x="7" y="11" width="34" height="20" rx="2" fill="var(--acc)" /><path d="M17 40h14l2 4H15z" fill={N} /><path d="M19 16l-5 5 5 5M29 16l5 5-5 5" fill="none" stroke={N} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+  ),
+  "/services/google-ads-management": (
+    <svg viewBox="0 0 48 48"><path d="M6 18h8l22-10v32L14 30H6z" fill={N} /><rect x="2" y="17" width="6" height="14" rx="3" fill={N} /><path d="M13 31h8l2 11h-7z" fill={N} /><rect x="39" y="20" width="6" height="8" rx="3" fill="var(--acc)" /><circle cx="25" cy="24" r="4" fill="var(--acc)" /></svg>
+  ),
+  "/services/seo-audits": (
+    <svg viewBox="0 0 48 48"><rect x="7" y="6" width="34" height="40" rx="4" fill={N} /><rect x="16" y="2" width="16" height="9" rx="3" fill="var(--acc)" /><rect x="16" y="2" width="16" height="9" rx="3" fill="none" stroke={N} strokeWidth="2.5" /><path d="M15 27l6 6 12-13" fill="none" stroke="var(--acc)" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+  ),
+};
+
 const services = [
   { href: "/services/seo", icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8 13l2-2 2 2 3-3", title: "Search Engine Optimization", desc: "Technical SEO, content strategy, and ongoing website improvements designed to increase relevant organic visibility and attract better-fit enquiries." },
   { href: "/services/geo", icon: "M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z", title: "AI Search Optimization", desc: "Helping search engines and AI-powered platforms better understand your business through clear content, structured information, and a stronger online presence." },
@@ -152,7 +172,7 @@ export function Services() {
           {services.map((x, i) => (
             <li key={x.href}>
               <Link href={x.href} className={s.listRow}>
-                <span className={s.listIcon} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d={x.icon} /></svg></span>
+                <span className={`${s.listIcon} ${s[`tile${i % 3}`]}`} aria-hidden="true">{SVC_GLYPHS[x.href]}</span>
                 <span className={s.listName}>{x.title} <Corner /></span>
                 <span className={s.listDesc}>{x.desc}</span>
               </Link>
