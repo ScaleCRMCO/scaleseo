@@ -141,11 +141,11 @@ export function Services() {
         <div className={s.head}>
           <div>
             <Eyebrow>Services</Eyebrow>
-            <h2 id="services-h" className={s.h2}>Search &amp; Website Services</h2>
+            <h2 id="services-h" className={s.h2}>Everything you need to win search</h2>
           </div>
           <div className={s.headSide}>
             <p className={s.p}>Good search visibility starts with a strong website, useful content, and a clear understanding of your market.</p>
-            <p className={s.p}>We bring these elements together through practical SEO strategies, supported by website development, AI search optimization, and Google Ads where appropriate.</p>
+            <p className={s.p}>We bring these elements together through practical SEO strategies.</p>
           </div>
         </div>
         <ol className={s.list}>
