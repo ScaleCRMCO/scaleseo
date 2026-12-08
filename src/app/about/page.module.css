@@ -101,3 +101,5 @@
 .apartLight .apartRow:last-child { border-bottom-color: rgba(8, 20, 35, 0.12); }
 .apartLight .apartRow p { color: rgba(8, 20, 35, 0.72); }
 @media (max-width: 900px) { .apartLight { padding-top: 72px; } }
+.hardLink { font-size: 14px; color: rgba(254, 254, 254, 0.75); text-decoration: underline; text-underline-offset: 3px; }
+.hardLink:hover { color: #0099FF; }

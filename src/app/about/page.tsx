@@ -234,6 +234,7 @@ export default function AboutPage() {
                     <Btn href="https://www.linkedin.com/in/corbin-jensen-seo/" external tone="light">Connect on LinkedIn</Btn>
                     <Link href="/corbin-jensen" className={styles.linkedin}>Read Full Bio</Link>
                   </div>
+                  <Link href="/hardest-working-seo-expert-calgary" className={styles.hardLink}>Why I Aim to Be Calgary&rsquo;s Hardest-Working SEO Expert &rarr;</Link>
                 </figure>
               </div>
             </div>
