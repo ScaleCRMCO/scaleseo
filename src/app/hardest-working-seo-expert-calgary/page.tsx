@@ -31,12 +31,26 @@ const jsonLd = {
       url: URL,
       name: TITLE,
       description: DESC,
-      isPartOf: { "@id": "https://scaleseo.co/#website" },
-      about: { "@id": "https://scaleseo.co/corbin-jensen#person" },
-      primaryImageOfPage: { "@type": "ImageObject", url: "https://scaleseo.co/images/corbin-jensen-calgary-seo-specialist.webp" },
-      publisher: { "@id": "https://scaleseo.co/#organization" },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
       inLanguage: "en-CA",
+      isPartOf: { "@id": "https://scaleseo.co/#website" },
+      publisher: { "@id": "https://scaleseo.co/#organization" },
+      about: { "@id": "https://scaleseo.co/corbin-jensen#person" },
+      mainEntity: { "@id": "https://scaleseo.co/corbin-jensen#person" },
+      author: { "@id": "https://scaleseo.co/corbin-jensen#person" },
+      primaryImageOfPage: { "@type": "ImageObject", url: "https://scaleseo.co/images/corbin-jensen-calgary-seo-specialist.webp" },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://scaleseo.co/corbin-jensen#person",
+      name: "Corbin Jensen",
+      url: "https://scaleseo.co/corbin-jensen",
+      jobTitle: "Founder & SEO Specialist",
+      description: "Corbin Jensen is the founder of Scale SEO, a Calgary-based SEO consultancy. He works directly with clients on technical SEO, website development, content strategy, and organic search optimization.",
+      worksFor: { "@id": "https://scaleseo.co/#organization" },
+      knowsAbout: ["Search Engine Optimization", "Technical SEO", "Local SEO", "Content Strategy", "Website Development", "SEO for Accounting Firms"],
+      workLocation: { "@type": "Place", name: "Calgary, Alberta, Canada" },
+      mainEntityOfPage: { "@id": "https://scaleseo.co/corbin-jensen#webpage" },
     },
     {
       "@type": "BreadcrumbList",
@@ -49,6 +63,7 @@ const jsonLd = {
     },
   ],
 };
+
 
 export default function HardestWorkingPage() {
   return (
