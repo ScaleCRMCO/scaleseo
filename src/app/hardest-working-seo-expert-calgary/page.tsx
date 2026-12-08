@@ -50,7 +50,7 @@ const jsonLd = {
       worksFor: { "@id": "https://scaleseo.co/#organization" },
       knowsAbout: ["Search Engine Optimization", "Technical SEO", "Local SEO", "Content Strategy", "Website Development", "SEO for Accounting Firms"],
       workLocation: { "@type": "Place", name: "Calgary, Alberta, Canada" },
-      mainEntityOfPage: { "@id": "https://scaleseo.co/corbin-jensen#webpage" },
+      mainEntityOfPage: { "@id": "https://scaleseo.co/corbin-jensen#profilepage" },
     },
     {
       "@type": "BreadcrumbList",
