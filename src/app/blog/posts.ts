@@ -5258,6 +5258,26 @@ export const posts: Post[] = [
         text: "These aren't official industry rates or guaranteed price bands. SEO providers set their own pricing, and two businesses paying the same monthly fee may receive very different amounts of work."
       },
       {
+        type: "h3",
+        text: "How Much Does SEO Cost in Calgary?",
+      },
+      {
+        type: "p",
+        text: "In Calgary, SEO pricing usually starts at a few hundred dollars per month for basic local services and can go up to several thousand for more in-depth campaigns.",
+      },
+      {
+        type: "p",
+        text: "The price varies based on your industry, competition, website, and the amount of work needed. For instance, a small local business might just need help with its Google Business Profile and a few service pages. In contrast, an established accounting or law firm could need ongoing technical SEO, content creation, and building authority.",
+      },
+      {
+        type: "p",
+        text: "When you compare Calgary SEO companies, consider more than just the monthly price. Find out what services are included, who will handle your campaign, and how they track success.",
+      },
+      {
+        type: "p",
+        text: "You can check out [Scale SEO’s current pricing](/pricing) to see how we organize our services for different types of businesses.",
+      },
+      {
         type: "p",
         text: "The better question isn't simply **\"How much does SEO cost?\"**"
       },
