@@ -150,7 +150,7 @@ export default function HardestWorkingPage() {
         </div>
       </section>
 
-      <section className={`${v.white} ${v.ctaSec}`}>
+      <section className={`${v.white} ${v.ctaSec}`} style={{ paddingTop: 96 }}>
         <div className={v.wrap}>
           <div className={v.ctaBox} data-nav="dark">
             <HeroMark className={v.ctaMark} />
