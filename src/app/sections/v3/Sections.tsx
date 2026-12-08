@@ -367,7 +367,10 @@ export function Founder() {
               <Signature className={s.signature} />
               <span className={s.small}>&mdash; <strong>Corbin Jensen</strong>, Founder of Scale SEO</span>
             </div>
-            <Btn href="/corbin-jensen" tone="navy">Read Corbin&rsquo;s Bio</Btn>
+            <div className={s.founderLinks}>
+              <Btn href="/corbin-jensen" tone="navy">Read Corbin&rsquo;s Bio</Btn>
+              <Link href="/hardest-working-seo-expert-calgary" className={s.founderMore}>Why I Aim to Be Calgary&rsquo;s Hardest-Working SEO Expert &rarr;</Link>
+            </div>
           </div>
         </div>
       </div>

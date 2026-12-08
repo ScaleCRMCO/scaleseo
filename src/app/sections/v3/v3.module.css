@@ -352,3 +352,7 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .svcBtn svg { width: 20px !important; height: 20px !important; }
 .svcCard:hover .svcBtn { transform: translate(3px, -3px); color: #0099FF !important; }
 .svcCard:hover .svcIco { transform: translateY(-3px) scale(1.05); }
+.founderLinks { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.founderMore { font-size: 14px; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
+.founderMore:hover { color: var(--blue); }
+@media (max-width: 900px) { .founderLinks { align-items: flex-start; } }
