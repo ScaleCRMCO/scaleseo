@@ -47,3 +47,13 @@
   .cta { grid-template-columns: 1fr; gap: 28px; padding: 80px 0 56px; }
   .main { padding: 56px 0 64px; }
 }
+
+/* DesignRush + Google (Trustindex) stacked as two matching cards */
+.reviewStack { display: inline-flex; flex-direction: column; align-items: stretch; gap: 12px; margin-top: -12px; }
+.reviewStack .designrush { line-height: 0; }
+.reviewStack .reviews { display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 8px 14px; background: linear-gradient(120deg, #0E2347 0%, #15306A 100%); border-radius: 4px; overflow: hidden; }
+.reviewStack .reviews :global(.ti-widget),
+.reviewStack .reviews :global(.ti-widget-container),
+.reviewStack .reviews :global(.ti-header),
+.reviewStack .reviews :global(.ti-footer) { margin: 0 !important; padding: 0 !important; background: transparent !important; box-shadow: none !important; border: 0 !important; }
+.reviewStack .reviews:empty, .reviewStack .reviews:has(> script:only-child) { display: none; }

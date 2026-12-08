@@ -102,9 +102,12 @@ export default function Footer() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/images/clutch-reviewed.svg" alt="Reviewed on Clutch" width={140} height={27} />
               </a>
-              <DesignRushWidget className={styles.designrush} />
             </div>
-            <TrustindexWidget id="17e0136848d8361029462bf7c16" className={styles.reviews} />
+            {/* Review widgets stacked to one shared width (the DesignRush badge sets it) */}
+            <div className={styles.reviewStack}>
+              <DesignRushWidget className={styles.designrush} />
+              <TrustindexWidget id="17e0136848d8361029462bf7c16" className={styles.reviews} />
+            </div>
           </div>
 
           <div className={styles.cols}>
