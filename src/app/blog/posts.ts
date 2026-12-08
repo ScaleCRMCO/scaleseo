@@ -5194,23 +5194,23 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "If you're considering SEO for your business, one of the first questions you're likely to ask is: **how much does SEO actually cost in Canada?**"
+        text: "If you’re thinking about using SEO for your business, you probably want to know: **how much does SEO cost in Canada?**"
       },
       {
         type: "p",
-        text: "The short answer is that there isn't a standard price."
+        text: "The truth is, there’s no set price."
       },
       {
         type: "p",
-        text: "Canadian businesses can find SEO services ranging from a few hundred dollars per month to several thousand. The difference usually comes down to the competitiveness of your market, the condition and size of your website, the geographic area you're targeting, and how much work is actually included in the campaign."
+        text: "In Canada, SEO services can cost anywhere from a few hundred to several thousand dollars each month. Prices depend on factors like market competitiveness, your website’s size and condition, the area you want to target, and what’s included in the service."
       },
       {
         type: "p",
-        text: "As an SEO specialist managing organic search campaigns for Canadian and international businesses, I've seen how difficult it can be for business owners to compare SEO proposals when every provider packages their services differently."
+        text: "As someone who manages SEO campaigns for Canadian and international businesses, I know it’s tough for business owners to compare SEO proposals because every provider offers different packages."
       },
       {
         type: "p",
-        text: "This guide breaks down what businesses can realistically expect to pay for SEO in Canada in 2026, what should be included at different investment levels, and what to look for before hiring an SEO provider."
+        text: "This guide explains what you can expect to pay for SEO in Canada in 2026, what’s included at different price points, and what to check before hiring an SEO provider."
       },
       {
         type: "h2",
@@ -5299,15 +5299,15 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "SEO isn't a single task."
+        text: "SEO involves more than just one task."
       },
       {
         type: "p",
-        text: "Google describes SEO as helping search engines understand your content while helping users find your website and decide whether they should visit it. Google's own documentation covers areas ranging from content and site structure to crawling, indexing, technical implementation and user experience."
+        text: "According to Google, SEO helps search engines understand your content and helps users find your website and decide if they want to visit. Google’s documentation covers topics like content, site structure, crawling, indexing, technical setup, and user experience."
       },
       {
         type: "p",
-        text: "Because every website starts from a different position, the amount of work required can vary considerably."
+        text: "Every website is different, so the amount of work needed can vary a lot."
       },
       {
         type: "h3",
@@ -5315,32 +5315,23 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "A local business competing against ten relatively weak websites requires a very different strategy from a law firm, accounting practice or financial services company competing against established firms that have invested in SEO for years."
+        text: "A local business competing with ten weaker websites needs a very different approach than a law firm, accounting practice, or financial services company going up against established firms that have invested in SEO for years."
       },
       {
         type: "p",
-        text: "More competitive search results may require significantly more:"
+        text: "If your competition is tougher, you may need to do much more work, such as:"
       },
       {
         type: "ul",
-        items: [
-          "Keyword and competitor research",
-          "Content development",
-          "Technical improvements",
-          "Internal linking",
-          "Digital PR or authority building",
-          "Local SEO",
-          "Conversion improvements",
-          "Ongoing monitoring and refinement"
-        ]
+        items: ["Keyword and competitor research", "Content development", "Technical improvements", "Internal linking", "Digital PR or authority building", "Local SEO", "Conversion improvements", "Ongoing monitoring and refinement"]
       },
       {
         type: "p",
-        text: "This is one reason I don't believe SEO should be priced purely according to the number of keywords being tracked."
+        text: "That’s why I don’t think SEO pricing should be based only on the number of keywords you track."
       },
       {
         type: "p",
-        text: "You're paying for the work required to compete for those searches, not the keywords themselves."
+        text: "You’re really paying for the work needed to compete for those searches, not just for the keywords."
       },
       {
         type: "h3",
