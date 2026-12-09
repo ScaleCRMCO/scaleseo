@@ -386,6 +386,62 @@ const industries = [
   { title: "Fractional CFO & Advisory Firms", body: "Reach business owners searching for financial planning, cash flow management, outsourced CFO support, and strategic business advice." },
 ];
 
+const IND_ROWS: { title: string; desc: string; icon: React.ReactNode }[] = [
+  {
+    title: "Accounting & Financial Services",
+    desc: "CPA firms, tax practices, bookkeepers, and business advisors.",
+    icon: (
+      <svg viewBox="0 0 64 64"><G id="g-ind-acc" />
+        <rect x="10" y="4" width="34" height="50" rx="5" fill="url(#g-ind-acc)" />
+        <rect x="15" y="10" width="24" height="10" rx="2" fill="#0B1E33" />
+        <rect x="29" y="13" width="7" height="4" rx="1" fill={LB} />
+        {[0, 1, 2].map((r) => [0, 1, 2].map((c) => (
+          <rect key={`${r}${c}`} x={15 + c * 8.5} y={25 + r * 8.5} width="6" height="6" rx="1.5" fill="#0B1E33" opacity={r === 2 && c === 2 ? 1 : 0.7} />
+        )))}
+        <circle cx="48" cy="46" r="12" fill={LB} />
+        <path d="M48 39v14M51.5 42.2c-.8-1.2-2-1.7-3.6-1.7-2.1 0-3.6 1.1-3.6 2.7 0 3.9 7.5 2 7.5 5.8 0 1.7-1.6 2.8-3.8 2.8-1.7 0-3-.6-3.9-1.9" fill="none" stroke="#FEFEFE" strokeWidth="2.2" strokeLinecap="round" />
+      </svg>
+    ),
+  },
+  {
+    title: "Consulting & B2B Services",
+    desc: "Established firms with high-value, relationship-driven service offerings.",
+    icon: (
+      <svg viewBox="0 0 64 64"><G id="g-ind-con" />
+        <path d="M24 16v-4a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v4" fill="none" stroke={LB} strokeWidth="3.5" />
+        <rect x="6" y="16" width="54" height="36" rx="5" fill="url(#g-ind-con)" />
+        <path d="M6 30h54" stroke="#0B1E33" strokeWidth="2.5" opacity=".55" />
+        <rect x="28" y="26" width="10" height="9" rx="2" fill={LB} />
+        <path d="M14 46l8-6 6 4 10-9" fill="none" stroke="#0B1E33" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" opacity=".75" />
+      </svg>
+    ),
+  },
+  {
+    title: "Construction & Specialist Contractors",
+    desc: "Contractors targeting larger projects and commercial work.",
+    icon: (
+      <svg viewBox="0 0 64 64"><G id="g-ind-bld" />
+        <path d="M10 40a22 22 0 0 1 44 0z" fill="url(#g-ind-bld)" />
+        <rect x="27" y="14" width="10" height="26" rx="3" fill={LB} />
+        <path d="M18 24v16M46 24v16" stroke="#0B1E33" strokeWidth="2.4" opacity=".45" strokeLinecap="round" />
+        <rect x="4" y="40" width="56" height="8" rx="4" fill={LB} />
+        <rect x="10" y="52" width="44" height="6" rx="3" fill="#DFF1FF" opacity=".55" />
+      </svg>
+    ),
+  },
+  {
+    title: "Professional Service Businesses",
+    desc: "Other established practices that rely on reputation and trust.",
+    icon: (
+      <svg viewBox="0 0 64 64"><G id="g-ind-pro" />
+        <path d="M32 4l22 8v16c0 14-9.5 24-22 30C19.5 52 10 42 10 28V12z" fill="url(#g-ind-pro)" />
+        <path d="M32 11l15 5.5V28c0 9.6-6.3 16.6-15 21z" fill={LB} opacity=".35" />
+        <path d="M22 31l7 7 13-14" fill="none" stroke="#0B1E33" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+];
+
 export function Industries() {
   return (
     <section className={`${s.navy} ${s.sec}`} id="industries" data-nav="dark" aria-labelledby="ind-h">
@@ -396,12 +452,25 @@ export function Industries() {
             <h2 id="ind-h" className={s.h2}>Industries We Work With</h2>
           </div>
           <div className={s.indBody}>
-            <h3 className={s.indLead}>Accounting is our specialty.</h3>
-            <p className={s.p}>We primarily serve Canadian accounting firms, CPA practices, tax professionals, bookkeepers, and fractional CFOs.</p>
-            <p className={s.p}>Our experience with practices across Canada gives us insight into how business owners search for, assess, and select financial partners. We know how to position your firm to secure high-value retainers.</p>
-            <p className={s.p}>While accounting is our core offering, we also work with established B2B &amp; B2C professional services in consulting and trades.</p>
-            <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
+            <h3 className={s.indLead}>We bring specialist experience and a focused approach to every project.</h3>
+            <p className={s.p}>We serve established businesses that value expertise, reputation, and lasting client relationships.</p>
+            <p className={s.p}>Accounting is our core specialty. We have direct experience helping CPA firms, tax practices, bookkeepers, and business advisors enhance their search visibility.</p>
+            <p className={s.p}>We also support consulting firms, specialist contractors, and other professional service businesses when our approach matches their needs.</p>
           </div>
+        </div>
+        <ul className={s.indList}>
+          {IND_ROWS.map((r) => (
+            <li key={r.title} className={s.indRow}>
+              <span className={s.indIco} aria-hidden="true">{r.icon}</span>
+              <div>
+                <h3 className={s.indTitle}>{r.title}</h3>
+                <p className={s.indDesc}>{r.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className={s.endRow}>
+          <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
         </div>
       </div>
     </section>

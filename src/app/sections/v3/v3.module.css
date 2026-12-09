@@ -356,3 +356,13 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .founderMore { font-size: 14px; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
 .founderMore:hover { color: var(--blue); }
 @media (max-width: 900px) { .founderLinks { align-items: flex-start; } }
+
+/* Industries list with illustrated icons */
+.indList { list-style: none; margin: 72px 0 0; padding: 0; border-top: 1px solid rgba(254, 254, 254, 0.12); }
+.indRow { display: grid; grid-template-columns: 88px 1fr; gap: 24px; align-items: center; padding: 28px 0; border-bottom: 1px solid rgba(254, 254, 254, 0.12); }
+.indIco { display: block; width: 56px; height: 56px; filter: drop-shadow(0 8px 18px rgba(0, 153, 255, 0.35)); transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
+.indIco svg { width: 100%; height: 100%; overflow: visible; }
+.indRow:hover .indIco { transform: translateY(-3px) scale(1.06); }
+.indTitle { margin: 0 0 6px; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: #FEFEFE; }
+.indDesc { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(254, 254, 254, 0.7); }
+@media (max-width: 640px) { .indRow { grid-template-columns: 56px 1fr; gap: 18px; } .indIco { width: 44px; height: 44px; } }
