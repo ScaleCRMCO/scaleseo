@@ -216,11 +216,11 @@ export function Services() {
         <div className={s.head}>
           <div>
             <Eyebrow>Services</Eyebrow>
-            <h2 id="services-h" className={s.h2}>Everything you need to win search</h2>
+            <h2 id="services-h" className={s.h2}>SEO, Website Development &amp; Digital Marketing</h2>
           </div>
           <div className={s.headSide}>
-            <p className={s.p}>Good search visibility starts with a strong website, useful content, and a clear understanding of your market.</p>
-            <p className={s.p}>We bring these elements together through practical SEO strategies.</p>
+            <p className={s.p}>We handle everything that helps your business grow online. This includes making your website better, boosting your search rankings, and bringing in more qualified enquiries.</p>
+            <p className={s.p}>We combine our services into a long-term plan that&rsquo;s tailored to your business and the clients you want to reach.</p>
           </div>
         </div>
         {/* Image cards: SEO as the wide lead card, four services below */}
