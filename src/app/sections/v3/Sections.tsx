@@ -97,10 +97,10 @@ export function Intro() {
           </div>
           <div className={s.diffPoint}>
             <span className={`${s.trustMedia} ${s.trustIcon}`} aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12v18H6zM9 7h6M9 11h2M13 11h2M9 15h2M13 15h2" /></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 6-7M15 7h5v5" /></svg>
             </span>
-            <h3 className={s.trustTitle}>Accounting Industry Experience</h3>
-            <p className={s.p}>SEO experience with accounting firms across Canada and internationally.</p>
+            <h3 className={s.trustTitle}>205% Increase in Organic Clicks</h3>
+            <p className={s.p}>Jensen CPA, first vs. latest 30-day period (June&ndash;November 2026).</p>
           </div>
         </div>
         <div className={s.endRow}>
@@ -203,8 +203,8 @@ const SVC_IMAGES: Record<string, string> = {
 
 const services = [
   { href: "/services/seo", icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8 13l2-2 2 2 3-3", title: "Search Engine Optimization", desc: "Technical SEO, content strategy, and ongoing website improvements designed to increase relevant organic visibility and attract better-fit enquiries." },
-  { href: "/services/geo", icon: "M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z", title: "AI Search Optimization", desc: "Helping search engines and AI-powered platforms better understand your business through clear content, structured information, and a stronger online presence." },
   { href: "/services/web-development", icon: "M3 4h18v12H3zM8 20h8M12 16v4M9 8l-2 2 2 2M15 8l2 2-2 2", title: "Website Development", desc: "Professional, search-friendly websites built around your business, your services, and the people you want to reach." },
+  { href: "/services/geo", icon: "M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z", title: "AI Search Optimization", desc: "Helping search engines and AI-powered platforms better understand your business through clear content, structured information, and a stronger online presence." },
   { href: "/services/google-ads-management", icon: "M3 11l14-6v14L3 13zM7 12v6a2 2 0 0 0 4 0v-5M21 9v6", title: "Google Ads Management", desc: "Targeted paid search campaigns to complement your organic strategy and help reach prospective clients actively searching for your services." },
   { href: "/services/seo-audits", icon: "M9 3h6v3H9zM6 5H5v16h14V5h-1M9 12l2 2 4-4", title: "SEO Audits & Consulting", desc: "Detailed website reviews to identify technical issues, content gaps, and opportunities to improve your search performance." },
 ];
