@@ -4,10 +4,25 @@ import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: "Scale SEO | SEO Agency for Accounting Firms in Canada" },
+  title: { absolute: "SEO Agency for Professional Services in Canada | Scale SEO" },
   description:
-    "Calgary SEO services for professional service and B2B businesses. Work directly with an SEO specialist on a month-to-month campaign with no long-term contracts.",
+    "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
   alternates: { canonical: "/" },
+  openGraph: {
+    title: "SEO Agency for Professional Services in Canada | Scale SEO",
+    description:
+      "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
+    url: "https://scaleseo.co",
+    siteName: "Scale SEO",
+    locale: "en_CA",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SEO Agency for Professional Services in Canada | Scale SEO",
+    description:
+      "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
+  },
 };
 
 // Homepage-only schema — links to the global #website and #organization
@@ -17,9 +32,9 @@ const webPageJsonLd = {
   "@type": "WebPage",
   "@id": "https://scaleseo.co/#webpage",
   url: "https://scaleseo.co/",
-  name: "Scale SEO | SEO Agency for Accounting Firms in Canada",
+  name: "SEO Agency for Professional Services in Canada | Scale SEO",
   description:
-    "Scale SEO is a Calgary SEO company providing ongoing SEO services for professional service and B2B businesses across Canada. Campaigns combine technical SEO, content, local SEO and website improvements to grow organic visibility and qualified traffic.",
+    "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
   isPartOf: {
     "@id": "https://scaleseo.co/#website",
   },
