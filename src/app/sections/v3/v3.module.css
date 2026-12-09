@@ -366,3 +366,17 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .indTitle { margin: 0 0 6px; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: #FEFEFE; }
 .indDesc { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(254, 254, 254, 0.7); }
 @media (max-width: 640px) { .indRow { grid-template-columns: 56px 1fr; gap: 18px; } .indIco { width: 44px; height: 44px; } }
+
+/* Hands-on approach */
+.handsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.handsIntro { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.handsIntro .h2 { margin: 0; }
+.handsCard { background: var(--navy); color: var(--white); padding: 48px; position: relative; }
+.handsCard::before { content: ""; position: absolute; top: 0; left: 0; width: 72px; height: 4px; background: #0099FF; }
+.handsList { list-style: none; margin: 0; padding: 0; }
+.handsList li { display: grid; grid-template-columns: 32px 1fr; gap: 16px; align-items: start; padding: 18px 0; border-bottom: 1px solid rgba(254, 254, 254, 0.12); font-size: 18px; line-height: 1.5; }
+.handsList li:first-child { padding-top: 0; }
+.handsTick { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #0099FF; color: #FEFEFE; margin-top: 1px; }
+.handsTick svg { width: 16px; height: 16px; }
+.handsNote { margin: 28px 0 0; font-size: 20px; line-height: 1.4; font-weight: 600; letter-spacing: -0.01em; color: #5DB8FF; }
+@media (max-width: 900px) { .handsGrid { grid-template-columns: 1fr; gap: 40px; } .handsCard { padding: 32px 24px; } .handsList li { font-size: 17px; } }

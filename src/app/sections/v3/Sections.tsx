@@ -519,14 +519,14 @@ export function Process() {
 
 /* 9a. Compare — Mamba "The Others vs. Mamba": two panels, icon tiles */
 const STARTS = [
-  { icon: "M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6M3 3l18 18M9.9 9.9a3 3 0 0 0 4.2 4.2", title: "Visibility Without Enquiries", body: "The website attracts visitors, but few are looking for the firm\u2019s priority services." },
-  { icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8.5 8.5l5 5M13.5 8.5l-5 5", title: "Services Hard to Find", body: "Corporate tax, bookkeeping, and advisory work receive little attention on the website." },
-  { icon: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5", title: "Unclear Priorities", body: "Marketing activity continues without a clear connection to the firm\u2019s growth goals." },
+  { icon: "M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6M3 3l18 18M9.9 9.9a3 3 0 0 0 4.2 4.2", title: "Visibility Without Enquiries", body: "The website attracts visitors, but few are looking for the services the business wants to grow." },
+  { icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8.5 8.5l5 5M13.5 8.5l-5 5", title: "Services That Are Hard to Find", body: "High-value services lack dedicated content, search visibility or clear positioning on the website." },
+  { icon: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5", title: "Unclear Marketing Priorities", body: "Marketing activity continues without a clear connection to the business\u2019s growth goals." },
 ];
 const WITH_US = [
-  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We create campaigns that target the services and businesses your firm wants to attract." },
-  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Explains Your Expertise", body: "We update your service pages, content, and navigation so potential clients can easily see what you offer." },
-  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear Plan, Properly Executed", body: "We take care of the ongoing work, review results, and keep you informed about what we\u2019re doing and why." },
+  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We target the search terms, services and markets that matter most to your business." },
+  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Reflects Your Expertise", body: "We improve your website\u2019s structure, content and search visibility so potential clients can find and understand what you offer." },
+  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear, Measurable Strategy", body: "We use search performance and enquiry data to prioritize improvements that support your business goals." },
 ];
 
 export function Compare() {
@@ -552,7 +552,7 @@ export function Compare() {
         <p className={s.cmpLead}>Many accounting firms have put time and money into their websites but haven&rsquo;t seen as many inquiries as they hoped. Improving results usually starts by figuring out what&rsquo;s missing and choosing where to focus.</p>
         <div className={s.cmpPanels}>
           <div className={`${s.cmpPanel} ${s.cmpThem}`}>
-            <h3 className={s.cmpTitle}>Where Firms Often Start</h3>
+            <h3 className={s.cmpTitle}>Where Businesses Often Start</h3>
             {col(STARTS)}
           </div>
           <div className={`${s.cmpPanel} ${s.cmpUs}`}>
@@ -701,6 +701,43 @@ export function Cta() {
           <p className={s.p}>Whether you&rsquo;re an accounting firm or another type of business, we&rsquo;d love to learn about your objectives and where you want to go from here.</p>
           <p className={s.p}>Just let us know what you&rsquo;re aiming for and we&rsquo;ll go through whether Scale SEO is the right option for you.</p>
           <Btn href={CAL} external>Book a Strategy Call</Btn>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const HANDS_ON = [
+  "You\u2019ll have direct access to your SEO strategist",
+  "We keep improving your website and content over time",
+  "Our services are flexible, so you can work with us month to month",
+  "We\u2019ll check in with regular strategy calls and provide clear reports",
+  "We focus on bringing you qualified enquiries and helping your business grow over the long term",
+];
+export function HandsOn() {
+  return (
+    <section className={`${s.grey} ${s.sec}`} aria-labelledby="hands-h">
+      <div className={s.wrap}>
+        <div className={s.handsGrid}>
+          <div className={s.handsIntro}>
+            <Eyebrow>How We Work</Eyebrow>
+            <h2 id="hands-h" className={s.h2}>A Hands-On Approach to SEO</h2>
+            <p className={s.statement}>We only take on a few clients at a time, which lets us stay closely involved in every campaign.</p>
+            <p className={s.p}>Rather than passing recommendations between account managers, writers, and developers, we take responsibility for both strategy and implementation.</p>
+          </div>
+          <div className={s.handsCard}>
+            <ul className={s.handsList}>
+              {HANDS_ON.map((t) => (
+                <li key={t}>
+                  <span className={s.handsTick} aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+                  </span>
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+            <p className={s.handsNote}>We do what your business actually needs, not just what&rsquo;s included in a standard package.</p>
+          </div>
         </div>
       </div>
     </section>
