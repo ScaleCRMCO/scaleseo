@@ -238,7 +238,7 @@ export default function IndustriesPage() {
             </div>
             <h1 className={styles.h1}>Industries We Work With</h1>
             <p className={v.lead}>
-              Specialized SEO for accounting firms and professional service businesses across Canada and Australia.
+              Specialized SEO, website development, and digital marketing for professional and service-based businesses across Canada and internationally.
             </p>
             <div className={styles.heroBtns}>
               <Btn href="#specialties">Explore Our Specialties</Btn>
