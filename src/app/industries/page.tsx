@@ -203,12 +203,12 @@ export default function IndustriesPage() {
       {/* Focus */}
       <section className={`${v.white} ${v.sec}`}>
         <div className={`${v.wrap} ${styles.labelled}`}>
-          <h2 className={v.h2}>A Focus on Accounting &amp; Professional Services</h2>
+          <h2 className={v.h2}>Different Industries. Different Priorities.</h2>
           <div className={styles.copy}>
-            <p className={styles.copyLead}>Good search strategy starts with understanding the industry behind the website.</p>
-            <p className={v.p}>An accounting firm seeking corporate tax clients has different priorities from a construction company pursuing commercial projects. What works for one business won&rsquo;t necessarily work for another.</p>
-            <p className={v.p}>At Scale SEO, accounting is our primary specialty. Our experience working with firms in Canada and Australia has given us practical insight into how professional services are searched for, compared, and selected.</p>
-            <p className={v.p}>We apply that understanding to every engagement, with a focus on the services and clients that matter most to the business.</p>
+            <p className={styles.copyLead}>A strong search strategy begins by understanding the business behind the website.</p>
+            <p className={v.p}>For example, an accounting firm looking for corporate tax clients will have different priorities than a construction company going after commercial projects. Clients in each industry search, compare providers, and make decisions in their own ways.</p>
+            <p className={v.p}>At Scale SEO, we partner with established service businesses that value expertise, reputation, and strong client relationships.</p>
+            <p className={v.p}>We create every strategy based on the services you want to grow, the clients you want to reach, and your specific market.</p>
           </div>
         </div>
       </section>
@@ -217,10 +217,10 @@ export default function IndustriesPage() {
       <section className={`${v.grey} ${v.sec}`} id="specialties">
         <div className={v.wrap}>
           <div className={v.head}>
-            <div><h2 className={v.h2}>Accounting Expertise Across Two Markets</h2></div>
+            <div><h2 className={v.h2}>Accounting &amp; Financial Services</h2></div>
             <div className={v.headSide}>
-              <p className={v.p}>We&rsquo;ve worked with accounting firms in Canada and Australia, where regulations, terminology, and search behaviour can differ considerably.</p>
-              <p className={v.p}>Our approach is grounded in the same principle: understand the firm, its market, and the work it wants more of.</p>
+              <p className={v.p}>Accounting is what we do best. By working with firms in Canada and Australia, we&rsquo;ve gained hands-on experience in how people look for, market, and present financial services online.</p>
+              <p className={v.p}>We help firms get noticed for services like corporate tax, bookkeeping, fractional CFO, and advisory work. Our goal is to attract clients who are a good fit for your business.</p>
             </div>
           </div>
           <div className={styles.markets}>
