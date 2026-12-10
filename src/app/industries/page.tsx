@@ -269,6 +269,7 @@ export default function IndustriesPage() {
             <p className={v.p}>For example, an accounting firm looking for corporate tax clients will have different priorities than a construction company going after commercial projects. Clients in each industry search, compare providers, and make decisions in their own ways.</p>
             <p className={v.p}>At Scale SEO, we partner with established service businesses that value expertise, reputation, and strong client relationships.</p>
             <p className={v.p}>We create every strategy based on the services you want to grow, the clients you want to reach, and your specific market.</p>
+            <p className={v.p}>Our ongoing <Link href="/services/seo" className={styles.inLink}>SEO services</Link> and <Link href="/services/web-development" className={styles.inLink}>website development</Link> work are tailored to the needs of each industry we support.</p>
           </div>
         </div>
       </section>
