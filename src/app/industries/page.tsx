@@ -302,6 +302,26 @@ export default function IndustriesPage() {
         </div>
       </section>
 
+      {/* Who we work best with */}
+      <section className={`${v.navy} ${v.sec}`} data-nav="dark">
+        <div className={`${v.wrap} ${styles.labelled}`}>
+          <h2 className={v.h2}>Who We Work Best With</h2>
+          <div className={styles.copy}>
+            <p className={styles.fitLead}>Finding the right fit involves more than just the industry you&rsquo;re in.</p>
+            <p className={v.p}>We&rsquo;re a great match for established businesses that care about their reputation, have clear growth goals, and view their website as a key way to bring in new clients.</p>
+            <p className={v.p}>Our approach works especially well for businesses that:</p>
+            <ul className={styles.fitList}>
+              <li><span className={styles.fitTick} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>Provide specialist or high-value services.</li>
+              <li><span className={styles.fitTick} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>Want to attract more of their preferred clients.</li>
+              <li><span className={styles.fitTick} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>Have the capacity to take on additional work.</li>
+              <li><span className={styles.fitTick} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>Value long-term growth over short-term marketing tactics.</li>
+              <li><span className={styles.fitTick} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>Want an SEO partner who manages both strategy and implementation.</li>
+            </ul>
+            <p className={styles.fitNote}>If you want to build on your current market position or expand into new services, we shape our work around your goals.</p>
+          </div>
+        </div>
+      </section>
+
       {/* Other industries */}
       <section className={`${v.white} ${v.sec}`}>
         <div className={`${v.wrap} ${styles.labelled}`}>

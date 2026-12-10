@@ -97,3 +97,12 @@
 .otherLink { display: inline-block; margin-top: 12px; font-weight: 600; color: #0099FF; text-decoration: none; }
 .otherLink:hover { text-decoration: underline; }
 @media (max-width: 640px) { .otherRow { grid-template-columns: 52px 1fr; gap: 16px; } .otherIco { width: 52px; height: 52px; } .otherIco svg { width: 34px; height: 34px; } }
+
+/* Who we work best with */
+.fitLead { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 500; color: #FEFEFE; }
+.fitList { list-style: none; margin: 8px 0; padding: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.fitList li { display: grid; grid-template-columns: 28px 1fr; gap: 14px; align-items: start; padding: 18px 0; border-top: 1px solid rgba(254, 254, 254, 0.14); font-size: 17px; line-height: 1.5; color: #FEFEFE; }
+.fitTick { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #0099FF; color: #FEFEFE; }
+.fitTick svg { width: 15px; height: 15px; }
+.fitNote { margin: 8px 0 0; padding-left: 20px; border-left: 3px solid #0099FF; font-size: 19px; line-height: 1.5; font-weight: 500; color: #5DB8FF; }
+@media (max-width: 760px) { .fitList { grid-template-columns: 1fr; } }
