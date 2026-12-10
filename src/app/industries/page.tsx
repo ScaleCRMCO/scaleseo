@@ -93,6 +93,66 @@ const industries: {
 ];
 
 
+const OTHER_INDUSTRIES: { title: string; body: string; icon: React.ReactNode; link?: { href: string; label: string } }[] = [
+  {
+    title: "Legal & Professional Services",
+    body: "We create search strategies for law firms and specialist practices that want to boost their online presence, show their expertise, and get more enquiries for their main services.",
+    icon: (
+      <svg viewBox="0 0 64 64"><defs><linearGradient id="g-oi-law" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5DB8FF" /><stop offset="1" stopColor="#0077DD" /></linearGradient></defs>
+        <rect x="30" y="8" width="4" height="44" rx="2" fill="#081423" />
+        <rect x="10" y="14" width="44" height="4" rx="2" fill="#081423" />
+        <circle cx="32" cy="10" r="4" fill="#0099FF" />
+        <path d="M14 18L6 36h16z" fill="none" stroke="#081423" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M50 18l-8 18h16z" fill="none" stroke="#081423" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M5 36a9 6 0 0 0 18 0z" fill="url(#g-oi-law)" />
+        <path d="M41 36a9 6 0 0 0 18 0z" fill="url(#g-oi-law)" />
+        <rect x="20" y="52" width="24" height="6" rx="3" fill="url(#g-oi-law)" />
+      </svg>
+    ),
+
+  },
+  {
+    title: "Consulting & B2B Services",
+    body: "We help specialist consultants and business service providers connect with decision-makers who are looking for their expertise. We focus on how you present your services, making sure you show up in the right searches, and bringing in quality inquiries.",
+    icon: (
+      <svg viewBox="0 0 64 64"><defs><linearGradient id="g-oi-con" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5DB8FF" /><stop offset="1" stopColor="#0077DD" /></linearGradient></defs>
+        <path d="M24 16v-4a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v4" fill="none" stroke="#081423" strokeWidth="3.5" />
+        <rect x="6" y="16" width="52" height="36" rx="5" fill="url(#g-oi-con)" />
+        <path d="M6 30h52" stroke="#081423" strokeWidth="2.5" opacity=".35" />
+        <rect x="27" y="26" width="10" height="9" rx="2" fill="#081423" />
+        <path d="M14 46l8-6 6 4 10-9" fill="none" stroke="#FEFEFE" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+
+  },
+  {
+    title: "Construction & Engineering",
+    body: "We help construction businesses get noticed for their main services, highlight their finished projects, and find new opportunities that match what they do best.",
+    icon: (
+      <svg viewBox="0 0 64 64"><defs><linearGradient id="g-oi-eng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5DB8FF" /><stop offset="1" stopColor="#0077DD" /></linearGradient></defs>
+        <path d="M10 40a22 22 0 0 1 44 0z" fill="url(#g-oi-eng)" />
+        <rect x="27" y="14" width="10" height="26" rx="3" fill="#081423" />
+        <path d="M18 26v14M46 26v14" stroke="#FEFEFE" strokeWidth="2.4" opacity=".6" strokeLinecap="round" />
+        <rect x="4" y="40" width="56" height="8" rx="4" fill="#081423" />
+        <rect x="10" y="52" width="44" height="6" rx="3" fill="#0099FF" opacity=".45" />
+      </svg>
+    ),
+    link: { href: "/results/kinsmen-consulting", label: "View Our Work With Kinsmen Consulting" },
+  },
+  {
+    title: "Specialist Trades & Home Services",
+    body: "We help established trade businesses show up better in local searches, make their service pages stronger, and get more inquiries from the areas they serve.",
+    icon: (
+      <svg viewBox="0 0 64 64"><defs><linearGradient id="g-oi-trd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5DB8FF" /><stop offset="1" stopColor="#0077DD" /></linearGradient></defs>
+        <path d="M8 30L32 8l24 22" fill="none" stroke="#081423" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M14 28v26h36V28L32 12z" fill="url(#g-oi-trd)" />
+        <path d="M40 30a7 7 0 0 0-9 9L22 48a3 3 0 0 0 4 4l9-9a7 7 0 0 0 9-9l-4 4-4-1-1-4z" fill="#081423" />
+      </svg>
+    ),
+    link: { href: "/results/msv-plumbing-services", label: "View Our Work With MSV Plumbing" },
+  },
+];
+
 /* === Schema — CollectionPage + ItemList of industries + BreadcrumbList,
    linked to the global #website and #organization nodes in layout.tsx.
    Includes this page's BreadcrumbList, so <Breadcrumbs> is rendered with
@@ -242,14 +302,24 @@ export default function IndustriesPage() {
         </div>
       </section>
 
-      {/* Beyond accounting */}
+      {/* Other industries */}
       <section className={`${v.white} ${v.sec}`}>
         <div className={`${v.wrap} ${styles.labelled}`}>
-          <h2 className={v.h2}>Experience Beyond Accounting</h2>
+          <h2 className={v.h2}>Other Industries We Work With</h2>
           <div className={styles.copy}>
-            <p className={styles.copyLead}>While accounting is our main focus, our experience extends to other professional and specialist service businesses.</p>
-            <p className={v.p}>We&rsquo;ve worked with businesses in consulting, construction, and skilled trades, where reputation, technical expertise, and relevant search visibility are equally important.</p>
-            <p className={v.p}>We take on selected projects outside accounting where our experience and approach are a good fit.</p>
+            <p className={styles.copyLead}>We don&rsquo;t just work with accounting firms. We also help businesses in other industries where being easy to find online can bring in valuable clients, steady income, and bigger projects.</p>
+            <ul className={styles.otherList}>
+              {OTHER_INDUSTRIES.map((x) => (
+                <li key={x.title} className={styles.otherRow}>
+                  <span className={styles.otherIco} aria-hidden="true">{x.icon}</span>
+                  <div>
+                    <h3 className={styles.otherTitle}>{x.title}</h3>
+                    <p className={v.p}>{x.body}</p>
+                    {x.link && <Link href={x.link.href} className={styles.otherLink}>{x.link.label} &rarr;</Link>}
+                  </div>
+                </li>
+              ))}
+            </ul>
             <div><Btn href="/results" tone="navy">Explore Our Client Work</Btn></div>
           </div>
         </div>

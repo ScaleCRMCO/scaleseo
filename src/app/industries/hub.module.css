@@ -85,3 +85,15 @@
 .marketTitle { margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600; letter-spacing: -0.015em; color: #081423; }
 .marketText > a { margin-top: 8px; }
 @media (max-width: 900px) { .markets { grid-template-columns: 1fr; } .marketText { padding: 24px; } }
+
+/* Other industries list */
+.otherList { list-style: none; margin: 16px 0 8px; padding: 0; width: 100%; border-top: 1px solid rgba(8, 20, 35, 0.12); }
+.otherRow { display: grid; grid-template-columns: 72px 1fr; gap: 24px; align-items: start; padding: 32px 0; border-bottom: 1px solid rgba(8, 20, 35, 0.12); }
+.otherIco { display: grid; place-items: center; width: 64px; height: 64px; background: #F1F3F6; transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
+.otherIco svg { width: 42px; height: 42px; filter: drop-shadow(0 6px 12px rgba(0, 153, 255, 0.25)); }
+.otherRow:hover .otherIco { transform: translateY(-3px); }
+.otherTitle { margin: 4px 0 8px; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.25; font-weight: 600; letter-spacing: -0.015em; color: #081423; }
+.otherRow .otherTitle + p { margin: 0; }
+.otherLink { display: inline-block; margin-top: 12px; font-weight: 600; color: #0099FF; text-decoration: none; }
+.otherLink:hover { text-decoration: underline; }
+@media (max-width: 640px) { .otherRow { grid-template-columns: 52px 1fr; gap: 16px; } .otherIco { width: 52px; height: 52px; } .otherIco svg { width: 34px; height: 34px; } }
