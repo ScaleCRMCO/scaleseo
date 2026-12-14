@@ -5,8 +5,9 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import CountUp from "../components/CountUp";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
-import { Faq } from "../sections/v3/Sections";
+import { Faq } from "../sections/v3/Faq";
 import HeroMark from "../sections/home/HeroMark";
+import { heroDims } from "./heroDims";
 import s from "./template.module.css";
 
 /* Shared service-page template: Mamba split hero, Bilberrry statement with
@@ -105,8 +106,12 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
           <div className={s.heroMedia}>
             <HeroMark className={s.heroMark} />
             <div className={s.heroImg} style={p.heroImgScale ? { aspectRatio: "auto", overflow: "visible" } : undefined}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.heroImage.src} alt={p.heroImage.alt} style={p.heroImgScale ? { width: `${p.heroImgScale * 100}%`, height: "auto", margin: "0 auto", display: "block" } : undefined} />
+            {heroDims[p.heroImage.src] ? (
+              <Image src={p.heroImage.src} alt={p.heroImage.alt} width={heroDims[p.heroImage.src].width} height={heroDims[p.heroImage.src].height} priority sizes="(max-width: 900px) 100vw, 640px" style={p.heroImgScale ? { width: `${p.heroImgScale * 100}%`, height: "auto", margin: "0 auto", display: "block" } : undefined} />
+            ) : (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={p.heroImage.src} alt={p.heroImage.alt} style={p.heroImgScale ? { width: `${p.heroImgScale * 100}%`, height: "auto", margin: "0 auto", display: "block" } : undefined} />
+            )}
             </div>
           </div>
         </div>

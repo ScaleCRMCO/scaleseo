@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
@@ -136,8 +137,7 @@ export default function JensenCpaCaseStudy() {
       </header>
 
       <div className={styles.band}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/jensen-cpa-cover.webp" alt="The Jensen CPA team in Calgary, an accounting firm Scale SEO works with" />
+        <Image src="/images/jensen-cpa-cover.webp" alt="The Jensen CPA team in Calgary, an accounting firm Scale SEO works with" width={2000} height={1083} priority sizes="(max-width: 1360px) 100vw, 1280px" />
       </div>
 
       <div className={styles.layout}>
@@ -170,8 +170,7 @@ export default function JensenCpaCaseStudy() {
           <p>Our goal was to change that.</p>
           <p>We set out to build a professional website that reflected the firm&rsquo;s expertise, made its services easier to find, and created a stronger source of enquiries through Google.</p>
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/jensen-cpa-website.webp" alt="Jensen CPA website homepage after the redevelopment" />
+            <Image src="/images/jensen-cpa-website.webp" alt="Jensen CPA website homepage after the redevelopment" width={2000} height={1145} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>The redeveloped Jensen CPA website.</figcaption>
           </figure>
 
@@ -209,8 +208,7 @@ export default function JensenCpaCaseStudy() {
           <p>Rather than expecting the homepage to rank for every service, we created dedicated pages that answer specific client questions and target relevant searches.</p>
           <p>This gave Jensen CPA a broader foundation for reaching prospective clients through Google.</p>
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/jensen-cpa-bookkeeping-service-page.webp" alt="Jensen CPA monthly bookkeeping services page" />
+            <Image src="/images/jensen-cpa-bookkeeping-service-page.webp" alt="Jensen CPA monthly bookkeeping services page" width={2000} height={1250} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>Example of a dedicated accounting service page developed for Jensen CPA.</figcaption>
           </figure>
 
@@ -250,8 +248,7 @@ export default function JensenCpaCaseStudy() {
           </table>
           <p className={styles.note}><em>Source: Google Search Console, June 23&ndash;July 22 compared with October 19&ndash;November 17, 2026. Results reflect organic Google Search performance, not paid advertising.</em></p>
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/jensen-cpa-google-search-console-performance-2026.webp" alt="Google Search Console performance report for jensencpa.ca showing 790 clicks and 93.3K impressions over six months, with impressions rising steadily from June to November 2026" width={2000} height={938} />
+            <Image src="/images/jensen-cpa-google-search-console-performance-2026.webp" alt="Google Search Console performance report for jensencpa.ca showing 790 clicks and 93.3K impressions over six months, with impressions rising steadily from June to November 2026" width={2000} height={938} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>Google Search Console performance for Jensen CPA, June&ndash;November 2026.</figcaption>
           </figure>
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
 import Signature from "../components/Signature";
-import { Cases, type Case } from "../sections/v3/Sections";
+import { Cases, type Case } from "../sections/v3/Cases";
 import v from "../sections/v3/v3.module.css";
 import { Btn, Corner as VCorner } from "../sections/v3/ui";
 import styles from "./bio.module.css";

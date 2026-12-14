@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { covers } from "./covers";
 import styles from "./PostCard.module.css";
@@ -20,8 +21,7 @@ export default function PostCard({
     <Link href={`/blog/${post.slug}`} className={styles.card}>
       <div className={`${styles.image} ${cover?.fill ? styles.fill : ""}`}>
         {cover && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={cover.src} alt={cover.alt} loading="lazy" />
+          <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 900px) 100vw, 420px" />
         )}
       </div>
       <div className={styles.body}>

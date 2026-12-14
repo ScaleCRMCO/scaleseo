@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
@@ -148,11 +149,7 @@ export default function KinsmenConsultingCaseStudy() {
       </header>
 
       <div className={styles.band}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/kinsmen-hero.jpg"
-          alt="Kinsmen Consulting website homepage, a Calgary concrete contractor"
-        />
+        <Image src="/images/kinsmen-hero.webp" alt="Kinsmen Consulting website homepage, a Calgary concrete contractor" width={2400} height={1500} priority sizes="(max-width: 1360px) 100vw, 1280px" />
       </div>
 
       <div className={styles.layout}>

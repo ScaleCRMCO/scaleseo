@@ -27,7 +27,7 @@ const geoCases = [
     href: "/results/kinsmen-consulting",
     client: "Kinsmen Consulting",
     services: "Service Pages / Local SEO / Website Development",
-    image: "/images/kinsmen-hero.jpg",
+    image: "/images/kinsmen-hero.webp",
     metric: { to: 500, prefix: "$", suffix: "K" },
     metricLabel: "Revenue from new jobs",
   },

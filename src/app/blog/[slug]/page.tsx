@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import Image from "next/image";
+import Script from "next/script";
 import CopyLink from "./CopyLink";
 import { covers, coverUrl } from "../covers";
 import { posts, getPost } from "../posts";
@@ -131,6 +132,8 @@ export default function BlogPostPage({
 
   return (
     <main className={`v2 ${v.page}`}>
+      {/* Google Preferred Sources library — blog posts only, loaded after the page is idle */}
+      <Script src="https://news.google.com/swg/js/v1/publisher.js" strategy="lazyOnload" />
       {/* Header: crumbs, tags, title, lead, author/date/read-time row, cover */}
       <header className={styles.hero}>
         <div className={styles.wrap}>
@@ -177,8 +180,7 @@ export default function BlogPostPage({
           </div>
           {cover && (
             <div className={styles.cover}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={cover.src} alt={cover.alt} style={cover.fill ? { objectFit: "cover" } : undefined} />
+              <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={cover.fill ? { objectFit: "cover" } : undefined} />
             </div>
           )}
         </div>
@@ -326,8 +328,7 @@ export default function BlogPostPage({
                   <li key={r.slug}>
                     <Link href={`/blog/${r.slug}`} className={styles.relatedRow}>
                       <span className={styles.relatedImg}>
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        {c && <img src={c.src} alt="" loading="lazy" style={c.fill ? { objectFit: "cover" } : undefined} />}
+                        {c && <Image src={c.src} alt="" width={c.width} height={c.height} sizes="(max-width: 900px) 100vw, 400px" style={c.fill ? { objectFit: "cover" } : undefined} />}
                       </span>
                       <span>
                         <span className={styles.relatedCat}>/ {r.category}</span>

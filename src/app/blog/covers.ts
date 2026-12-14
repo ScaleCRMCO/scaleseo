@@ -1,41 +1,57 @@
 // Cover image per post (card thumbnail, article hero and schema image).
 // fill: true stretches the image across the full cover width (photos);
 // otherwise it sits centred on navy (3D illustrations).
-export const covers: Record<string, { src: string; alt: string; fill?: boolean }> = {
+export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean }> = {
   "what-does-an-seo-agency-do-for-accountants": {
     src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",
+    width: 2000,
+    height: 1083,
     fill: true,
     alt: "Aerial view of downtown Vancouver office towers at sunset, representing SEO agency work for accounting firms",
   },
   "accounting-firm-website-structure": {
     src: "/images/blog-accounting-firm-website-structure.webp",
+    width: 2000,
+    height: 1083,
     fill: true,
     alt: "Black and white view of downtown Toronto with the CN Tower and an elevated expressway, representing accounting firm website structure",
   },
   "accounting-firm-marketing": {
     src: "/images/vancouver-aerial-bw.webp",
+    width: 1200,
+    height: 900,
     fill: true,
     alt: "Black and white aerial view of downtown Vancouver, representing accounting firm marketing",
   },
   "how-to-rank-business-across-canada": {
     src: "/images/toronto-cn-tower.webp",
+    width: 2000,
+    height: 1083,
     fill: true,
     alt: "Black and white street view of downtown Toronto with the CN Tower, representing ranking a business across Canada",
   },
   "why-business-not-showing-on-google-calgary": {
     src: "/images/blog-why-business-not-showing-on-google-calgary.webp",
+    width: 1600,
+    height: 1083,
     alt: "3D blue map location pin on a navy background, representing local search visibility in Calgary",
   },
   "how-long-does-seo-take": {
     src: "/images/blog-how-long-does-seo-take.webp",
+    width: 1600,
+    height: 1083,
     alt: "3D blue clock on a navy background, representing how long SEO takes",
   },
   "seo-cost-canada": {
     src: "/images/blog-seo-cost-canada.webp",
+    width: 1600,
+    height: 1083,
     alt: "Stack of 3D gold dollar coins on a navy background, representing SEO pricing in Canada",
   },
   "how-accounting-firms-rank-on-google-in-canada": {
     src: "/images/blog-how-accounting-firms-rank-on-google-in-canada.webp",
+    width: 1600,
+    height: 1083,
     alt: "Laptop showing an SEO site health dashboard, representing how accounting firms rank on Google",
   },
 };

@@ -5,7 +5,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import v from "../sections/v3/v3.module.css";
 import { Btn, Eyebrow } from "../sections/v3/ui";
 import Signature from "../components/Signature";
-import { Cases, type Case } from "../sections/v3/Sections";
+import { Cases, type Case } from "../sections/v3/Cases";
 import styles from "./page.module.css";
 
 const CASES: Case[] = [

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
@@ -147,11 +148,7 @@ export default function EmpireAccountantsCaseStudy() {
       </header>
 
       <div className={styles.band}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/empire-accountants-cover.webp"
-          alt="The Empire Accountants partners in their Brisbane office, an accounting firm Scale SEO works with"
-        />
+        <Image src="/images/empire-accountants-cover.webp" alt="The Empire Accountants partners in their Brisbane office, an accounting firm Scale SEO works with" width={2000} height={1083} priority sizes="(max-width: 1360px) 100vw, 1280px" />
       </div>
 
       <div className={styles.layout}>
@@ -209,8 +206,7 @@ export default function EmpireAccountantsCaseStudy() {
           </p>
 
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/empire-accountants-website.webp" alt="Empire Accountants website homepage, a Brisbane accounting and business advisory firm" />
+            <Image src="/images/empire-accountants-website.webp" alt="Empire Accountants website homepage, a Brisbane accounting and business advisory firm" width={2000} height={1250} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>The Empire Accountants website.</figcaption>
           </figure>
 
@@ -317,11 +313,7 @@ export default function EmpireAccountantsCaseStudy() {
             visibility with opportunities for business growth.
           </p>
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/google-search-console-empire-accountants-data-case-study.png"
-              alt="Google Search Console performance report for Empire Accountants showing growth in organic search impressions and clicks"
-            />
+            <Image src="/images/google-search-console-empire-accountants-data-case-study.png" alt="Google Search Console performance report for Empire Accountants showing growth in organic search impressions and clicks" width={2701} height={1431} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>
               Google Search Console performance showing growth in organic search
               visibility during the ongoing SEO campaign.

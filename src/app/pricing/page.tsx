@@ -5,7 +5,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import { type FaqItem } from "../services/ServicesFaq";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
-import { Faq } from "../sections/v3/Sections";
+import { Faq } from "../sections/v3/Faq";
 import styles from "./page.module.css";
 
 const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";

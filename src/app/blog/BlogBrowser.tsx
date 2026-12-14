@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import PostCard from "./PostCard";
 import { covers } from "./covers";
@@ -45,8 +46,7 @@ export default function BlogBrowser({ posts }: { posts: PostSummary[] }) {
             </div>
             <div className={`${styles.featImg} ${cover?.fill ? styles.featFill : ""}`}>
               {cover && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={cover.src} alt={cover.alt} />
+                <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 900px) 100vw, 640px" />
               )}
             </div>
           </Link>

@@ -73,7 +73,7 @@
   /* Fonts */
   --display: 'Manrope', system-ui, sans-serif;
   --sans: 'Manrope', system-ui, sans-serif;
-  --mono: 'JetBrains Mono', monospace;
+  --mono: var(--font-mono), 'JetBrains Mono', monospace;
   /* Brand typeface — the Scale SEO wordmark and other brand-level lockups
      (nav, footer). Not used for body copy or headings elsewhere. */
   --brand: 'Archivo Black', var(--display), sans-serif;

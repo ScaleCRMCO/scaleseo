@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
@@ -164,11 +165,7 @@ export default function MsvPlumbingCaseStudy() {
       </header>
 
       <div className={styles.band}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/msv-plumbing-cover.webp"
-          alt="Matthew Main, licensed plumber and founder of MSV Plumbing Services, with his work ute in Brisbane"
-        />
+        <Image src="/images/msv-plumbing-cover.webp" alt="Matthew Main, licensed plumber and founder of MSV Plumbing Services, with his work ute in Brisbane" width={2000} height={1083} priority sizes="(max-width: 1360px) 100vw, 1280px" />
       </div>
 
       <div className={styles.layout}>
@@ -228,8 +225,7 @@ export default function MsvPlumbingCaseStudy() {
           </p>
 
           <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/msv-screenshot.png" alt="MSV Plumbing Services website homepage, a Brisbane plumbing business" />
+            <Image src="/images/msv-screenshot.webp" alt="MSV Plumbing Services website homepage, a Brisbane plumbing business" width={2000} height={1250} sizes="(max-width: 900px) 100vw, 800px" />
             <figcaption>The MSV Plumbing Services website.</figcaption>
           </figure>
 

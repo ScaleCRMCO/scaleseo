@@ -93,7 +93,7 @@ const studies: Study[] = [
       "The project combined website development, local SEO, service-page optimization, and search strategy around commercially important projects.",
     ],
     caseStudyHref: "/results/kinsmen-consulting",
-    image: "/images/kinsmen-hero.jpg",
+    image: "/images/kinsmen-hero.webp",
     url: "https://www.kinsmenconsulting.ca",
     tint: "orange",
   },

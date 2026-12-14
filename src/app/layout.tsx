@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import localFont from "next/font/local";
 import "./globals.css";
 import "./theme.css";
 import Nav from "./components/Nav";
@@ -13,6 +14,15 @@ export const viewport: Viewport = {
   colorScheme: "light",
   viewportFit: "cover",
 };
+
+// JetBrains Mono, self-hosted (SIL Open Font License). Exposed as --font-mono
+// and picked up by the --mono variable in globals.css.
+const mono = localFont({
+  src: "./fonts/JetBrainsMono-Variable.woff2",
+  weight: "100 800",
+  display: "swap",
+  variable: "--font-mono",
+});
 
 export const metadata: Metadata = {
   title: "Calgary SEO Specialist | Professional Services | Scale SEO",
@@ -138,7 +148,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={mono.variable}>
       <head>
         {/* Google Tag Manager */}
         <Script id="gtm-head" strategy="afterInteractive">
@@ -151,24 +161,10 @@ export default function RootLayout({
           `}
         </Script>
         {/* End Google Tag Manager */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        {/* Manrope is now self-hosted (see globals.css @font-face) —
-            only JetBrains Mono still loads from Google Fonts. */}
-        <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
-          rel="stylesheet"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {/* Google Preferred Sources button library */}
-        <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
       </head>
       <body>
         {/* Google Tag Manager (noscript) */}
