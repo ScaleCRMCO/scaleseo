@@ -41,18 +41,6 @@ const jsonLd = {
       breadcrumb: { "@id": `${URL}#breadcrumb` },
     },
     {
-      "@type": "Person",
-      "@id": "https://scaleseo.co/corbin-jensen#person",
-      name: "Corbin Jensen",
-      url: "https://scaleseo.co/corbin-jensen",
-      jobTitle: "Founder & SEO Specialist",
-      description: "Corbin Jensen is the founder of Scale SEO, a Calgary-based SEO consultancy. He works directly with clients on technical SEO, website development, content strategy, and organic search optimization.",
-      worksFor: { "@id": "https://scaleseo.co/#organization" },
-      knowsAbout: ["Search Engine Optimization", "Technical SEO", "Local SEO", "Content Strategy", "Website Development", "SEO for Accounting Firms"],
-      workLocation: { "@type": "Place", name: "Calgary, Alberta, Canada" },
-      mainEntityOfPage: { "@id": "https://scaleseo.co/corbin-jensen#profilepage" },
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [

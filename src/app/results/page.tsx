@@ -25,8 +25,8 @@ type Study = {
   metrics: Metric[];
   title: string;
   body: string[];
-  // Individual case study pages are coming; until one exists the
-  // "Read the … Case Study" button renders as a disabled "coming soon" pill.
+  // Without a case study page, the "Read the … Case Study" button
+  // renders as a disabled "coming soon" pill.
   caseStudyHref?: string;
   // Optional until supplied: no image shows a placeholder, no url hides
   // the "Visit Client Website" link.

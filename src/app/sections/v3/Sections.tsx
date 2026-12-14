@@ -5,8 +5,6 @@ import { Btn, Corner, Eyebrow, Mark } from "./ui";
 import ClientLogos from "../../components/ClientLogos";
 import Signature from "../../components/Signature";
 import HeroMark from "../home/HeroMark";
-import { whyPoints, type DiffPoint } from "../home/Differently";
-import { testimonials } from "../../components/testimonials";
 import { posts } from "../../blog/posts";
 import PostCard from "../../blog/PostCard";
 
@@ -16,12 +14,6 @@ const CAL = "https://cal.com/corbinjensen-scaleseo/30min";
 // pull in the homepage hero's motion code. Re-exported for the homepage.
 export { Cases, type Case } from "./Cases";
 export { Faq } from "./Faq";
-
-const Icon = ({ d }: { d: string }) => (
-  <span className={s.icon} aria-hidden="true">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
-  </span>
-);
 
 /* 1. Hero — navy, contained, Bilberrry-style statement with the large mark */
 export function Hero() {
@@ -115,20 +107,6 @@ export function Intro() {
   );
 }
 
-function Points({ points, cols }: { points: DiffPoint[]; cols: 3 | 4 }) {
-  return (
-    <div className={`${s.points} ${cols === 4 ? s.cols4 : s.cols3}`}>
-      {points.map((p) => (
-        <div key={p.title} className={s.point}>
-          <Icon d={p.icon} />
-          <h3 className={s.h3}>{p.title}</h3>
-          <p className={s.p}>{p.body}</p>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 /* 3. Services — Bilberrry numbered list on navy */
 /* Illustrated service icons (Rankings.io-style): light-blue gradients, no tile */
 const G = ({ id }: { id: string }) => (
@@ -196,7 +174,7 @@ const SVC_GLYPHS: Record<string, React.ReactNode> = {
   ),
 };
 
-// Placeholder photography until final service images are supplied
+// Background photo for each homepage service card
 const SVC_IMAGES: Record<string, string> = {
   "/services/seo": "/images/toronto-cn-tower.webp",
   "/services/geo": "/images/geo-ai-search-phone.webp",
@@ -255,54 +233,6 @@ export function Services() {
   );
 }
 
-/* 4. Case studies — Bilberrry alternating image / text rows */
-/* 5. How we help — Mamba: heading left, three white cards on grey */
-const help = [
-  { title: "Attract More Valuable Clients", body: "Not every accounting enquiry has the same value. We help firms target services such as corporate tax, business advisory, bookkeeping, and fractional CFO support to reach clients looking for ongoing professional services." },
-  { title: "Improve Your Visibility on Google", body: "We optimize your website for the services and locations your prospective clients are searching for. This includes improving existing pages, creating useful content, fixing technical issues, and building stronger connections between related services." },
-  { title: "Turn More Visitors Into Enquiries", body: "Getting found is only part of the process. We improve how your website presents your services, answers potential clients’ questions, and guides visitors toward contacting your firm." },
-];
-
-const HELP_ICONS = [
-  "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01",
-  "M3 17l6-6 4 4 8-8M15 7h6v6",
-  "M4 4l7 17 2.5-7.5L21 11zM13.5 13.5L19 19",
-];
-
-export function Help() {
-  return (
-    <section className={`${s.grey} ${s.sec}`} aria-labelledby="help-h">
-      <div className={s.wrap}>
-        <div className={s.head}>
-          <div>
-            <Eyebrow>How We Help</Eyebrow>
-            <h2 id="help-h" className={s.h2}>How We Help Accounting Firms Grow Through Search</h2>
-          </div>
-          <div className={s.headSide}>
-            <p className={s.p}>
-              Accounting firms compete for different clients, services, and locations. We build search strategies around the opportunities that matter most to each practice.
-            </p>
-            <Btn href="/services/seo" tone="navy">Explore Our SEO Services</Btn>
-          </div>
-        </div>
-        <ol className={s.pillars}>
-          {help.map((h, i) => (
-            <li key={h.title} className={s.pillar}>
-              <div className={s.pillarHead}>
-                <span className={`${s.pillarIcon} ${s["pillarTone" + i]}`} aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={HELP_ICONS[i]} /></svg>
-                </span>
-                <h3 className={s.pillarTitle}>{h.title}</h3>
-              </div>
-              <p className={s.p}>{h.body}</p>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
-  );
-}
-
 /* 6. Founder — portrait left, story right, signed note */
 export function Founder() {
   return (
@@ -338,13 +268,6 @@ export function Founder() {
 }
 
 /* 7. Who we work with — navy, four outlined boxes */
-const industries = [
-  { title: "CPA & Chartered Accounting Firms", body: "SEO and Google Ads for accounting practices looking to attract more corporate tax, business accounting, and ongoing advisory clients." },
-  { title: "Corporate Tax & Tax Advisory Firms", body: "Search strategies focused on reaching businesses that need corporate tax filing, tax planning, restructuring, and specialized tax advice." },
-  { title: "Bookkeeping & Cloud Accounting Practices", body: "Improve visibility for monthly bookkeeping, payroll, cloud accounting, and outsourced financial management services." },
-  { title: "Fractional CFO & Advisory Firms", body: "Reach business owners searching for financial planning, cash flow management, outsourced CFO support, and strategic business advice." },
-];
-
 const IND_ROWS: { title: string; desc: string; icon: React.ReactNode }[] = [
   {
     title: "Accounting & Financial Services",
@@ -524,65 +447,6 @@ export function Compare() {
   );
 }
 
-/* 9. Why choose — Mamba: heading top, image left, label + 2x2 ruled points right */
-export function Why() {
-  return (
-    <section className={`${s.navy} ${s.sec}`} data-nav="dark" aria-labelledby="why-h">
-      <div className={s.wrap}>
-        <div className={s.whyHead}>
-          <h2 id="why-h" className={s.h2}>Why Accounting Firms Choose Scale SEO</h2>
-        </div>
-        <div className={s.whyGrid}>
-          <div className={s.whyImg}>
-            <Image src="/images/calgary-skyline-bw.webp" alt="Black and white panorama of the downtown Calgary skyline" fill sizes="(max-width: 900px) 100vw, 620px" />
-          </div>
-          <div>
-            <p className={s.whyLabel}>What sets us apart.</p>
-            <div className={s.whyPoints}>
-              {whyPoints.map((p) => (
-                <div key={p.title} className={s.whyPoint}>
-                  <span className={s.whyIcon}><Icon d={p.icon} /></span>
-                  <h3 className={s.h3}>{p.title}</h3>
-                  <p className={s.p}>{p.body}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* 10. Testimonials — card grid */
-export function Reviews() {
-  const items = testimonials.filter((t) => !t.placeholder || process.env.NODE_ENV !== "production");
-  if (!items.length) return null;
-  return (
-    <section className={`${s.white} ${s.sec}`} aria-labelledby="rev-h">
-      <div className={s.wrap}>
-        <div className={s.head}>
-          <div>
-            <Eyebrow>Testimonials</Eyebrow>
-            <h2 id="rev-h" className={s.h2}>What Clients Say</h2>
-          </div>
-          <p className={s.p}>Clients rate 5 stars on Google, reflecting their trust and satisfaction with the work.</p>
-        </div>
-        <div className={`${s.reviews} ${items.length > 2 ? s.cols3 : s.cols2}`}>
-          {items.map((t) => (
-            <figure key={t.name} className={s.review}>
-              <span className={s.stars} aria-label="5 out of 5 stars">★★★★★</span>
-              <blockquote className={s.reviewQuote}>&ldquo;{t.quote}&rdquo;</blockquote>
-              <figcaption className={s.small}><strong>{t.name}</strong><br />{t.role}</figcaption>
-            </figure>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* 11. FAQ — heading left, accordion right */
 /* 12. Blog */
 export function Blog() {
   const latest = posts.slice(0, 3);

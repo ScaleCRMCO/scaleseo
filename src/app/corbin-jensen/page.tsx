@@ -97,39 +97,6 @@ const profileJsonLd = {
       inLanguage: "en-CA"
     },
     {
-      "@type": "Person",
-      "@id": "https://scaleseo.co/corbin-jensen#person",
-      name: "Corbin Jensen",
-      jobTitle: "Founder & SEO Specialist",
-      url: "https://scaleseo.co/corbin-jensen",
-      image: "https://scaleseo.co/images/corbin-portrait.webp",
-      description: "Corbin Jensen is an SEO specialist and the founder of Scale SEO, based in Calgary, Alberta. He works with professional service and B2B businesses across technical SEO, on-page SEO, content strategy, local SEO, website architecture and structured data.",
-      worksFor: {
-        "@id": "https://scaleseo.co/#organization"
-      },
-      workLocation: {
-        "@type": "Place",
-        name: "Calgary, Alberta, Canada"
-      },
-      knowsAbout: [
-        "Search Engine Optimization",
-        "Technical SEO",
-        "On-Page SEO",
-        "Local SEO",
-        "SEO Content Strategy",
-        "Website Architecture",
-        "Internal Linking",
-        "Structured Data",
-        "SEO Audits",
-        "B2B SEO",
-        "Professional Services SEO",
-        "Accounting Firm SEO"
-      ],
-      sameAs: [
-        LINKEDIN_URL
-      ]
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://scaleseo.co/corbin-jensen#breadcrumb",
       itemListElement: [

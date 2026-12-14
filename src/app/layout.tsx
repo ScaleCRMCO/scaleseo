@@ -78,7 +78,7 @@ const jsonLd = {
       "image": {
         "@id": "https://scaleseo.co/#logo"
       },
-      "description": "Scale SEO is an independent SEO consultancy based in Calgary, Alberta, specializing in search engine optimization for accounting firms and professional service businesses. Founded in 2025 by Corbin Jensen, we provide SEO, Google Ads management, website development, technical SEO audits, and AI search optimization. Our work spans Canada and Australia, with experience across accounting, consulting, construction, and other service industries.",
+      "description": "Scale SEO is an independent SEO consultancy based in Calgary, Alberta, specializing in search engine optimization for accounting firms and professional service businesses. Founded in 2025 by Corbin Jensen, we provide SEO, Google Ads management, website development, technical SEO audits, and AI search optimization. We work with businesses across Canada and with select international clients, with experience across accounting, consulting, construction, and other service industries.",
       "foundingDate": "2025",
       "founder": {
         "@id": "https://scaleseo.co/corbin-jensen#person"
@@ -122,8 +122,30 @@ const jsonLd = {
       "url": "https://scaleseo.co/corbin-jensen",
       "jobTitle": "Founder & SEO Specialist",
       "image": "https://scaleseo.co/images/corbin-portrait.webp",
+      "description": "Corbin Jensen is an SEO specialist and the founder of Scale SEO, based in Calgary, Alberta. He works directly with clients on technical SEO, website development, content strategy, local SEO and structured data, with a focus on accounting firms and professional service businesses.",
       "worksFor": {
         "@id": "https://scaleseo.co/#organization"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "name": "Calgary, Alberta, Canada"
+      },
+      "knowsAbout": [
+        "Search Engine Optimization",
+        "Technical SEO",
+        "On-Page SEO",
+        "Local SEO",
+        "SEO Content Strategy",
+        "Website Architecture",
+        "Website Development",
+        "Internal Linking",
+        "Structured Data",
+        "SEO Audits",
+        "Professional Services SEO",
+        "SEO for Accounting Firms"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/corbin-jensen#profilepage"
       },
       "sameAs": [
         "https://www.linkedin.com/in/corbin-jensen-seo/"

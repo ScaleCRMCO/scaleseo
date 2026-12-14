@@ -22,7 +22,6 @@ const services = [
   { href: "/services/geo", label: "AI Search" },
 ];
 
-// TODO: /accounting-seo-guide doesn't exist yet (page coming next)
 const resources = [
   { href: "/blog", label: "Blog & Insights" },
   { href: "/accounting-seo-guide", label: "Accounting SEO Guide" },
