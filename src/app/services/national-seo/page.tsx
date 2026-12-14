@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate, { ICONS } from "../ServiceTemplate";
@@ -9,12 +10,12 @@ const DESCRIPTION =
   "National SEO services for Canadian businesses. Improve search visibility across Canada with founder-led SEO, technical improvements and content strategy.";
 const URL = "https://scaleseo.co/services/national-seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/services/national-seo" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: URL, images: ["/images/toronto-cn-tower.webp"] },
-};
+  openGraph: { title: TITLE, description: DESCRIPTION, url: URL, images: [{ url: "/images/share/toronto-cn-tower.jpg", width: 1200, height: 630 }] },
+});
 
 /* === Content ============================================================ */
 

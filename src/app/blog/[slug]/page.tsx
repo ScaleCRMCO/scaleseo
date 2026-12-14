@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -40,11 +41,20 @@ export function generateMetadata({
 }): Metadata {
   const post = getPost(params.slug);
   if (!post) return {};
-  return {
-    title: post.metaTitle ?? `${post.title} | Scale SEO Blog`,
-    description: post.description,
-    alternates: { canonical: `/blog/${post.slug}` },
-  };
+  const cover = covers[post.slug];
+  return withShare(
+    {
+      title: post.metaTitle ?? `${post.title} | Scale SEO Blog`,
+      description: post.description,
+      alternates: { canonical: `/blog/${post.slug}` },
+    },
+    {
+      type: "article",
+      image: cover ? { url: cover.src.replace(/^\/images\/(.+)\.\w+$/, "/images/share/$1.jpg"), width: 1200, height: 630, alt: cover.alt } : undefined,
+      publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
+    },
+  );
 }
 
 const slugify = (t: string) => t.replace(/\*\*/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

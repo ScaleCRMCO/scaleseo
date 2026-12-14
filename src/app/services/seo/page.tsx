@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import Image from "next/image";
@@ -7,12 +8,12 @@ import tpl from "../template.module.css";
 import { Btn } from "../../sections/v3/ui";
 import v from "../../sections/v3/v3.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "SEO Services for Accounting Firms in Canada | Scale SEO" },
   description:
     "Founder-led SEO for Canadian accounting firms, CPA practices, and bookkeepers. Technical fixes, tax-accurate content, and AI search visibility. Month-to-month.",
   alternates: { canonical: "/services/seo" },
-};
+});
 
 
 /* === Content ============================================================ */

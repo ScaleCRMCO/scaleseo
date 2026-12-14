@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,12 +7,12 @@ import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
 import styles from "../cs.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Empire Accountants SEO Case Study | Scale SEO",
   description:
     "How ongoing SEO helped a Brisbane accounting firm improve search visibility, move priority keywords onto page one, and generate more organic enquiries.",
   alternates: { canonical: "/results/empire-accountants" },
-};
+}, { image: { url: "/images/share/empire-accountants-cover.jpg", width: 1200, height: 630 } });
 
 const CLIENT_URL = "https://www.empireaccountants.com.au/";
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { blocks } from "./content";
 import styles from "../business-information/page.module.css";
@@ -11,12 +12,12 @@ const slug = (t: string) =>
 // Contents list: the numbered sections
 const toc = blocks.filter((b) => b[0] === "h2").map((b) => b[1] as string);
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Privacy Policy | Scale SEO",
   description:
     "How Scale SEO collects, uses, discloses, stores, and protects personal information.",
   alternates: { canonical: "/privacy-policy" },
-};
+});
 
 export default function PrivacyPolicyPage() {
   return (

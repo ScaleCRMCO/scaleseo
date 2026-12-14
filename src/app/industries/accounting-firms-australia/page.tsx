@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import ServiceTemplate, { ICONS } from "../../services/ServiceTemplate";
@@ -11,12 +12,12 @@ const TITLE = "SEO for Accounting Firms Australia | Scale SEO";
 const DESCRIPTION =
   "SEO for Australian accounting firms, backed by real experience with Brisbane practices. Grow visibility for business tax, BAS, SMSF and advisory services.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/industries/accounting-firms-australia" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: URL, images: ["/images/melbourne-skyline-bw.webp"] },
-};
+  openGraph: { title: TITLE, description: DESCRIPTION, url: URL, images: [{ url: "/images/share/melbourne-skyline-bw.jpg", width: 1200, height: 630 }] },
+});
 
 const jsonLd = {
   "@context": "https://schema.org",

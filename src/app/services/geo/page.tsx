@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
@@ -33,12 +34,12 @@ const geoCases = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "AI Search Optimization & GEO Services | Scale SEO",
   description:
     "AI search optimization and GEO services for professional service and B2B businesses. Improve visibility across Google AI Overviews, ChatGPT and AI-powered search.",
   alternates: { canonical: "/services/geo" },
-};
+});
 
 const included: { title: string; icon: string; body: string[] }[] = [
   {

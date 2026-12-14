@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Breadcrumbs from "../components/Breadcrumbs";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
@@ -6,12 +7,12 @@ import { posts } from "./posts";
 import BlogBrowser, { type PostSummary } from "./BlogBrowser";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "SEO Insights & Strategy | Scale SEO Blog",
   description:
     "Notes on what actually moves search rankings and revenue for accounting firms and professional service businesses in Canada — written by Corbin Jensen.",
   alternates: { canonical: "/blog" },
-};
+});
 
 export default function BlogPage() {
   // Only the fields the cards need go to the client component

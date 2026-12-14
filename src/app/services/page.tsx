@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { type FaqItem } from "./ServicesFaq";
@@ -6,12 +7,12 @@ import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
 import styles from "./hub.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "SEO & Digital Marketing Services for Accountants | Scale SEO" },
   description:
     "Founder-led SEO, AI search optimization, custom web development, and Google Ads for Canadian accounting firms and CPA practices. Month-to-month terms.",
   alternates: { canonical: "/services" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 

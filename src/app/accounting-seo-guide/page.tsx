@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -16,12 +17,12 @@ const CRUMB = "SEO for Accounting Firms: The 2027 Guide";
 const PUBLISHED = "2026-12-01T09:00:00-07:00";
 const UPDATED = PUBLISHED;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: META_TITLE },
   description: DESC,
   alternates: { canonical: "/accounting-seo-guide" },
-  openGraph: { title: TITLE, description: DESC, url: URL, type: "article", images: ["/images/jensen-cpa-google-search-console-performance-2026.webp"] },
-};
+  openGraph: { title: TITLE, description: DESC, url: URL, type: "article", images: [{ url: "/images/share/jensen-cpa-google-search-console-performance-2026.jpg", width: 1200, height: 630 }] },
+});
 
 /* Inline: **bold**, [text](href), `code` */
 function inline(text: string) {

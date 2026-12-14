@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import ResultsList from "./ResultsList";
 import v from "../sections/v3/v3.module.css";
 import { Btn, Eyebrow } from "../sections/v3/ui";
@@ -6,12 +7,12 @@ import CountUp from "../components/CountUp";
 import Breadcrumbs from "../components/Breadcrumbs";
 import styles from "./results.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Client Results & Case Studies | Scale SEO",
   description:
     "Real client results from Corbin Jensen — SEO case studies spanning trades and service businesses in Australia to accounting and professional service firms across Canada.",
   alternates: { canonical: "/results" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 

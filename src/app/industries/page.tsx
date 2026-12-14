@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -27,12 +28,12 @@ const industryCases = [
 ];
 import styles from "./hub.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "Industries We Work With | Scale SEO" },
   description:
     "Explore Scale SEO’s experience with accounting firms and professional service businesses across Canada and Australia. View our specialties and client results.",
   alternates: { canonical: "/industries" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 

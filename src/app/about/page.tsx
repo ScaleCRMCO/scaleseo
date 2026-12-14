@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -49,12 +50,12 @@ const APART = [
   }
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "About Scale SEO | Accounting SEO Specialists" },
   description:
     "Learn about Scale SEO, a Calgary-based SEO consultancy specializing in accounting firms, CPA practices, and financial services across Canada and Australia.",
   alternates: { canonical: "/about" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 

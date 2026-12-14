@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import ContactForm from "./ContactForm";
 import { Eyebrow } from "../sections/v3/ui";
 import v3 from "../sections/v3/v3.module.css";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "Contact - Scale SEO" },
   description:
     "Get in touch with Scale SEO. Email, phone, and Google Business Profile for Corbin Jensen, independent SEO specialist serving established businesses across Canada.",
   alternates: { canonical: "/contact" },
-};
+});
 
 const Corner = () => (
   <svg className={styles.corner} viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">

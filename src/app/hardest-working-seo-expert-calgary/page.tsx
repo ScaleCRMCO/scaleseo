@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -15,12 +16,12 @@ const TITLE = "Hardest Working SEO Expert in Calgary | Corbin Jensen";
 const DESC = "Meet Corbin Jensen, founder of Scale SEO. Discover the hands-on approach, client projects, and experience behind his SEO work in Calgary.";
 const H1 = "Hardest Working SEO Expert in Calgary";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
   description: DESC,
   alternates: { canonical: "/hardest-working-seo-expert-calgary" },
-  openGraph: { title: TITLE, description: DESC, url: URL, images: ["/images/corbin-jensen-calgary-seo-specialist.webp"] },
-};
+  openGraph: { title: TITLE, description: DESC, url: URL, images: [{ url: "/images/share/corbin-jensen-calgary-seo-specialist.jpg", width: 1200, height: 630 }] },
+});
 
 const jsonLd = {
   "@context": "https://schema.org",

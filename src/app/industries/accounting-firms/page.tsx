@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import ServiceTemplate, { ICONS } from "../../services/ServiceTemplate";
@@ -6,12 +7,12 @@ import tpl from "../../services/template.module.css";
 import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "SEO for Accounting Firms in Canada | Scale SEO" },
   description:
     "SEO for accounting firms across Canada. Improve visibility for corporate tax, bookkeeping, advisory and other high-value services with founder-led SEO.",
   alternates: { canonical: "/industries/accounting-firms" },
-};
+});
 
 const accountingJsonLd = {
   "@context": "https://schema.org",

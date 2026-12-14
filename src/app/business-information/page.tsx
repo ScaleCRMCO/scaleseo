@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { posts } from "../blog/posts";
@@ -15,12 +16,12 @@ const LAST_UPDATED_LABEL = "October 26, 2026";
 const BASE = "https://scaleseo.co";
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Business Information | Scale SEO",
   description:
     "Business information for Scale SEO: an independent SEO company in Calgary, Alberta, founded by Corbin Jensen. Services, pricing, service area, contact details and key facts.",
   alternates: { canonical: "/business-information" },
-};
+});
 
 const facts: [string, React.ReactNode][] = [
   ["Business name", "Scale SEO"],

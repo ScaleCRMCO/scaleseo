@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -9,12 +10,12 @@ import { Btn, Corner as VCorner } from "../sections/v3/ui";
 import styles from "./bio.module.css";
 import about from "../about/page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Corbin Jensen | Founder & Lead Specialist, Scale SEO",
   description:
     "Corbin Jensen is an independent organic search specialist and founder of Scale SEO, based in Calgary, Alberta — engineering technical search architectures for accounting practices, B2B companies, and professional services across Canada.",
   alternates: { canonical: "/corbin-jensen" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 const LINKEDIN_URL = "https://www.linkedin.com/in/corbin-jensen-seo/";

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "SEO Audit Services Calgary | Scale SEO" },
   description:
     "Independent SEO audits for Calgary and Canadian businesses. Get a clear review of your website, technical issues, search visibility and opportunities.",
   alternates: { canonical: "/services/seo-audits" },
-};
+});
 
 const included: { title: string; icon: string; body: string }[] = [
   {

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "Website Design & Development for Accounting Firms | Scale SEO" },
   description:
     "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
   alternates: { canonical: "/services/web-development" },
-};
+});
 
 const included: { title: string; body: string; icon: string }[] = [
   { title: "Website Design & User Experience", icon: "page", body: "Clean, authoritative layouts tailored for Canadian CPA practices and financial advisors—engineered to look sharp on desktop, tablet, and mobile." },

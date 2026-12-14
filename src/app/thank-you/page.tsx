@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Thank You | Scale SEO",
   description: "Your message has been sent to Scale SEO.",
   // This is a conversion/confirmation page, not content — keep it out of search results.
   robots: { index: false, follow: true },
   alternates: { canonical: "/thank-you" },
-};
+});
 
 export default function ThankYouPage() {
   return (

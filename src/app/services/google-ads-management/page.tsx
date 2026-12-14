@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "Google Ads Management Calgary | Scale SEO" },
   description:
     "Google Ads management in Calgary for accounting firms and professional services. Search campaigns, conversion tracking, and ongoing optimization.",
   alternates: { canonical: "/services/google-ads-management" },
-};
+});
 
 const PAGE = "https://scaleseo.co/services/google-ads-management";
 

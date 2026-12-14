@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,12 +7,12 @@ import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
 import styles from "../cs.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Kinsmen Consulting SEO Case Study | Scale SEO",
   description:
     "How ongoing SEO and high-value service-page development helped a Calgary concrete contractor secure approximately $500,000 in new projects over several months.",
   alternates: { canonical: "/results/kinsmen-consulting" },
-};
+}, { image: { url: "/images/share/kinsmen-hero.jpg", width: 1200, height: 630 } });
 
 const CLIENT_URL = "https://www.kinsmenconsulting.ca/";
 

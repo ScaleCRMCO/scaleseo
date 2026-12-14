@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,12 +7,12 @@ import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
 import styles from "../cs.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "Jensen CPA Case Study: 395% SEO Visibility Growth | Scale SEO" },
   description:
     "See how Scale SEO rebuilt Jensen CPA's website, added approximately 25 pages, and increased Google Search impressions by 395% and organic clicks by 205%.",
   alternates: { canonical: "/results/jensen-cpa" },
-};
+}, { image: { url: "/images/share/jensen-cpa-cover.jpg", width: 1200, height: 630 } });
 
 const CLIENT_URL = "https://www.jensencpa.ca/";
 

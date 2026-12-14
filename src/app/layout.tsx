@@ -38,20 +38,23 @@ export const metadata: Metadata = {
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
+  // Fallback only: every page sets its own share tags through withShare()
+  // (src/lib/share.ts). No url here, so a page never claims the homepage URL.
   openGraph: {
-    title: "Scale SEO — Corbin Jensen",
+    title: "Scale SEO",
     description:
-      "Independent SEO specialist for established Canadian businesses. Few clients. Real revenue.",
-    url: "https://scaleseo.co",
+      "SEO, website development and Google Ads for accounting firms and professional service businesses across Canada.",
     siteName: "Scale SEO",
     locale: "en_CA",
     type: "website",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Scale SEO — SEO for accounting firms and professional services" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Scale SEO — Corbin Jensen",
+    title: "Scale SEO",
     description:
-      "Independent SEO specialist for established Canadian businesses.",
+      "SEO, website development and Google Ads for accounting firms and professional service businesses across Canada.",
+    images: ["/og-image.jpg"],
   },
 };
 

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { withShare } from "../lib/share";
 import { Hero, Intro, Services, Cases, Founder, HandsOn, Industries, Process, Compare, Faq, Blog, Cta } from "./sections/v3/Sections";
 import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "SEO Agency for Professional Services in Canada | Scale SEO" },
   description:
     "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     description:
       "Scale SEO helps accounting firms and professional service businesses across Canada attract more clients through monthly SEO, web design and Google Ads.",
   },
-};
+});
 
 // Homepage-only schema — links to the global #website and #organization
 // nodes defined in layout.tsx.

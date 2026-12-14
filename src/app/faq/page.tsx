@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import HeroMark from "../sections/home/HeroMark";
@@ -9,11 +10,11 @@ import styles from "./page.module.css";
 const TITLE = "Frequently Asked Questions | Scale SEO";
 const DESC = "Answers to common questions about working with Scale SEO, including pricing, timelines, contracts, reporting, and SEO for accounting firms.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
   description: DESC,
   alternates: { canonical: "/faq" },
-};
+});
 
 // An answer is a list of paragraphs and bullet lists; [text](/path) becomes a link
 type Block = string | { ul: string[] };

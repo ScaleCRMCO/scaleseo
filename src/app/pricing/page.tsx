@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
@@ -11,12 +12,12 @@ import styles from "./page.module.css";
 const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";
 const DESC = "Transparent monthly SEO starting at $3,000 CAD, plus custom-quoted accounting websites. Month-to-month terms, founder-led execution, and zero lock-ins.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
   description:
     DESC,
   alternates: { canonical: "/pricing" },
-};
+});
 
 const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 

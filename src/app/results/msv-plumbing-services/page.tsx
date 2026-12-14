@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,12 +7,12 @@ import v from "../../sections/v3/v3.module.css";
 import { Btn } from "../../sections/v3/ui";
 import styles from "../cs.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: { absolute: "MSV Plumbing SEO & Website Case Study | Scale SEO" },
   description:
     "How Scale SEO built a 100-page website and helped MSV Plumbing Services generate weekly enquiries through ongoing SEO in Brisbane.",
   alternates: { canonical: "/results/msv-plumbing-services" },
-};
+}, { image: { url: "/images/share/msv-plumbing-cover.jpg", width: 1200, height: 630 } });
 
 const CLIENT_URL = "https://msvplumbingservices.com.au/";
 
