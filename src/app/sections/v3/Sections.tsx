@@ -61,7 +61,7 @@ export function Intro() {
           <h2 id="intro-h" className={s.eyebrow}><Mark /><span>About Scale SEO</span></h2>
           <div>
             <p className={s.statement}>
-              Scale SEO is an independent SEO and digital marketing consultancy in Calgary, Alberta. We work with established businesses across Canada and around the world.
+              Scale SEO is an independent digital marketing agency and SEO consultancy based in Calgary, Alberta. We provide SEO, website development, and Google Ads management for accounting firms, professional service providers, and established businesses across Canada and internationally.
             </p>
             <div className={s.twoCol}>
               <p className={s.p}>
