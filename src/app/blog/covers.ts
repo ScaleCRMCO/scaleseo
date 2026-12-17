@@ -5,11 +5,11 @@
 // edges blend into the graphic's own background.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string }> = {
   "seo-for-professional-services": {
-    src: "/images/blog-professional-services-seo-strategy.webp",
+    src: "/images/blog-professional-services-seo-cover.webp",
     width: 1600,
     height: 1083,
     bg: "#031B36",
-    alt: "Why SEO for Professional Services Requires a Different Strategy, Scale SEO",
+    alt: "Scale SEO corner mark on a navy background, representing SEO for professional services",
   },
   "what-does-an-seo-agency-do-for-accountants": {
     src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",
