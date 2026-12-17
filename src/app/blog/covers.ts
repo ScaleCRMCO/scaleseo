@@ -7,11 +7,10 @@
 // a filled photo has something near its edge that must stay visible.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string }> = {
   "seo-for-professional-services": {
-    src: "/images/blog-seo-for-professional-services-photo.webp",
+    src: "/images/blog-seo-for-professional-services-cover.webp",
     width: 1600,
     height: 1083,
     fill: true,
-    position: "left top",
     alt: "Smiling professional working at a laptop and taking notes, representing SEO for professional service firms",
   },
   "what-does-an-seo-agency-do-for-accountants": {
