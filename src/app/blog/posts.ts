@@ -4,6 +4,9 @@ export type BodyBlock =
   | { type: "h3"; text: string }
   | { type: "ul"; items: string[] }
   | { type: "table"; head: string[]; rows: string[][] }
+  // In-article graphic, shown full column width
+  // mobile: optional narrower version served below 600px wide
+  | { type: "image"; src: string; width: number; height: number; alt: string; mobile?: { src: string; width: number; height: number } }
   // "Sources & Further Reading" list: linked title + short description
   | { type: "references"; items: { title: string; href: string; desc: string }[] };
 
@@ -39,6 +42,7 @@ export const posts: Post[] = [
     "readTime": "8 min read",
     "category": "SEO Strategy",
     "excerpt": "Why more traffic isn't always the answer, and how professional service firms can build a search strategy around the clients they actually want.",
+    "schema": {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://scaleseo.co/blog/seo-for-professional-services#article", "headline": "Why SEO for Professional Services Requires a Different Strategy", "description": "More website traffic doesn't always mean better clients. Learn how professional service firms should approach SEO, build trust and attract valuable enquiries.", "url": "https://scaleseo.co/blog/seo-for-professional-services", "image": {"@type": "ImageObject", "url": "https://scaleseo.co/images/blog-seo-for-professional-services-cover.webp", "width": 1600, "height": 1083}, "mainEntityOfPage": {"@id": "https://scaleseo.co/blog/seo-for-professional-services#webpage"}, "author": {"@type": "Person", "@id": "https://scaleseo.co/corbin-jensen#person", "name": "Corbin Jensen", "url": "https://scaleseo.co/corbin-jensen"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "datePublished": "2026-12-17T09:00:00-07:00", "dateModified": "2026-12-17T09:00:00-07:00", "inLanguage": "en-CA", "articleSection": "SEO Strategy", "keywords": ["SEO for professional services", "Professional services SEO", "Professional service marketing", "B2B SEO strategy", "Commercial search intent", "Search engine optimization strategy"], "about": [{"@type": "Thing", "name": "Search Engine Optimization"}, {"@type": "Thing", "name": "Professional Services Marketing"}, {"@type": "Thing", "name": "Search Intent"}, {"@type": "Thing", "name": "Client Acquisition"}], "mentions": [{"@type": "Thing", "name": "Technical SEO"}, {"@type": "Thing", "name": "Website Development"}, {"@type": "Thing", "name": "AI Search Optimization"}, {"@type": "Thing", "name": "Content Marketing"}, {"@type": "Thing", "name": "Google Search Console"}], "citation": [{"@type": "CreativeWork", "name": "Creating Helpful, Reliable, People-First Content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"}, {"@type": "CreativeWork", "name": "SEO Starter Guide", "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"}, {"@type": "CreativeWork", "name": "Top Ways to Ensure Your Content Performs Well in Google's AI Experiences", "url": "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"}], "isPartOf": {"@id": "https://scaleseo.co/#website"}}, {"@type": "WebPage", "@id": "https://scaleseo.co/blog/seo-for-professional-services#webpage", "url": "https://scaleseo.co/blog/seo-for-professional-services", "name": "SEO for Professional Services: A Different Approach | Scale SEO", "description": "More website traffic doesn't always mean better clients. Learn how professional service firms should approach SEO, build trust and attract valuable enquiries.", "isPartOf": {"@id": "https://scaleseo.co/#website"}, "publisher": {"@id": "https://scaleseo.co/#organization"}, "mainEntity": {"@id": "https://scaleseo.co/blog/seo-for-professional-services#article"}, "breadcrumb": {"@id": "https://scaleseo.co/blog/seo-for-professional-services#breadcrumb"}, "inLanguage": "en-CA"}, {"@type": "BreadcrumbList", "@id": "https://scaleseo.co/blog/seo-for-professional-services#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://scaleseo.co/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://scaleseo.co/blog"}, {"@type": "ListItem", "position": 3, "name": "Why SEO for Professional Services Requires a Different Strategy", "item": "https://scaleseo.co/blog/seo-for-professional-services"}]}]},
     "body": [
       {
         "type": "p",
@@ -162,6 +166,14 @@ export const posts: Post[] = [
         "text": "It should be built around an understanding of the business."
       },
       {
+        "type": "image",
+        "src": "/images/blog/search-volume-vs-commercial-value-scale-seo.webp",
+        "width": 1520,
+        "height": 1688,
+        "mobile": { "src": "/images/blog/search-volume-vs-commercial-value-scale-seo-mobile.webp", "width": 1000, "height": 1520 },
+        "alt": "Comparison of website traffic and commercially relevant visitors, illustrating why lower search volume can still provide valuable SEO opportunities."
+      },
+      {
         "type": "h2",
         "text": "Start With the Work You Want More Of"
       },
@@ -240,6 +252,14 @@ export const posts: Post[] = [
       {
         "type": "p",
         "text": "I explore this same idea in more detail in our guide to [marketing an accounting firm and attracting better-fit clients](/blog/accounting-firm-marketing)."
+      },
+      {
+        "type": "image",
+        "src": "/images/blog/scale-seo-five-question-keyword-framework.webp",
+        "width": 1520,
+        "height": 1482,
+        "mobile": { "src": "/images/blog/scale-seo-five-question-keyword-framework-mobile.webp", "width": 1000, "height": 1615 },
+        "alt": "Scale SEO's five-question framework for evaluating SEO opportunities based on commercial value, search intent, business capacity, competition and existing website strengths."
       },
       {
         "type": "h2",

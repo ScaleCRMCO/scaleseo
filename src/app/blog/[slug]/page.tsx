@@ -3,7 +3,7 @@ import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "../../components/Breadcrumbs";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Script from "next/script";
 import CopyLink from "./CopyLink";
 import { covers, coverUrl } from "../covers";
@@ -284,6 +284,20 @@ export default function BlogPostPage({
                     </li>
                   ))}
                 </ul>
+              );
+            }
+            if (block.type === "image") {
+              return (
+                <figure key={i} className={styles.figure}>
+                  {block.mobile ? (
+                    <picture>
+                      <source media="(max-width: 600px)" srcSet={getImageProps({ src: block.mobile.src, alt: "", width: block.mobile.width, height: block.mobile.height, sizes: "100vw" }).props.srcSet} />
+                      <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 900px) 100vw, 760px" />
+                    </picture>
+                  ) : (
+                    <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 900px) 100vw, 760px" />
+                  )}
+                </figure>
               );
             }
             if (block.type === "h3") {
