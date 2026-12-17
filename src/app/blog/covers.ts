@@ -1,14 +1,15 @@
 // Cover image per post (card thumbnail, article hero and schema image).
 // fill: true stretches the image across the full cover width (photos);
 // otherwise it sits centred on navy (3D illustrations).
-export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean }> = {
-  // Placeholder cover until the final image is ready
+// bg: colour behind a centred image when it isn't the site navy, so the
+// edges blend into the graphic's own background.
+export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string }> = {
   "seo-for-professional-services": {
-    src: "/images/blog-seo-for-professional-services.webp",
+    src: "/images/blog-professional-services-seo-strategy.webp",
     width: 1600,
     height: 1083,
-    fill: true,
-    alt: "SEO for professional services",
+    bg: "#031B36",
+    alt: "Why SEO for Professional Services Requires a Different Strategy, Scale SEO",
   },
   "what-does-an-seo-agency-do-for-accountants": {
     src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",

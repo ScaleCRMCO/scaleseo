@@ -44,7 +44,7 @@ export default function BlogBrowser({ posts }: { posts: PostSummary[] }) {
                 <span className={styles.featMeta}>{featured.readTime}</span>
               </div>
             </div>
-            <div className={`${styles.featImg} ${cover?.fill ? styles.featFill : ""}`}>
+            <div className={`${styles.featImg} ${cover?.fill ? styles.featFill : ""}`} style={cover?.bg ? { background: cover.bg } : undefined}>
               {cover && (
                 <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 900px) 100vw, 640px" />
               )}

@@ -189,7 +189,7 @@ export default function BlogPostPage({
             </a>
           </div>
           {cover && (
-            <div className={styles.cover}>
+            <div className={styles.cover} style={cover.bg ? { background: cover.bg } : undefined}>
               <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={cover.fill ? { objectFit: "cover" } : undefined} />
             </div>
           )}
@@ -337,7 +337,7 @@ export default function BlogPostPage({
                 return (
                   <li key={r.slug}>
                     <Link href={`/blog/${r.slug}`} className={styles.relatedRow}>
-                      <span className={styles.relatedImg}>
+                      <span className={styles.relatedImg} style={c?.bg ? { background: c.bg } : undefined}>
                         {c && <Image src={c.src} alt="" width={c.width} height={c.height} sizes="(max-width: 900px) 100vw, 400px" style={c.fill ? { objectFit: "cover" } : undefined} />}
                       </span>
                       <span>
