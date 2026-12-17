@@ -3,6 +3,24 @@
    Editing colors? Change the CSS variables in :root below.
    ========================================================================== */
 
+/* Garet (Spacetype, free for commercial and web use) — the heading
+   typeface for every h1-h6 site-wide. Two weights only: Book serves
+   weights up to 500, Heavy serves 600 and up. */
+@font-face {
+  font-family: 'Garet';
+  src: url('/fonts/Garet-Book.woff2') format('woff2');
+  font-weight: 100 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Garet';
+  src: url('/fonts/Garet-Heavy.woff2') format('woff2');
+  font-weight: 600 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Archivo Black — the brand typeface, self-hosted. Used anywhere the Scale
    SEO wordmark or other brand-level lockups appear (nav, footer, etc.) via
    the --brand token below. Everything else stays on Manrope. */
@@ -295,3 +313,10 @@ a:hover [class*="orner"], button:hover [class*="orner"] { transform: translate(4
 /* Bold H2s site-wide */
 main h2, footer h2, section h2 { font-weight: 600 !important; }
 
+
+/* Headings use Garet everywhere. The extra :is(.home, .v2) selector beats
+   theme.css's "everything is DM Sans" rule on the homepage. */
+h1, h2, h3, h4, h5, h6,
+:is(.home, .v2) :is(h1, h2, h3, h4, h5, h6) {
+  font-family: 'Garet', 'DM Sans', system-ui, sans-serif !important;
+}
