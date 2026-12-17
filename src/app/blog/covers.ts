@@ -2,6 +2,14 @@
 // fill: true stretches the image across the full cover width (photos);
 // otherwise it sits centred on navy (3D illustrations).
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean }> = {
+  // Placeholder cover until the final image is ready
+  "seo-for-professional-services": {
+    src: "/images/blog-seo-for-professional-services.webp",
+    width: 1600,
+    height: 1083,
+    fill: true,
+    alt: "SEO for professional services",
+  },
   "what-does-an-seo-agency-do-for-accountants": {
     src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",
     width: 2000,

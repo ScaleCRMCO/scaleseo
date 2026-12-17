@@ -13,6 +13,8 @@ export type Post = {
   // Optional exact <title>; defaults to "{title} | Scale SEO Blog"
   metaTitle?: string;
   description: string;
+  // Optional subtitle under the H1; defaults to description
+  lead?: string;
   date: string; // ISO 8601 datetime with timezone — original publish date
   updated?: string; // ISO 8601 datetime with timezone — last modified date
   readTime: string;
@@ -27,6 +29,609 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    "slug": "seo-for-professional-services",
+    "title": "Why SEO for Professional Services Requires a Different Strategy",
+    "metaTitle": "SEO for Professional Services: A Different Approach",
+    "description": "More website traffic doesn't always mean better clients. Learn how professional service firms should approach SEO, build trust and attract valuable enquiries.",
+    "lead": "More website traffic doesn't always mean more valuable clients. Here's how I think professional service businesses should approach search engine optimization.",
+    "date": "2026-12-17T09:00:00-07:00",
+    "readTime": "8 min read",
+    "category": "SEO Strategy",
+    "excerpt": "Why more traffic isn't always the answer, and how professional service firms can build a search strategy around the clients they actually want.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine two accounting firms."
+      },
+      {
+        "type": "p",
+        "text": "The first gets 10,000 website visitors every month. Most are looking for free tax calculators, answers to simple tax questions, or help filing a personal tax return."
+      },
+      {
+        "type": "p",
+        "text": "The second gets 500 visitors. Among them are business owners looking for a new corporate accountant, ongoing financial advice, or someone to manage their company's books."
+      },
+      {
+        "type": "p",
+        "text": "Which firm has the better SEO strategy?"
+      },
+      {
+        "type": "p",
+        "text": "Without knowing more about their businesses, we can't say for certain. But the second firm could be getting far more value from its website."
+      },
+      {
+        "type": "p",
+        "text": "That's something I think gets lost in conversations about SEO. We spend a lot of time talking about how much traffic a website receives and surprisingly little time talking about who that traffic consists of."
+      },
+      {
+        "type": "p",
+        "text": "For professional service businesses, that distinction matters."
+      },
+      {
+        "type": "h2",
+        "text": "What Is SEO for Professional Services?"
+      },
+      {
+        "type": "p",
+        "text": "SEO for professional services is the process of improving a firm's visibility in search engines to attract people who need its expertise."
+      },
+      {
+        "type": "p",
+        "text": "It applies to businesses such as accounting firms, law firms, engineering practices, financial advisory firms, and management consultants."
+      },
+      {
+        "type": "p",
+        "text": "The basic principles of SEO remain the same. Your website needs to be accessible to search engines, contain useful information, and build a credible reputation."
+      },
+      {
+        "type": "p",
+        "text": "What changes is the strategy behind those principles."
+      },
+      {
+        "type": "p",
+        "text": "When someone buys a pair of shoes online, they might compare a few prices, read some reviews, and place an order."
+      },
+      {
+        "type": "p",
+        "text": "Choosing a lawyer to handle a business sale is a very different decision."
+      },
+      {
+        "type": "p",
+        "text": "The person isn't just buying a service. They're trusting someone with an important part of their business or personal life. Getting that decision wrong could have serious consequences."
+      },
+      {
+        "type": "p",
+        "text": "Your website needs to reflect that."
+      },
+      {
+        "type": "h2",
+        "text": "The Problem With Chasing Search Volume"
+      },
+      {
+        "type": "p",
+        "text": "Keyword research is usually one of the first steps in an SEO campaign."
+      },
+      {
+        "type": "p",
+        "text": "We look at what people search for, how often they search for it, and which websites currently appear in those results."
+      },
+      {
+        "type": "p",
+        "text": "It's useful information. But it doesn't tell the whole story."
+      },
+      {
+        "type": "p",
+        "text": "Consider these four searches:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What is a business valuation?",
+          "How much does a business valuation cost?",
+          "Business valuation services in Calgary",
+          "Business valuation for a company acquisition"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Each person is searching for information about the same general topic. But they're not necessarily looking for the same thing."
+      },
+      {
+        "type": "p",
+        "text": "The first person might be a university student. The last could be a business owner preparing to acquire another company."
+      },
+      {
+        "type": "p",
+        "text": "Both are worth helping, but from a commercial perspective, their needs are quite different."
+      },
+      {
+        "type": "p",
+        "text": "A keyword research tool might tell us that the first search is more popular. That doesn't automatically make it a better opportunity."
+      },
+      {
+        "type": "p",
+        "text": "Search volume tells us how often a question is asked. It doesn't tell us how valuable the answer could be to your business."
+      },
+      {
+        "type": "p",
+        "text": "This is why I don't believe an SEO strategy should be built around a spreadsheet of high-volume keywords alone."
+      },
+      {
+        "type": "p",
+        "text": "It should be built around an understanding of the business."
+      },
+      {
+        "type": "h2",
+        "text": "Start With the Work You Want More Of"
+      },
+      {
+        "type": "p",
+        "text": "Before deciding what a professional service website should rank for, I want to understand what the business actually wants to grow."
+      },
+      {
+        "type": "p",
+        "text": "Which services are profitable? Which clients tend to stay with the firm? Where does the team have the most experience? Is there enough capacity to take on more of that work?"
+      },
+      {
+        "type": "p",
+        "text": "These questions have very little to do with Google, but they have almost everything to do with building a useful SEO strategy."
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO, I prefer to assess search opportunities through five questions."
+      },
+      {
+        "type": "h2",
+        "text": "The Five-Question SEO Framework"
+      },
+      {
+        "type": "h3",
+        "text": "1. What is the commercial value?"
+      },
+      {
+        "type": "p",
+        "text": "Would attracting more clients through this service make a meaningful difference to the business?"
+      },
+      {
+        "type": "h3",
+        "text": "2. What does the person searching actually need?"
+      },
+      {
+        "type": "p",
+        "text": "Are they looking for general information, comparing firms, or actively seeking professional help?"
+      },
+      {
+        "type": "h3",
+        "text": "3. Does the business want more of this work?"
+      },
+      {
+        "type": "p",
+        "text": "There's little benefit in generating enquiries for services the firm doesn't have the capacity or desire to deliver."
+      },
+      {
+        "type": "h3",
+        "text": "4. Can the website realistically compete?"
+      },
+      {
+        "type": "p",
+        "text": "What would it take to become a useful and credible alternative to the websites already appearing in search?"
+      },
+      {
+        "type": "h3",
+        "text": "5. What can we build on?"
+      },
+      {
+        "type": "p",
+        "text": "Does the business already have relevant content, professional expertise, existing rankings, or industry recognition that we can develop further?"
+      },
+      {
+        "type": "p",
+        "text": "These questions help determine where time and resources should go."
+      },
+      {
+        "type": "p",
+        "text": "Sometimes the best opportunity is a new service page. Other times, it's improving a page that already exists."
+      },
+      {
+        "type": "p",
+        "text": "And sometimes, the best decision is not to target a particular keyword at all."
+      },
+      {
+        "type": "p",
+        "text": "I explore this same idea in more detail in our guide to [marketing an accounting firm and attracting better-fit clients](/blog/accounting-firm-marketing)."
+      },
+      {
+        "type": "h2",
+        "text": "Your Website Is Part of Your Sales Team"
+      },
+      {
+        "type": "p",
+        "text": "Think about what happens when someone is referred to your business."
+      },
+      {
+        "type": "p",
+        "text": "They receive your name from a colleague, search for your firm on Google, and open your website."
+      },
+      {
+        "type": "p",
+        "text": "What happens next?"
+      },
+      {
+        "type": "p",
+        "text": "They might read about your services, look at your team's qualifications, check your experience, or try to understand how much your services cost."
+      },
+      {
+        "type": "p",
+        "text": "Even though the referral came from someone else, your website still has a role to play in winning that client."
+      },
+      {
+        "type": "p",
+        "text": "The same applies to someone who finds you through organic search."
+      },
+      {
+        "type": "p",
+        "text": "Being found is only the beginning."
+      },
+      {
+        "type": "p",
+        "text": "A good professional service website should help someone answer five basic questions:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Can this business solve my problem?",
+          "Have they dealt with situations like mine before?",
+          "Who will I actually be working with?",
+          "What does their process look like?",
+          "Why should I trust them?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If your website doesn't answer these questions, ranking higher on Google may simply send more people to a website that isn't ready to receive them."
+      },
+      {
+        "type": "p",
+        "text": "This is one reason why I treat [website development](/services/web-development) and SEO as closely connected disciplines."
+      },
+      {
+        "type": "p",
+        "text": "Sometimes improving search performance means rewriting a page. Sometimes it means rebuilding part of the website."
+      },
+      {
+        "type": "p",
+        "text": "The work should follow the problem, not the other way around."
+      },
+      {
+        "type": "h2",
+        "text": "Expertise Is Something You Show, Not Something You Claim"
+      },
+      {
+        "type": "p",
+        "text": "Visit ten professional service websites and you'll probably notice a few familiar phrases."
+      },
+      {
+        "type": "p",
+        "text": "Trusted experts. Tailored solutions. Years of experience. Exceptional service."
+      },
+      {
+        "type": "p",
+        "text": "There's nothing particularly wrong with these phrases. The problem is that nearly every business uses them."
+      },
+      {
+        "type": "p",
+        "text": "Imagine reading two websites for engineering firms."
+      },
+      {
+        "type": "p",
+        "text": "One tells you that it provides innovative solutions backed by years of experience."
+      },
+      {
+        "type": "p",
+        "text": "The other explains how its engineers assess an existing building before a commercial renovation, what problems they look for, and when a more detailed structural review may be needed."
+      },
+      {
+        "type": "p",
+        "text": "Which one gives you a better understanding of the firm's expertise?"
+      },
+      {
+        "type": "p",
+        "text": "The second website hasn't necessarily used more impressive language. It has simply shared something useful."
+      },
+      {
+        "type": "p",
+        "text": "That's an important difference."
+      },
+      {
+        "type": "p",
+        "text": "Google's own [guidance on creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) encourages website owners to publish original information, demonstrate firsthand knowledge, and offer insights that go beyond what is already available elsewhere."
+      },
+      {
+        "type": "p",
+        "text": "For a professional service firm, much of that knowledge already exists within the business."
+      },
+      {
+        "type": "p",
+        "text": "It's in the questions your clients ask. It's in the decisions your team makes. It's in the problems you solve and the reasons you approach them in a particular way."
+      },
+      {
+        "type": "p",
+        "text": "The challenge is getting that knowledge out of meeting rooms, inboxes, and people's heads and onto the website."
+      },
+      {
+        "type": "p",
+        "text": "Your competitors can write about the services you offer. They cannot easily reproduce the judgment you've developed from doing the work."
+      },
+      {
+        "type": "p",
+        "text": "That is one of the most valuable content opportunities a professional firm has."
+      },
+      {
+        "type": "h2",
+        "text": "Does Your Business Really Need More Blog Posts?"
+      },
+      {
+        "type": "p",
+        "text": "As someone who provides ongoing SEO services, I think this is a question worth asking."
+      },
+      {
+        "type": "p",
+        "text": "Publishing four articles every month sounds productive. It's easy to measure, easy to report, and gives everyone something to point to at the end of the month."
+      },
+      {
+        "type": "p",
+        "text": "But what if your most important service page is barely 200 words long? What if Google hasn't indexed it? What if it doesn't explain what your business actually does?"
+      },
+      {
+        "type": "p",
+        "text": "Would four new blog posts really be the best use of your SEO budget?"
+      },
+      {
+        "type": "p",
+        "text": "Possibly not."
+      },
+      {
+        "type": "p",
+        "text": "This is why I don't structure our SEO engagements around fixed monthly article or word counts."
+      },
+      {
+        "type": "p",
+        "text": "If a commercial page needs significant improvements, I'd rather spend time making that page genuinely useful than publish several articles simply because they were promised at the start of the month."
+      },
+      {
+        "type": "p",
+        "text": "Before expanding a website's content, I would look at:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Whether its main service pages can be found by search engines.",
+          "Whether those pages explain the services in enough detail.",
+          "Whether existing articles support the right commercial pages.",
+          "Whether there are important client questions the website hasn't answered."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A [technical SEO audit](/services/seo-audits) can also help uncover problems that are limiting the performance of otherwise useful content."
+      },
+      {
+        "type": "p",
+        "text": "None of this means blogging isn't important."
+      },
+      {
+        "type": "p",
+        "text": "Educational content is particularly valuable for professional service firms because potential clients often need to understand their problem before they're ready to pay someone to solve it."
+      },
+      {
+        "type": "p",
+        "text": "But every article should have a reason to exist beyond adding another URL to your website."
+      },
+      {
+        "type": "h2",
+        "text": "How AI Search Changes the Way People Research Your Business"
+      },
+      {
+        "type": "p",
+        "text": "A potential client might once have searched Google for a list of accounting firms, opened several websites, and compared their services."
+      },
+      {
+        "type": "p",
+        "text": "Today, that same person might ask an AI search platform to help them understand which type of accountant they need, what questions to ask, and which firms might be worth contacting."
+      },
+      {
+        "type": "p",
+        "text": "The way people discover businesses is changing."
+      },
+      {
+        "type": "p",
+        "text": "The need for credible information hasn't."
+      },
+      {
+        "type": "p",
+        "text": "If anything, this gives professional service firms another reason to publish useful, original material that clearly explains their expertise."
+      },
+      {
+        "type": "p",
+        "text": "A website with detailed service information, identifiable professionals, original insights, and accurate business information gives people more material to evaluate."
+      },
+      {
+        "type": "p",
+        "text": "That doesn't guarantee an AI platform will recommend the business. No SEO provider can promise that."
+      },
+      {
+        "type": "p",
+        "text": "But it creates a stronger information foundation than a website filled with generic marketing statements."
+      },
+      {
+        "type": "p",
+        "text": "My approach to [AI search optimization](/services/geo) is therefore closely tied to traditional SEO. I would rather help a business become a genuinely useful source of information than chase short-term tactics designed to influence AI-generated answers."
+      },
+      {
+        "type": "h2",
+        "text": "A Better Way to Measure SEO Performance"
+      },
+      {
+        "type": "p",
+        "text": "Imagine your website traffic falls by 15% over the next six months."
+      },
+      {
+        "type": "p",
+        "text": "At the same time, enquiries from established businesses increase, and your team starts winning more of the work it wants."
+      },
+      {
+        "type": "p",
+        "text": "Has your SEO campaign failed?"
+      },
+      {
+        "type": "p",
+        "text": "I wouldn't judge it that way based on traffic alone."
+      },
+      {
+        "type": "p",
+        "text": "Rankings, impressions, and clicks are important. I monitor them because they help explain what's happening with a website and where opportunities are developing."
+      },
+      {
+        "type": "p",
+        "text": "But they are not the final business outcome."
+      },
+      {
+        "type": "p",
+        "text": "For professional service firms, I would also want to understand:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which services are generating enquiries?",
+          "Are those enquiries coming from suitable clients?",
+          "How many become paying clients?",
+          "What is the value of those engagements?",
+          "Are we becoming more visible in the markets we want to serve?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You won’t find all these answers in Google Search Console or website analytics."
+      },
+      {
+        "type": "p",
+        "text": "Some answers come from talking directly with the people who run the business."
+      },
+      {
+        "type": "p",
+        "text": "That’s why I like working closely with business owners. Search data shows me which pages people visit, but talking with clients tells me if those visitors are becoming the right business relationships."
+      },
+      {
+        "type": "p",
+        "text": "You need both to really see the bigger picture."
+      },
+      {
+        "type": "h2",
+        "text": "What I Would Do in the First 90 Days"
+      },
+      {
+        "type": "p",
+        "text": "If I were creating an SEO strategy for an established professional service firm today, I wouldn’t always start by writing new content."
+      },
+      {
+        "type": "p",
+        "text": "I’d begin by learning about the business, reviewing its current website, and spotting the biggest gaps."
+      },
+      {
+        "type": "p",
+        "text": "In the first 30 days, I’d focus on understanding the firm’s services, ideal clients, competitors, current search visibility, and technical health of the website."
+      },
+      {
+        "type": "p",
+        "text": "The next 30 days would be about strengthening the website’s foundation. This might mean improving service pages, reorganizing navigation, fixing indexing issues, and building better internal links."
+      },
+      {
+        "type": "p",
+        "text": "By the third month, I’d look at where extra content could add the most value, which parts of the website are getting more attention, and where the business needs to build more authority."
+      },
+      {
+        "type": "p",
+        "text": "This is an example of how I might prioritize the work, not a fixed schedule or a promise of results within 90 days."
+      },
+      {
+        "type": "p",
+        "text": "Some websites already have strong foundations. Others require considerably more work."
+      },
+      {
+        "type": "p",
+        "text": "If you're planning an SEO investment, our guide to [how long SEO takes to produce results](/blog/how-long-does-seo-take) explains why those timelines differ."
+      },
+      {
+        "type": "h2",
+        "text": "Build a Website That Deserves to Be Found"
+      },
+      {
+        "type": "p",
+        "text": "I run an independent SEO consultancy. I work directly with business owners, manage the technical work behind their websites, and develop the strategies intended to grow their search visibility."
+      },
+      {
+        "type": "p",
+        "text": "One of the reasons I've chosen this approach is that I don't think good SEO can be separated from understanding the business itself."
+      },
+      {
+        "type": "p",
+        "text": "A keyword is just a phrase until you understand the person behind it."
+      },
+      {
+        "type": "p",
+        "text": "A service page is just a collection of words until it helps someone make a decision."
+      },
+      {
+        "type": "p",
+        "text": "And a website visitor is just a number until you understand what brought them there."
+      },
+      {
+        "type": "p",
+        "text": "For professional service businesses, the real opportunity isn’t just showing up in more Google searches. It’s about being a credible answer when the right person needs help."
+      },
+      {
+        "type": "p",
+        "text": "That’s the kind of search visibility that really matters."
+      },
+      {
+        "type": "h2",
+        "text": "About Scale SEO"
+      },
+      {
+        "type": "p",
+        "text": "Scale SEO is an independent search marketing consultancy founded in Calgary, Alberta, working with accounting firms, professional service providers, and established businesses in Canada and internationally."
+      },
+      {
+        "type": "p",
+        "text": "Our [ongoing SEO services](/services/seo) combine technical SEO, content development, website improvements, and authority building around each client's business objectives."
+      },
+      {
+        "type": "h2",
+        "text": "Sources & Further Reading"
+      },
+      {
+        "type": "references",
+        "items": [
+          {
+            "title": "Google Search Central — Creating Helpful, Reliable, People-First Content",
+            "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "desc": ""
+          },
+          {
+            "title": "Google Search Central — SEO Starter Guide",
+            "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+            "desc": ""
+          },
+          {
+            "title": "Google Search Central — Top Ways to Ensure Your Content Performs Well in Google's AI Experiences",
+            "href": "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search",
+            "desc": ""
+          }
+        ]
+      }
+    ]
+  },
   {
     "slug": "what-does-an-seo-agency-do-for-accountants",
     "title": "What Does an SEO Agency Actually Do for an Accounting Firm?",

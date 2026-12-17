@@ -156,7 +156,7 @@ export default function BlogPostPage({
               <span className={styles.tagGrey}>{post.readTime}</span>
             </div>
             <h1 className={styles.title}>{post.title}</h1>
-            <p className={styles.lead}>{post.description}</p>
+            <p className={styles.lead}>{post.lead ?? post.description}</p>
             <div className={styles.meta}>
               <Link href="/corbin-jensen" className={styles.byline}>
                 <span className={styles.avatar}>
