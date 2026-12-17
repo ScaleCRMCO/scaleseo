@@ -21,7 +21,7 @@ export default function PostCard({
     <Link href={`/blog/${post.slug}`} className={styles.card}>
       <div className={`${styles.image} ${cover?.fill ? styles.fill : ""}`} style={cover?.bg ? { background: cover.bg } : undefined}>
         {cover && (
-          <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 900px) 100vw, 420px" />
+          <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 900px) 100vw, 420px" style={cover.position ? { objectPosition: cover.position } : undefined} />
         )}
       </div>
       <div className={styles.body}>

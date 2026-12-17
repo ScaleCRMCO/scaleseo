@@ -3,13 +3,16 @@
 // otherwise it sits centred on navy (3D illustrations).
 // bg: colour behind a centred image when it isn't the site navy, so the
 // edges blend into the graphic's own background.
-export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string }> = {
+// position: object-position for every crop of a filled photo (e.g. "left top") when
+// a filled photo has something near its edge that must stay visible.
+export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string }> = {
   "seo-for-professional-services": {
-    src: "/images/blog-professional-services-seo-cover.webp",
+    src: "/images/blog-seo-for-professional-services-photo.webp",
     width: 1600,
     height: 1083,
-    bg: "#031B36",
-    alt: "Scale SEO corner mark on a navy background, representing SEO for professional services",
+    fill: true,
+    position: "left top",
+    alt: "Smiling professional working at a laptop and taking notes, representing SEO for professional service firms",
   },
   "what-does-an-seo-agency-do-for-accountants": {
     src: "/images/blog-what-does-an-seo-agency-do-for-accountants.webp",

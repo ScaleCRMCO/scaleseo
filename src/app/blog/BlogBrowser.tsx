@@ -46,7 +46,7 @@ export default function BlogBrowser({ posts }: { posts: PostSummary[] }) {
             </div>
             <div className={`${styles.featImg} ${cover?.fill ? styles.featFill : ""}`} style={cover?.bg ? { background: cover.bg } : undefined}>
               {cover && (
-                <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 900px) 100vw, 640px" />
+                <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 900px) 100vw, 640px" style={cover.position ? { objectPosition: cover.position } : undefined} />
               )}
             </div>
           </Link>
