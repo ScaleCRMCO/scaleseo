@@ -8,9 +8,9 @@ import { Btn } from "../sections/v3/ui";
 import styles from "./hub.module.css";
 
 export const metadata: Metadata = withShare({
-  title: { absolute: "SEO & Digital Marketing Services for Accountants | Scale SEO" },
+  title: { absolute: "SEO & Digital Marketing Services in Canada | Scale SEO" },
   description:
-    "Founder-led SEO, AI search optimization, custom web development, and Google Ads for Canadian accounting firms and CPA practices. Month-to-month terms.",
+    "Calgary-based digital marketing agency offering SEO, website development, Google Ads and AI search optimization for accounting and professional firms.",
   alternates: { canonical: "/services" },
 });
 
@@ -146,9 +146,9 @@ const servicesJsonLd = {
       "@type": "CollectionPage",
       "@id": "https://scaleseo.co/services#webpage",
       url: "https://scaleseo.co/services",
-      name: "SEO & Digital Marketing Services for Accountants | Scale SEO",
+      name: "SEO & Digital Marketing Services in Canada | Scale SEO",
       description:
-        "Founder-led SEO, AI search optimization, custom web development, and Google Ads for Canadian accounting firms and CPA practices. Month-to-month terms.",
+        "Calgary-based digital marketing agency offering SEO, website development, Google Ads and AI search optimization for accounting and professional firms.",
       isPartOf: { "@id": "https://scaleseo.co/#website" },
       about: { "@id": "https://scaleseo.co/#organization" },
       publisher: { "@id": "https://scaleseo.co/#organization" },
