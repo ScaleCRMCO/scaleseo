@@ -54,36 +54,61 @@ const results = [
 
 const faqs: FaqItem[] = [
   {
-    q: "Which service is right for my business?",
+    q: "Which digital marketing service is right for my business?",
     a: [
-      "For businesses seeking ongoing improvements in organic search, our [SEO campaigns](/services/seo) are generally the starting point.",
-      "If your website needs substantial changes, we may recommend website development alongside SEO. For businesses looking to understand specific technical or content problems, a standalone audit may be more suitable.",
+      "It all depends on what your current website is, what your business objectives are and how your prospective clients are going to find you.",
+      "For businesses looking to build long-term organic visibility, ongoing SEO is generally a good starting point. If your website needs significant improvements, we may recommend website development alongside SEO.",
+      "A standalone SEO audit can also help identify where your marketing investment would be most useful.",
     ],
   },
   {
-    q: "Can services be purchased individually?",
+    q: "Can I purchase services individually?",
     a: [
-      "Yes. We offer standalone SEO audits and website development projects, alongside ongoing SEO engagements.",
-      "Google Ads and AI search optimization can also form part of a broader strategy, depending on your requirements and the scope we agree on.",
+      "Yes. We offer standalone SEO audits, website development projects, ongoing SEO management, and Google Ads management.",
+      "Services can also be bundled into a wider search marketing strategy depending on your needs.",
     ],
   },
   {
-    q: "Do you work with accounting firms outside Calgary?",
+    q: "What is the difference between SEO and digital marketing?",
     a: [
-      "Yes. Scale SEO is headquartered in Calgary, Alberta, and works remotely with CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners.",
+      "SEO focuses on improving a website's visibility in organic search results.",
+      "Digital marketing is a broader discipline that includes SEO, paid advertising, content marketing, website development, and other activities that help businesses attract and convert customers online.",
+      "At Scale SEO, our digital marketing services are primarily focused on search and website performance.",
     ],
   },
   {
     q: "Do you work exclusively with accounting firms?",
     a: [
-      "Accounting and financial advisory firms are our primary specialization. While most of our clients are CPA practices, tax firms, and bookkeepers, we occasionally partner with select B2B professional service firms where our technical search expertise is a strong fit.",
+      "No. Accounting and financial services are our primary specialization, but we also work with consulting firms, specialist contractors, B2B companies, and other professional service businesses.",
+      "We assess each engagement based on the business's objectives and whether our expertise is a good fit.",
+    ],
+  },
+  {
+    q: "Do you work with businesses outside Calgary?",
+    a: [
+      "Yes. Scale SEO was founded in Calgary, Alberta, and works with businesses across Canada and internationally.",
+      "Our services are delivered remotely, allowing us to work directly with clients regardless of their location.",
+    ],
+  },
+  {
+    q: "Who will manage my digital marketing campaign?",
+    a: [
+      "Every engagement is managed directly by Corbin Jensen, the founder and Principal SEO Strategist of Scale SEO.",
+      "Clients communicate directly with the person responsible for their search strategy, website improvements, and ongoing campaign management.",
     ],
   },
   {
     q: "Do you require long-term contracts?",
     a: [
-      "Our ongoing SEO engagements operate month-to-month without long-term lock-in contracts.",
-      "Website development, audits, and other projects are scoped separately based on the work involved.",
+      "Our ongoing SEO engagements operate month-to-month without long-term contractual lock-ins.",
+      "Website development, SEO audits, and other standalone projects are scoped separately based on the work involved.",
+    ],
+  },
+  {
+    q: "How much do your digital marketing services cost?",
+    a: [
+      "Pricing depends on the service, project scope, existing website, and competitive requirements of your target market.",
+      "Visit our [pricing page](/pricing) for current starting rates and engagement details.",
     ],
   },
 ];
