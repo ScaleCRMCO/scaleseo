@@ -65,7 +65,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "ProfessionalService"],
+      "@type": "Organization",
       "@id": "https://scaleseo.co/#organization",
       "name": "Scale SEO",
       "url": "https://scaleseo.co/",
@@ -81,8 +81,13 @@ const jsonLd = {
       "image": {
         "@id": "https://scaleseo.co/#logo"
       },
-      "description": "Scale SEO is an independent SEO consultancy based in Calgary, Alberta, specializing in search engine optimization for accounting firms and professional service businesses. Founded in 2025 by Corbin Jensen, we provide SEO, Google Ads management, website development, technical SEO audits, and AI search optimization. We work with businesses across Canada and with select international clients, with experience across accounting, consulting, construction, and other service industries.",
+      "description": "Scale SEO is an independent digital marketing agency and SEO consultancy founded in Calgary, Alberta, Canada, in 2025 by Corbin Jensen. The company specializes in search engine optimization, website design and development, Google Ads management, SEO audits, digital marketing consulting, and AI search optimization for accounting firms, professional service providers, and established B2B businesses. Every engagement is managed directly by the founder, serving businesses across Canada and internationally.",
+      "disambiguatingDescription": "An independent, founder-led Canadian search marketing consultancy specializing in SEO and digital marketing for accounting firms and professional service businesses.",
       "foundingDate": "2025",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Calgary, Alberta, Canada"
+      },
       "founder": {
         "@id": "https://scaleseo.co/corbin-jensen#person"
       },
@@ -96,20 +101,180 @@ const jsonLd = {
       },
       "areaServed": [
         {
-          "@type": "Country",
-          "name": "Canada"
+          "@type": "City",
+          "name": "Calgary"
         },
         {
           "@type": "AdministrativeArea",
           "name": "Alberta"
         },
         {
-          "@type": "City",
-          "name": "Calgary"
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
         }
       ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Business enquiries",
+        "telephone": "+1-403-875-1110",
+        "email": "team@scaleseo.co",
+        "url": "https://scaleseo.co/contact",
+        "availableLanguage": "English"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/business-information#webpage"
+      },
+      "knowsAbout": [
+        "Search Engine Optimization",
+        "Digital Marketing",
+        "Technical SEO",
+        "Local SEO",
+        "National SEO",
+        "Google Business Profile Optimization",
+        "Content Marketing",
+        "Website Design and Development",
+        "Google Ads Management",
+        "AI Search Optimization",
+        "Generative Engine Optimization",
+        "Accounting Firm Marketing",
+        "Professional Services Marketing",
+        "B2B Digital Marketing"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "@id": "https://scaleseo.co/#service-catalog",
+        "name": "Scale SEO Digital Marketing Services",
+        "url": "https://scaleseo.co/services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/seo#service",
+              "name": "Search Engine Optimization (SEO)",
+              "serviceType": "Ongoing SEO Management",
+              "url": "https://scaleseo.co/services/seo",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local SEO",
+              "serviceType": "Local Search Engine Optimization",
+              "url": "https://scaleseo.co/services/seo",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/national-seo#service",
+              "name": "National SEO",
+              "serviceType": "National Search Engine Optimization",
+              "url": "https://scaleseo.co/services/national-seo",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/seo-audits#service",
+              "name": "SEO Audits",
+              "serviceType": "Technical and On-Page SEO Audits",
+              "url": "https://scaleseo.co/services/seo-audits",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/web-development#service",
+              "name": "Website Design and Development",
+              "serviceType": "Custom Website Design and Development",
+              "url": "https://scaleseo.co/services/web-development",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/google-ads-management#service",
+              "name": "Google Ads Management",
+              "serviceType": "Pay-Per-Click Advertising Management",
+              "url": "https://scaleseo.co/services/google-ads-management",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/services/geo#service",
+              "name": "AI Search Optimization",
+              "alternateName": "Generative Engine Optimization (GEO)",
+              "serviceType": "AI Search Optimization",
+              "url": "https://scaleseo.co/services/geo",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Marketing Consulting",
+              "serviceType": "Digital Marketing and SEO Consulting",
+              "url": "https://scaleseo.co/services",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://scaleseo.co/industries/accounting-firms#service",
+              "name": "SEO for Accounting Firms",
+              "serviceType": "Accounting Firm Search Engine Optimization",
+              "url": "https://scaleseo.co/industries/accounting-firms",
+              "provider": {
+                "@id": "https://scaleseo.co/#organization"
+              }
+            }
+          }
+        ]
+      },
       "sameAs": [
         "https://www.linkedin.com/company/scale-seo/",
+        "https://www.instagram.com/scaleseo.co/",
         "https://maps.app.goo.gl/FYWSaQ3p81VFnNcc7",
         "https://clutch.co/profile/scale-seo",
         "https://www.designrush.com/agency/profile/scale-seo",
@@ -123,29 +288,33 @@ const jsonLd = {
       "@id": "https://scaleseo.co/corbin-jensen#person",
       "name": "Corbin Jensen",
       "url": "https://scaleseo.co/corbin-jensen",
-      "jobTitle": "Founder & SEO Specialist",
+      "jobTitle": "Founder & Principal SEO Strategist",
       "image": "https://scaleseo.co/images/corbin-portrait.webp",
-      "description": "Corbin Jensen is an SEO specialist and the founder of Scale SEO, based in Calgary, Alberta. He works directly with clients on technical SEO, website development, content strategy, local SEO and structured data, with a focus on accounting firms and professional service businesses.",
+      "description": "Corbin Jensen is the founder and Principal SEO Strategist of Scale SEO, an independent Canadian digital marketing agency and SEO consultancy. He works directly with businesses in Canada and internationally on search engine optimization, technical SEO, website development, content strategy, local and national SEO, Google Ads management, structured data, and AI search optimization. His primary industry focus is accounting firms and professional service businesses.",
       "worksFor": {
         "@id": "https://scaleseo.co/#organization"
-      },
-      "workLocation": {
-        "@type": "Place",
-        "name": "Calgary, Alberta, Canada"
       },
       "knowsAbout": [
         "Search Engine Optimization",
         "Technical SEO",
         "On-Page SEO",
         "Local SEO",
+        "National SEO",
+        "Google Business Profile Optimization",
         "SEO Content Strategy",
+        "Keyword Research",
+        "SEO Competitor Analysis",
         "Website Architecture",
-        "Website Development",
+        "Website Design and Development",
         "Internal Linking",
         "Structured Data",
         "SEO Audits",
+        "Google Ads Management",
+        "AI Search Optimization",
+        "Generative Engine Optimization",
         "Professional Services SEO",
-        "SEO for Accounting Firms"
+        "SEO for Accounting Firms",
+        "B2B Digital Marketing"
       ],
       "mainEntityOfPage": {
         "@id": "https://scaleseo.co/corbin-jensen#profilepage"
@@ -159,6 +328,7 @@ const jsonLd = {
       "@id": "https://scaleseo.co/#website",
       "url": "https://scaleseo.co/",
       "name": "Scale SEO",
+      "description": "Official website of Scale SEO, an independent Canadian digital marketing agency specializing in SEO for accounting firms, professional service providers, and established businesses.",
       "publisher": {
         "@id": "https://scaleseo.co/#organization"
       },
