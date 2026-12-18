@@ -28,19 +28,7 @@
 .body li { position: relative; padding: 5px 0 5px 22px; }
 .body li::before { content: ""; position: absolute; left: 2px; top: 1em; width: 6px; height: 6px; background: #0099FF; }
 
-.facts { margin: 0; border-top: 1px solid rgba(8, 20, 35, 0.12); }
-.fact { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 14px 0; border-bottom: 1px solid rgba(8, 20, 35, 0.12); }
-.fact dt { font-size: 15px; font-weight: 600; color: #081423; }
-.fact dd { margin: 0; }
 
-.body .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.body .services li { padding: 24px; background: #F1F3F6; }
-.body .services li::before { display: none; }
-.services h3 { margin: 0 0 6px; font-size: 19px; font-weight: 600; }
-.services h3 a { text-decoration: none; }
-.price { margin: 0 0 10px !important; font-size: 15px; font-weight: 600; color: #0077CC; }
-.services li p:last-child { margin: 0; font-size: 15px; line-height: 1.55; }
-.body .columns { columns: 2; column-gap: 40px; }
 
 @media (max-width: 1000px) {
   .hero, .layout { grid-template-columns: 1fr; gap: 24px; }
@@ -50,10 +38,20 @@
 @media (max-width: 700px) {
   .hero { padding: 108px 20px 40px; }
   .layout { padding: 0 20px 80px; }
-  .fact { grid-template-columns: 1fr; gap: 2px; }
-  .body .services { grid-template-columns: 1fr; }
-  .body .columns { columns: 1; }
-}
+      }
 .body h3 { margin: 1.6em 0 0.5em; font-size: 20px; font-weight: 600; color: #081423; }
 .contactBox { display: flex; flex-direction: column; gap: 4px; margin: 2em 0 1.2em; padding: 24px 28px; background: #F1F3F6; border-left: 3px solid #0099FF; font-style: normal; }
 .contactBox strong { color: #081423; }
+
+/* Fact and key-page tables */
+.table { width: 100%; margin: 0 0 1.2em; border-collapse: collapse; border-top: 1px solid rgba(8, 20, 35, 0.12); font-size: 16px; }
+.table th, .table td { padding: 13px 0; border-bottom: 1px solid rgba(8, 20, 35, 0.12); text-align: left; vertical-align: top; }
+.table thead th { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(8, 20, 35, 0.5); }
+.table tbody th { width: 38%; padding-right: 24px; font-weight: 600; color: #081423; }
+.block { margin-bottom: 0.5em; }
+.body .more { font-size: 15px; }
+.body .note { font-size: 15px; color: rgba(8, 20, 35, 0.6); }
+@media (max-width: 700px) {
+  .table tbody th { width: 44%; padding-right: 14px; }
+  .table { font-size: 15px; }
+}

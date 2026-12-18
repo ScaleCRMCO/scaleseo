@@ -24,7 +24,7 @@ export const pageDates: Record<string, string> = {
   "/about": "2026-12-08",
   "/corbin-jensen": "2026-12-05",
   "/contact": "2026-12-06",
-  "/business-information": "2026-11-22",
+  "/business-information": "2026-12-18",
   "/accounting-seo-guide": "2026-12-07",
   "/hardest-working-seo-expert-calgary": "2026-12-08",
   "/faq": "2026-11-30",
