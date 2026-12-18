@@ -240,9 +240,9 @@ export default function ServicesPage() {
           <div className={styles.labelled}>
             <span className={styles.sideLabel}>Our services</span>
             <div>
-              <h1 className={styles.h1}>SEO &amp; Digital Marketing Services for Accounting Firms</h1>
-              <p className={styles.lead}>Practical search strategies, conversion-focused websites, and senior-level execution built for Canadian CPA practices, tax firms, and bookkeepers.</p>
-              <p className={`${v.p} ${styles.heroBody}`}>Scale SEO is an independent search consultancy based in Calgary, Alberta. We help accounting practices across Canada capture high-intent search demand&mdash;whether you need comprehensive monthly SEO, a custom website rebuild, AI search visibility, or targeted Google Ads.</p>
+              <h1 className={styles.h1}>SEO &amp; Digital Marketing Services</h1>
+              <p className={styles.lead}>We help established businesses get noticed, reach the right clients, and grow using search.</p>
+              <p className={`${v.p} ${styles.heroBody}`}>Scale SEO is an independent digital marketing agency and SEO consultancy in Calgary, Alberta. We offer SEO, website design and development, Google Ads management, and AI search optimization for accounting firms, professional service providers, and established businesses in Canada and around the world.</p>
               <ul className={styles.quick}>
                 {services.map((x) => <li key={x.href}><Link href={x.href}>/ {x.title}</Link></li>)}
               </ul>
