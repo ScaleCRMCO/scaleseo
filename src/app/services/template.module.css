@@ -210,3 +210,22 @@
 
 /* Optional second hero paragraph */
 .heroBody { margin: 16px 0 0; max-width: 56ch; }
+
+/* Case cards (Mamba-style): grey card, image, text, ruled stats, full-width button */
+.ccGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; }
+.cc { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; padding: 24px; margin-bottom: 24px; background: #F1F3F6; }
+.ccMedia { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #081423; }
+.ccMedia img { object-fit: cover; transition: transform 0.6s ease; }
+.cc:hover .ccMedia img { transform: scale(1.03); }
+.ccName { margin: 24px 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: rgba(8, 20, 35, 0.6); }
+.ccBody { margin: 0 0 12px; font-size: 16px; line-height: 1.55; color: #081423; }
+.ccStats { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 0; padding-top: 16px; }
+.ccStat { flex: 1 1 50%; display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0 16px; border-left: 1px solid rgba(8, 20, 35, 0.18); }
+.ccValue { font-size: clamp(30px, 2.6vw, 42px); font-weight: 500; line-height: 1; letter-spacing: -0.03em; color: #081423; white-space: nowrap; }
+.ccLabel { font-size: 14px; color: rgba(8, 20, 35, 0.6); }
+.ccNote { margin: 16px 0 0; font-size: 12px; line-height: 1.5; color: rgba(8, 20, 35, 0.55); }
+.ccNote:empty { margin: 0; }
+.ccBtn { display: flex; align-self: end; align-items: center; justify-content: center; gap: 10px; margin-top: 24px; padding: 16px; background: #FEFEFE; color: #081423; font-size: 15px; font-weight: 600; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.ccBtn:hover { background: #081423; color: #FEFEFE; }
+@media (max-width: 1100px) { .ccGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .ccGrid { grid-template-columns: 1fr; } }

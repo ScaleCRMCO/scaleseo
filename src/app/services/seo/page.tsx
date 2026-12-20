@@ -31,25 +31,30 @@ const included = [
 const cases = [
   {
     name: "Jensen CPA — Calgary, Canada",
-    body: [
-      "We redeveloped Jensen CPA’s website and expanded its search presence across corporate tax, bookkeeping, and fractional CFO services.",
-      "Through technical improvements, dedicated service pages, and ongoing accounting content, the firm recorded substantial growth in organic search visibility.",
-    ],
-    note: "Results compare the first and latest 30-day reporting periods, June–November 2026.",
+    body: ["We redeveloped Jensen CPA's website and built a search strategy around corporate tax, bookkeeping, and fractional CFO services. Organic clicks increased from 77 to 235 across the two 30-day reporting periods."],
+    note: "Source: Google Search Console, June 23–July 22 compared with October 19–November 17, 2026.",
     stats: [
-      { from: 0, to: 395, prefix: "+", suffix: "%", label: "Google Search Impressions" },
-      { from: 0, to: 205, prefix: "+", suffix: "%", label: "Organic Search Clicks" },
+      { from: 0, to: 395, value: "+395%", label: "Google Search impressions" },
+      { from: 0, to: 205, value: "+205%", label: "organic search clicks" },
     ],
     href: "/results/jensen-cpa",
-    cta: "View the Jensen CPA Case Study",
+    cta: "View Case Study",
     img: "/images/jensen-cpa-cover.webp",
   },
   {
+    name: "Kinsmen Consulting — Calgary, Canada",
+    body: ["We expanded the company's website around higher-value concrete services, including sport courts and commercial construction. Kinsmen secured approximately $500,000 in new projects during the campaign period."],
+    stats: [{ from: 0, to: 500000, value: "$500,000", label: "in new project revenue" }],
+    href: "/results/kinsmen-consulting",
+    cta: "View Case Study",
+    img: "/images/kinsmen-hero.webp",
+  },
+  {
     name: "Empire Accountants — Brisbane, Australia",
-    body: ["Technical SEO, service-page improvements, and accounting-focused content helped Empire Accountants improve its visibility for important business accounting and advisory searches."],
-    stats: [{ from: 5, to: 1, prefix: "Page ", suffix: "", label: "Page-One Visibility for Priority Searches" }],
+    body: ["Technical improvements, dedicated service pages, and accounting-focused content helped improve the firm's visibility for priority business accounting and advisory searches."],
+    stats: [{ from: 5, to: 1, value: "Page 5 to Page 1", label: "on Google" }],
     href: "/results/empire-accountants",
-    cta: "View the Empire Accountants Case Study",
+    cta: "View Case Study",
     img: "/images/empire-accountants-cover.webp",
   },
 ];
@@ -198,11 +203,13 @@ export default function SeoServicePage() {
         }}
         casesFirst
         cases={{
-          title: "Selected Client Results",
-          lead: "Our work is supported by real client campaigns, with measurable improvements across different industries and markets.",
-          allLabel: "View All Client Results",
+          variant: "cards",
+          label: "Selected Client Results",
+          title: "SEO Results From Real Businesses",
+          lead: "From accounting firms to commercial contractors, our work is measured against the opportunities we help businesses create through search.",
+          allLabel: "Explore All Client Results",
           items: cases,
-          note: "Results vary depending on the client, competition, and campaign requirements.",
+          note: "Individual results vary according to competition, market conditions, and the scope of each engagement.",
         }}
         afterCases={
           <section className={`${v.navy} ${v.sec}`} data-nav="dark" aria-labelledby="compare-h">

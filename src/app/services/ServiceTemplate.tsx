@@ -83,7 +83,7 @@ export type ServiceTemplateProps = {
   feature2?: ReactNode;
   splits?: { title: string; lead?: string; body: ReactNode; image: { src: string; alt: string }; cta?: { href: string; label: string } }[];
   included?: { label?: string; title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
-  cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string }[]; href: string; cta: string; img: string }[]; note?: string };
+  cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string; value?: string }[]; href: string; cta: string; img: string }[]; note?: string; variant?: "cards" };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
   process?: { title: string; lead: string; note?: string; items: { title: string; body: string | string[] }[] };
   fit?: { title: string; label: string; body: ReactNode };
@@ -118,7 +118,38 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
   );
 
   /* Case rows */
-  const casesSec = p.cases && (
+  const casesSec = p.cases?.variant === "cards" ? (
+    <section className={`${v.white} ${v.sec}`}>
+      <div className={v.wrap}>
+        <div className={v.head}>
+          <div>{p.cases.label && <span className={s.secLabel}>{p.cases.label}</span>}<h2 className={v.h2}>{p.cases.title}</h2></div>
+          <div className={v.headSide}><p className={v.p}>{p.cases.lead}</p><Btn href="/results" tone="navy">{p.cases.allLabel ?? "Explore All Client Results"}</Btn></div>
+        </div>
+        <div className={s.ccGrid}>
+          {p.cases.items.map((c) => (
+            <article key={c.href} className={s.cc}>
+              <Link href={c.href} className={s.ccMedia} tabIndex={-1} aria-hidden="true">
+                <Image src={c.img} alt="" fill sizes="(max-width: 900px) 100vw, 420px" />
+              </Link>
+              <p className={s.ccName}>{c.name}</p>
+              <div>{(Array.isArray(c.body) ? c.body : [c.body]).map((b) => <p key={b} className={s.ccBody}>{b}</p>)}</div>
+              <div className={s.ccStats}>
+                {c.stats.map((m) => (
+                  <p key={m.label} className={s.ccStat}>
+                    <span className={s.ccValue}>{m.value ?? `${m.prefix ?? ""}${m.to}${m.suffix ?? ""}`}</span>
+                    <span className={s.ccLabel}>{m.label}</span>
+                  </p>
+                ))}
+              </div>
+              <p className={s.ccNote}>{c.note}</p>
+              <Link href={c.href} className={s.ccBtn}>{c.cta} <Corner /></Link>
+            </article>
+          ))}
+        </div>
+        {p.cases.note && <p className={s.caseNote}>{p.cases.note}</p>}
+      </div>
+    </section>
+  ) : p.cases && (
       <section className={`${v.white} ${v.sec}`}>
         <div className={v.wrap}>
           <div className={v.head}>
