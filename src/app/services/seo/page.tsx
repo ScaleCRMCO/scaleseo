@@ -175,15 +175,18 @@ export default function SeoServicePage() {
         heroLead="Increase your visibility on Google and attract your ideal clients."
         heroBody="Scale SEO provides ongoing search engine optimization for accounting firms, professional service providers, and established businesses across Canada and internationally."
         heroImage={{ src: "/images/gsc-performance-mockup-3d.webp", alt: "Google Search Console performance data showing clicks and impressions growth" }}
-        statementLabel="Monthly SEO"
+        statementLabel="Our Approach"
         statementHeading
-        statement="Comprehensive SEO. Built Around Your Business."
+        statement="Good SEO Starts With Understanding Your Business."
         statementBody={[
-          "Good SEO takes more than a strategy document. We bring together technical SEO, content, website development, and authority building to improve how your business is found online.",
-          "Every engagement includes our complete SEO service, with the priorities and level of work tailored to your website, competitive market, and business goals.",
+          "Before researching keywords, we want to understand which parts of your business you want to grow.",
+          "For an accounting firm, that might mean attracting more incorporated businesses. For a contractor, it could mean securing larger commercial projects.",
+          "These decisions influence which searches we target, which pages we develop, and where we invest your SEO budget.",
+          "We then examine how people search for those services, what competing businesses are doing well, and where your website has room to improve.",
+          "The result is an SEO strategy built around the commercial opportunities most relevant to your business.",
+          "[Learn how we approach SEO for professional services](/blog/seo-for-professional-services)",
         ]}
-        statementNote="One dedicated partner. No preset packages or arbitrary deliverable limits."
-        statementNoteAfter
+        statementTags={[]}
         included={{
           label: "Our Capabilities",
           title: "What's Included in Our SEO Services?",

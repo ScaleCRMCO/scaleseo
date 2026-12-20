@@ -85,6 +85,7 @@
 .panelBody a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { .panels { grid-template-columns: 1fr; } .panel { padding: 28px 24px; } .heroMark { left: auto; right: -10%; width: 70vw; } }
 .stBody { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 32px; }
+.stBody.stStack { grid-template-columns: 1fr; gap: 16px; max-width: 64ch; }
 .explainer { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; padding-top: 72px; border-top: 1px solid rgba(8, 20, 35, 0.12); }
 .explainer > div { display: flex; flex-direction: column; gap: 20px; }
 .measures { list-style: none; margin: 8px 0; padding: 0; border-top: 1px solid rgba(8, 20, 35, 0.12); }

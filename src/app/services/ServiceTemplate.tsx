@@ -143,10 +143,11 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
             {p.statementHeading ? <h2 className={`${s.statement} ${s.statementH2}`}>{p.statement}</h2> : <p className={s.statement}>{p.statement}</p>}
             {p.statementNote && !p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
             {p.statementBody && (
-              <div className={s.stBody}>{p.statementBody.map((b) => <p key={b} className={v.p}>{b}</p>)}</div>
+              <div className={`${s.stBody} ${p.statementBody.length > 2 ? s.stStack : ""}`}>{p.statementBody.map((b) => <p key={b} className={v.p}>{withLinks(b)}</p>)}</div>
             )}
             {p.statementNote && p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
-            {(p.statementTags || p.included) && (
+            {/* Pass statementTags={[]} to hide the tags */}
+            {(p.statementTags ?? p.included?.items.map((x) => x.title) ?? []).length > 0 && (
               <ul className={s.tags}>{(p.statementTags ?? p.included!.items.map((x) => x.title)).map((t) => <li key={t}>/ {t}</li>)}</ul>
             )}
           </div>
