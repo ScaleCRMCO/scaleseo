@@ -90,10 +90,70 @@ export type ServiceTemplateProps = {
   pricing?: { title: string; price: string; unit: string; from?: string; body: string[]; points: string[]; note?: string; cta?: string };
   faqs?: { q: string; a: string[] }[];
   faqSchema?: boolean;
+  /** Show case studies straight after the hero, and the statement after "What's included". */
+  casesFirst?: boolean;
   cta: { title: string; lead: ReactNode; secondary?: { href: string; label: string } };
 };
 
 export default function ServiceTemplate(p: ServiceTemplateProps) {
+  /* Statement + "/" tags */
+  const statementSec = (
+    <section className={`${v.white} ${v.sec}`}>
+      <div className={`${v.wrap} ${s.labelled}`}>
+        <span className={s.sideLabel}>{p.statementLabel}</span>
+        <div>
+          {p.statementHeading ? <h2 className={`${s.statement} ${s.statementH2}`}>{p.statement}</h2> : <p className={s.statement}>{p.statement}</p>}
+          {p.statementNote && !p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
+          {p.statementBody && (
+            <div className={`${s.stBody} ${p.statementBody.length > 2 ? s.stStack : ""}`}>{p.statementBody.map((b) => <p key={b} className={v.p}>{withLinks(b)}</p>)}</div>
+          )}
+          {p.statementNote && p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
+          {/* Pass statementTags={[]} to hide the tags */}
+          {(p.statementTags ?? p.included?.items.map((x) => x.title) ?? []).length > 0 && (
+            <ul className={s.tags}>{(p.statementTags ?? p.included!.items.map((x) => x.title)).map((t) => <li key={t}>/ {t}</li>)}</ul>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+
+  /* Case rows */
+  const casesSec = p.cases && (
+      <section className={`${v.white} ${v.sec}`}>
+        <div className={v.wrap}>
+          <div className={v.head}>
+            <div>{p.cases.label && <span className={s.secLabel}>{p.cases.label}</span>}<h2 className={v.h2}>{p.cases.title}</h2></div>
+            <div className={v.headSide}><p className={v.p}>{p.cases.lead}</p><Btn href="/results" tone="navy">{p.cases.allLabel ?? "Explore All Client Results"}</Btn></div>
+          </div>
+          <div className={v.cases}>
+            {p.cases.items.map((c, i) => (
+              <article key={c.href} className={`${v.case} ${i % 2 ? v.caseFlip : ""}`}>
+                <Link href={c.href} className={v.caseMedia} aria-label={c.cta}>
+                  <Image src={c.img} alt={c.name} fill sizes="(max-width: 900px) 100vw, 640px" className={v.cover} />
+                </Link>
+                <div className={v.caseText}>
+                  {c.tag && <span className={s.caseTag}>{c.tag}</span>}
+                  <p className={v.small}>{c.name}</p>
+                  <div className={s.stats}>
+                    {c.stats.map((m) => (
+                      <p key={m.label} className={v.stat}>
+                        <span className={v.statValue}><CountUp from={m.from} to={m.to} prefix={m.prefix} suffix={m.suffix} /></span>
+                        <span className={v.small}>{m.label}</span>
+                      </p>
+                    ))}
+                  </div>
+                  {(Array.isArray(c.body) ? c.body : [c.body]).map((b) => <p key={b} className={v.p}>{b}</p>)}
+                  {c.note && <p className={v.small}><em>{c.note}</em></p>}
+                  <Link href={c.href} className={v.textLink}>{c.cta} <Corner /></Link>
+                </div>
+              </article>
+            ))}
+          </div>
+          {p.cases.note && <p className={s.caseNote}>{p.cases.note}</p>}
+        </div>
+      </section>
+  );
+
   return (
     <>
       {/* Hero */}
@@ -135,24 +195,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </div>
       </header>
 
-      {/* Statement + "/" tags */}
-      <section className={`${v.white} ${v.sec}`}>
-        <div className={`${v.wrap} ${s.labelled}`}>
-          <span className={s.sideLabel}>{p.statementLabel}</span>
-          <div>
-            {p.statementHeading ? <h2 className={`${s.statement} ${s.statementH2}`}>{p.statement}</h2> : <p className={s.statement}>{p.statement}</p>}
-            {p.statementNote && !p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
-            {p.statementBody && (
-              <div className={`${s.stBody} ${p.statementBody.length > 2 ? s.stStack : ""}`}>{p.statementBody.map((b) => <p key={b} className={v.p}>{withLinks(b)}</p>)}</div>
-            )}
-            {p.statementNote && p.statementNoteAfter && <p className={s.note}>{p.statementNote}</p>}
-            {/* Pass statementTags={[]} to hide the tags */}
-            {(p.statementTags ?? p.included?.items.map((x) => x.title) ?? []).length > 0 && (
-              <ul className={s.tags}>{(p.statementTags ?? p.included!.items.map((x) => x.title)).map((t) => <li key={t}>/ {t}</li>)}</ul>
-            )}
-          </div>
-        </div>
-      </section>
+      {p.casesFirst ? casesSec : statementSec}
 
       {p.top}
 
@@ -221,6 +264,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
           </div>
         </section>
       )}
+      {p.casesFirst && statementSec}
 
       {p.feature}
 
@@ -245,42 +289,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </section>
       )}
 
-      {/* Case rows */}
-      {p.cases && (
-        <section className={`${v.white} ${v.sec}`}>
-          <div className={v.wrap}>
-            <div className={v.head}>
-              <div>{p.cases.label && <span className={s.secLabel}>{p.cases.label}</span>}<h2 className={v.h2}>{p.cases.title}</h2></div>
-              <div className={v.headSide}><p className={v.p}>{p.cases.lead}</p><Btn href="/results" tone="navy">{p.cases.allLabel ?? "Explore All Client Results"}</Btn></div>
-            </div>
-            <div className={v.cases}>
-              {p.cases.items.map((c, i) => (
-                <article key={c.href} className={`${v.case} ${i % 2 ? v.caseFlip : ""}`}>
-                  <Link href={c.href} className={v.caseMedia} aria-label={c.cta}>
-                    <Image src={c.img} alt={c.name} fill sizes="(max-width: 900px) 100vw, 640px" className={v.cover} />
-                  </Link>
-                  <div className={v.caseText}>
-                    {c.tag && <span className={s.caseTag}>{c.tag}</span>}
-                    <p className={v.small}>{c.name}</p>
-                    <div className={s.stats}>
-                      {c.stats.map((m) => (
-                        <p key={m.label} className={v.stat}>
-                          <span className={v.statValue}><CountUp from={m.from} to={m.to} prefix={m.prefix} suffix={m.suffix} /></span>
-                          <span className={v.small}>{m.label}</span>
-                        </p>
-                      ))}
-                    </div>
-                    {(Array.isArray(c.body) ? c.body : [c.body]).map((b) => <p key={b} className={v.p}>{b}</p>)}
-                    {c.note && <p className={v.small}><em>{c.note}</em></p>}
-                    <Link href={c.href} className={v.textLink}>{c.cta} <Corner /></Link>
-                  </div>
-                </article>
-              ))}
-            </div>
-            {p.cases.note && <p className={s.caseNote}>{p.cases.note}</p>}
-          </div>
-        </section>
-      )}
+      {!p.casesFirst && casesSec}
 
       {p.afterCases}
 

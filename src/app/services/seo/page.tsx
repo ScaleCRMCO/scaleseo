@@ -196,6 +196,7 @@ export default function SeoServicePage() {
           note: "Every service is included. The amount of work in each area is determined by what your business needs.",
           image: { src: "/images/vancouver-aerial-bw.webp", alt: "Black and white aerial view of a downtown skyline" },
         }}
+        casesFirst
         cases={{
           title: "Selected Client Results",
           lead: "Our work is supported by real client campaigns, with measurable improvements across different industries and markets.",
