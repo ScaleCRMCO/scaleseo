@@ -9,9 +9,9 @@ import { Btn } from "../../sections/v3/ui";
 import v from "../../sections/v3/v3.module.css";
 
 export const metadata: Metadata = withShare({
-  title: { absolute: "SEO Services for Accounting Firms in Canada | Scale SEO" },
+  title: { absolute: "SEO Services & Monthly SEO Management | Scale SEO" },
   description:
-    "Founder-led SEO for Canadian accounting firms, CPA practices, and bookkeepers. Technical fixes, tax-accurate content, and AI search visibility. Month-to-month.",
+    "Founder-led SEO services from Calgary, Canada. Technical SEO, content, local SEO and ongoing website improvements for established businesses and professional firms.",
   alternates: { canonical: "/services/seo" },
 });
 
@@ -98,8 +98,8 @@ const seoJsonLd = {
       "@type": "WebPage",
       "@id": "https://scaleseo.co/services/seo#webpage",
       url: "https://scaleseo.co/services/seo",
-      name: "SEO Services for Accounting Firms in Canada | Scale SEO",
-      description: "Comprehensive monthly SEO management for Canadian accounting firms, CPA practices, and bookkeepers. Technical SEO, accounting-accurate content, and AI search visibility.",
+      name: "SEO Services & Monthly SEO Management | Scale SEO",
+      description: "Founder-led SEO services from Calgary, Canada. Technical SEO, content, local SEO and ongoing website improvements for established businesses and professional firms.",
       isPartOf: { "@id": "https://scaleseo.co/#website" },
       about: { "@id": "https://scaleseo.co/services/seo#service" },
       mainEntity: { "@id": "https://scaleseo.co/services/seo#service" },
@@ -171,8 +171,9 @@ export default function SeoServicePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seoJsonLd) }} />
       <ServiceTemplate
         crumb="SEO"
-        title="SEO Services for Accounting Firms in Canada"
-        heroLead="Turn high-intent search demand into corporate tax, bookkeeping, and fractional CFO retainers—without bloated agency packages or long-term contracts."
+        title="SEO Services for Established Businesses"
+        heroLead="Increase your visibility on Google and attract your ideal clients."
+        heroBody="Scale SEO provides ongoing search engine optimization for accounting firms, professional service providers, and established businesses across Canada and internationally."
         heroImage={{ src: "/images/gsc-performance-mockup-3d.webp", alt: "Google Search Console performance data showing clicks and impressions growth" }}
         statementLabel="Monthly SEO"
         statementHeading
