@@ -24,6 +24,21 @@ const Icon = ({ d }: { d: string }) => (
   </span>
 );
 
+// Renders [label](/path) inside a plain string as a link
+function withLinks(t: string): ReactNode {
+  const out: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(t))) {
+    if (m.index > last) out.push(t.slice(last, m.index));
+    out.push(<Link key={m.index} href={m[2]} className={v.inlineLink}>{m[1]}</Link>);
+    last = m.index + m[0].length;
+  }
+  if (last < t.length) out.push(t.slice(last));
+  return out.length ? out : t;
+}
+
 export const ICONS = {
   search: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3",
   gear: "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z",
@@ -67,7 +82,7 @@ export type ServiceTemplateProps = {
   feature?: ReactNode;
   feature2?: ReactNode;
   splits?: { title: string; lead?: string; body: ReactNode; image: { src: string; alt: string }; cta?: { href: string; label: string } }[];
-  included?: { title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
+  included?: { label?: string; title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
   cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string }[]; href: string; cta: string; img: string }[]; note?: string };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
   process?: { title: string; lead: string; note?: string; items: { title: string; body: string | string[] }[] };
@@ -180,7 +195,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         <section className={`${v.grey} ${v.sec}`}>
           <div className={v.wrap}>
             <div className={s.accHead}>
-              <h2 className={v.h2}>{p.included.title}</h2>
+              <div>{p.included.label && <span className={s.secLabel}>{p.included.label}</span>}<h2 className={v.h2}>{p.included.title}</h2></div>
               <p className={v.p}>{p.included.lead}</p>
             </div>
             <div className={s.accGrid}>
@@ -192,7 +207,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
                       <h3 className={s.itemTitle}>{x.title}</h3>
                       <span className={s.plus} aria-hidden="true" />
                     </summary>
-                    <div className={s.itemBody}>{(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b} className={v.p}>{b}</p>)}</div>
+                    <div className={s.itemBody}>{(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b} className={v.p}>{withLinks(b)}</p>)}</div>
                   </details>
                 ))}
               </div>

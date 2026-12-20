@@ -19,13 +19,13 @@ export const metadata: Metadata = withShare({
 /* === Content ============================================================ */
 
 const included = [
-  { title: "SEO Strategy & Research", icon: "search", body: "We map out the exact high-intent terms business owners use when switching accountants, structuring a corporate sale, or hiring a fractional CFO—prioritizing the services with your highest lifetime retainer value." },
-  { title: "Technical SEO", icon: "gear", body: "Accounting firm websites often suffer from bloated templates, slow load speeds, and buried service pages. We clean up your site architecture, fix crawl errors, and structure your code so Google indexes your core practice areas fast." },
-  { title: "On-Page SEO & Content Strategy", icon: "page", body: "We build dedicated, conversion-focused pages for corporate tax, assurance, bookkeeping, and advisory services. Every page is written with accurate Canadian accounting terminology—never generic AI filler that puts your firm’s reputation at risk." },
-  { title: "Local & National SEO", icon: "pin", body: "Whether you want to dominate local search in Calgary, Toronto, or Vancouver, or attract cross-border and national corporate clients, we align your Google Business Profile and location pages with where your best clients operate." },
-  { title: "Digital PR & Authority Development", icon: "megaphone", body: "Trust signals drive rankings in financial niches. We earn credible mentions and authoritative backlinks from Canadian business publications, financial directories, and industry resources—never spammy link farms." },
-  { title: "AI Search Optimization", icon: "spark", body: "Business owners increasingly ask ChatGPT, Perplexity, and Google AI Overviews for accountant recommendations. We structure your entity data and authority signals so AI platforms cite your firm as a trusted choice." },
-  { title: "Website Improvements & Reporting", icon: "chart", body: ["SEO often requires changes to the website itself.", "We handle ongoing page development, technical improvements, and content updates as part of your campaign.", "We also monitor rankings, search visibility, organic traffic, and enquiries where tracking is available, using that information to guide the next priorities."] },
+  { title: "SEO Strategy & Research", icon: "search", body: "We analyze how prospective clients search for your services, evaluate competitors, and prioritize opportunities based on search intent, commercial value, and current visibility." },
+  { title: "Technical SEO", icon: "gear", body: "We identify and resolve issues with crawling, indexing, site architecture, page performance, and structured data. Where possible, we implement technical improvements directly." },
+  { title: "On-Page SEO & Content Development", icon: "page", body: "We create and enhance service pages, industry resources, case studies, and educational articles to showcase your expertise and support informed client decisions." },
+  { title: "Local & National SEO", icon: "pin", body: "We increase your visibility in target markets through Google Business Profile optimization, local search analysis, geographic content, and [national SEO strategies](/services/national-seo)." },
+  { title: "Digital PR & Authority Building", icon: "megaphone", body: "We secure opportunities for editorial coverage, industry mentions, directory listings, and backlinks to strengthen your online reputation." },
+  { title: "AI Search Optimization", icon: "spark", body: "We integrate [AI search optimization](/services/geo) into your campaign using original content, accurate business information, structured data, and enhanced website accessibility." },
+  { title: "Website Improvements & Reporting", icon: "chart", body: "We continuously improve your website and monitor search visibility, organic traffic, rankings, and inquiries. Performance data guides our next steps." },
 ];
 
 const cases = [
@@ -185,8 +185,9 @@ export default function SeoServicePage() {
         statementNote="One dedicated partner. No preset packages or arbitrary deliverable limits."
         statementNoteAfter
         included={{
-          title: "What’s Included in Our SEO Campaigns?",
-          lead: "We manage the work behind your search performance, from the initial research through to implementation and ongoing improvements.",
+          label: "Our Capabilities",
+          title: "What's Included in Our SEO Services?",
+          lead: "We manage your SEO from the research and strategy stage through to implementation, measurement and ongoing development.",
           items: included,
           note: "Every service is included. The amount of work in each area is determined by what your business needs.",
           image: { src: "/images/vancouver-aerial-bw.webp", alt: "Black and white aerial view of a downtown skyline" },
