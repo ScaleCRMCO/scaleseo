@@ -198,7 +198,7 @@ export default function SeoServicePage() {
           variant: "cards",
           label: "Selected Client Results",
           title: "SEO Results From Real Businesses",
-          lead: "From accounting firms to commercial contractors, our work is measured against the opportunities we help businesses create through search.",
+          lead: "Explore how we've improved organic search visibility and supported client acquisition for established businesses in Canada and internationally.",
           allLabel: "Explore All Client Results",
           items: cases,
           note: "Individual results vary according to competition, market conditions, and the scope of each engagement.",
