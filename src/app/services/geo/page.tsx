@@ -43,38 +43,43 @@ export const metadata: Metadata = withShare({
 
 const included: { title: string; icon: string; body: string[] }[] = [
   {
-    title: "AI Search Visibility & Research",
+    title: "AI Search Visibility & Competitor Research",
     icon: "search",
     body: [
-      "We review how your business and its services appear across relevant AI-powered search experiences.",
-      "This helps identify opportunities to improve your website’s content, strengthen business information, and address topics potential customers are researching.",
+      "We investigate how AI platforms respond to questions potential clients ask about your industry and services.",
+      "We review which businesses appear, what sources are referenced, how competitors are described, and where your business may be overlooked or inaccurately represented.",
     ],
   },
   {
-    title: "Website Content & Structure",
+    title: "Content Strategy & Development",
     icon: "page",
     body: [
-      "AI search optimization starts with useful information.",
-      "We improve important service pages, supporting content, headings, and internal links so your website clearly explains what your business does and who it helps.",
-      "Where appropriate, we also develop new pages that address genuine customer questions and relevant search opportunities.",
+      "We develop service pages, educational resources, case studies, and original insights that answer the questions prospective clients ask when researching and comparing businesses.",
+      "Our work is built on your professional knowledge, your customer experience and your industry expertise.",
     ],
   },
   {
     title: "Technical SEO & Structured Data",
     icon: "gear",
     body: [
-      "Your website needs to be accessible to search engines before its information can be discovered.",
-      "We review crawling and indexing issues, website architecture, and relevant structured data. This can include information about your organization, services, people, and published content.",
-      "Structured data helps describe your website’s information, but it doesn’t guarantee AI citations.",
+      "We review website accessibility, crawling, indexing, internal linking, and structured data to help search engines discover and interpret important information about your business.",
+      "Where improvements are required, we implement them directly on your website.",
     ],
   },
   {
-    title: "Business Expertise & Trust",
+    title: "Brand Authority & Business Information",
     icon: "building",
     body: [
-      "For professional service businesses, knowing who provides a service is often as important as understanding the service itself.",
-      "We strengthen company information, author profiles, service descriptions, and relevant supporting evidence to make your business’s experience and expertise clearer.",
-      "This work is based on accurate information about your business, not manufactured credentials or artificial authority signals.",
+      "We strengthen the consistency and credibility of your business information across your website, professional profiles, industry directories, and relevant third-party publications.",
+      "This includes how your company, services, locations, qualifications, and key people are represented online.",
+    ],
+  },
+  {
+    title: "AI Search Monitoring",
+    icon: "chart",
+    body: [
+      "We monitor a selection of commercially relevant questions across AI search platforms, reviewing changes in brand mentions, citations, competitor visibility, and the accuracy of generated answers.",
+      "These findings help guide ongoing improvements to your search strategy.",
     ],
   },
 ];
@@ -174,14 +179,14 @@ const geoJsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "AI Search Visibility & Research"
+              "name": "AI Search Visibility & Competitor Research"
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Website Content & Structure Optimization"
+              "name": "Content Strategy & Development"
             }
           },
           {
@@ -195,7 +200,14 @@ const geoJsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Business Expertise & Trust Optimization"
+              "name": "Brand Authority & Business Information"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Search Monitoring"
             }
           }
         ]
@@ -260,8 +272,8 @@ export default function GeoServicePage() {
           ),
         }}
         included={{
-          title: "What\u2019s Included in AI Search Optimization?",
-          lead: "We improve the website and business information you control, so AI-powered search can better understand what your business does and who it helps.",
+          title: "What\u2019s Included in Our GEO Services?",
+          lead: "We blend technical SEO, original content creation and brand research to improve the information about your business that\u2019s out there on the web.",
           items: included,
           image: { src: "/images/calgary-skyline-bw.webp", alt: "Black and white panorama of the downtown Calgary skyline" },
         }}

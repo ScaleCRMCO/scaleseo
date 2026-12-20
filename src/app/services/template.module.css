@@ -35,6 +35,7 @@
 .plus::after { transform: rotate(90deg); }
 .item[open] .plus::after { transform: rotate(0); }
 .itemBody { padding: 0 28px 28px 90px; }
+.itemBody p + p { margin-top: 12px; }
 .accImg { position: sticky; top: 104px; aspect-ratio: 4 / 5; overflow: hidden; background: #081423; }
 .accImg img { object-fit: cover; }
 
