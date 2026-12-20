@@ -103,11 +103,14 @@
 .bleed .heroGrid { align-items: end; }
 .bleed .heroText { padding-bottom: 96px; }
 .bleed .heroMedia { display: flex; justify-content: center; align-items: flex-end; }
-.bleed .heroImg { aspect-ratio: auto; display: block; }
-.bleed .heroMedia { margin-top: -40px; }
-.bleed .heroImg img { display: block; width: auto; height: auto; max-height: 720px; max-width: none; }
-.bleed .heroMark { left: 50%; top: 52%; transform: translate(-38%, -50%); width: min(40vw, 540px); }
-@media (max-width: 900px) { .bleed .heroText { padding-bottom: 32px; } .bleed .heroMedia { margin-top: 0; } .bleed .heroImg img { max-height: 420px; max-width: 100%; } .bleed .heroMark { width: 80vw; } }
+.bleed .heroImg { aspect-ratio: auto; display: flex; justify-content: center; width: 100%; }
+.bleed .heroMedia { position: static; margin-top: -40px; }
+.bleed { position: relative; overflow: hidden; }
+/* Explicit width (not auto): on high-density screens the optimizer can serve a
+   smaller file than the srcset label claims, which shrinks an auto-sized image. */
+.bleed .heroImg img { display: block; width: min(512px, 100%); height: auto; aspect-ratio: 747 / 1052; }
+.bleed .heroMark { left: auto; right: max(40px, calc((100% - 1280px) / 2 + 20px)); top: calc(50% + 36px); transform: translateY(-50%); width: min(34vw, 440px); }
+@media (max-width: 900px) { .bleed .heroText { padding-bottom: 32px; } .bleed .heroMedia { margin-top: 0; } .bleed .heroImg img { width: min(290px, 80%); } .bleed .heroMark { width: 70vw; right: -10%; top: auto; bottom: 40px; transform: none; } }
 
 .mkTitle { max-width: 22ch; margin-bottom: 56px !important; }
 .mkRow { display: grid; grid-template-columns: 0.9fr 1fr 1fr 1fr; }
