@@ -85,7 +85,7 @@ export type ServiceTemplateProps = {
   included?: { label?: string; title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
   cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string; value?: string }[]; href: string; cta: string; img: string }[]; note?: string; variant?: "cards" };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
-  process?: { title: string; lead: string; note?: string; items: { title: string; body: string | string[] }[] };
+  process?: { label?: string; title: string; lead?: string; note?: string; variant?: "rows"; items: { title: string; body: string | string[] }[] };
   fit?: { title: string; label: string; body: ReactNode };
   pricing?: { title: string; price: string; unit: string; from?: string; body: string[]; points: string[]; note?: string; cta?: string };
   faqs?: { q: string; a: string[] }[];
@@ -346,8 +346,30 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </section>
       )}
 
+      {/* Process — numbered rows */}
+      {p.process?.variant === "rows" && (
+        <section className={`${v.white} ${v.sec}`}>
+          <div className={`${v.wrap} ${s.prGrid}`}>
+            <div className={s.prHead}>
+              {p.process.label && <span className={s.secLabel}>{p.process.label}</span>}
+              <h2 className={v.h2}>{p.process.title}</h2>
+              {p.process.lead && <p className={v.p}>{p.process.lead}</p>}
+            </div>
+            <ol className={s.prList}>
+              {p.process.items.map((x, i) => (
+                <li key={x.title} className={s.prRow}>
+                  <span className={s.prNum}>{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className={s.prTitle}>{x.title}</h3>
+                  <div className={s.prBody}>{(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b} className={v.p}>{b}</p>)}</div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
       {/* Process timeline */}
-      {p.process && (
+      {p.process && p.process.variant !== "rows" && (
         <section className={`${v.white} ${v.sec}`}>
           <div className={v.wrap}>
             <div className={v.head}>

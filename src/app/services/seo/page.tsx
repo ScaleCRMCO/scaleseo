@@ -69,16 +69,9 @@ const COMPARE: [string, string, string][] = [
 ];
 
 const process = [
-  { title: "Audit & Commercial Roadmap", body: "We audit your website, technical health, local competitors, and current search footprint. From there, we prioritize the highest-margin practice areas you want to grow—whether that is corporate tax, assurance, bookkeeping, or fractional CFO work." },
-  { title: "Direct Execution", body: "We rebuild service pages, write accounting-accurate content, fix technical bottlenecks, and build authoritative references. We handle the implementation directly so your partners and staff never get stuck with a homework list." },
-  { title: "Biweekly Strategy & Refinement", body: "We track qualified enquiries, keyword movement, and AI search citations, reviewing progress on biweekly strategy calls. As your firm’s capacity and seasonal tax priorities shift, we adjust the campaign to match." },
-];
-
-const pricingPoints = [
-  "Month-to-month agreements without long-term lock-ins",
-  "Direct communication and biweekly strategy calls",
-  "Strategy, implementation, and ongoing performance reporting",
-  "Full ownership of your website, content, and accounts",
+  { title: "Initial Research & Planning", body: "We start with a comprehensive review of your website, competitors, search performance, and business objectives. We then set performance benchmarks and create a prioritized SEO roadmap." },
+  { title: "Monthly Implementation", body: ["We implement technical improvements, develop content, update your website, and build authority as outlined in your strategy.", "We do not set fixed monthly content quotas. Your campaign adapts to the opportunities and challenges we identify."] },
+  { title: "Reporting & Strategy Calls", body: ["Every two weeks, we meet to review completed work, discuss search performance, and set upcoming priorities.", "You will have direct access to your SEO strategist throughout the engagement and retain full ownership of your website, content, and accounts."] },
 ];
 
 const faqs: FaqItem[] = [
@@ -198,7 +191,6 @@ export default function SeoServicePage() {
           title: "What's Included in Our SEO Services?",
           lead: "We manage your SEO from the research and strategy stage through to implementation, measurement and ongoing development.",
           items: included,
-          note: "Every service is included. The amount of work in each area is determined by what your business needs.",
           image: { src: "/images/vancouver-aerial-bw.webp", alt: "Black and white aerial view of a downtown skyline" },
         }}
         casesFirst
@@ -232,7 +224,7 @@ export default function SeoServicePage() {
             </div>
           </section>
         }
-        process={{ title: "How We Work", lead: "Every campaign starts with a clear commercial roadmap. From there, we execute the technical, content, and authority work needed to bring in higher-value retainers.", items: process }}
+        process={{ variant: "rows", label: "Working With Scale SEO", title: "What to Expect From Your SEO Campaign", items: process }}
         feature2={
           <section className={`${v.grey} ${v.sec}`}>
             <div className={`${v.wrap} ${tpl.perGrid}`}>
@@ -268,15 +260,6 @@ export default function SeoServicePage() {
               <p>If you only need a one-time technical assessment before committing to a monthly retainer, we also offer standalone <Link href="/services/seo-audits">SEO Audits</Link>.</p>
             </>
           ),
-        }}
-        pricing={{
-          title: "Monthly SEO Pricing",
-          price: "$3,000 CAD",
-          unit: "per month",
-          body: ["One comprehensive SEO engagement, individually scoped around your website, market, and business priorities.", "Every client receives our full SEO service, with the level of work in each area determined by the agreed scope."],
-          points: pricingPoints,
-          note: "Plus applicable taxes. Major website rebuilds and separately approved third-party expenses are quoted independently.",
-          cta: "View Our Pricing",
         }}
         faqs={faqs}
         faqSchema={false}
