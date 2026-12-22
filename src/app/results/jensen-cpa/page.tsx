@@ -21,6 +21,7 @@ const toc = [
   ["challenge", "The Challenge"],
   ["strategy", "The Strategy & Implementation"],
   ["results", "The Results"],
+  ["ai-search-performance", "AI Search Visibility & Performance"],
   ["different", "What Made This Campaign Different?"],
   ["by", "Strategy & Implementation by Corbin Jensen"],
 ];
@@ -156,10 +157,11 @@ export default function JensenCpaCaseStudy() {
         <article className={styles.body}>
           <section className={styles.highlights} aria-label="Results at a glance">
             <h3 className={styles.hlLabel}>Results at a Glance</h3>
-            <div className={styles.stats}>
+            <div className={`${styles.stats} ${styles.stats2}`}>
               <div className={styles.stat}><span className={styles.statValue}>+395%</span><span className={styles.statLabel}>Google Search impressions</span></div>
               <div className={styles.stat}><span className={styles.statValue}>+205%</span><span className={styles.statLabel}>Organic search clicks</span></div>
               <div className={styles.stat}><span className={styles.statValue}>~25 pages</span><span className={styles.statLabel}>Added through website redevelopment and ongoing SEO</span></div>
+              <div className={styles.stat}><span className={styles.statValue}>+4,594%</span><span className={styles.statLabel}>Google AI Search Impressions</span><span className={styles.statNote}>First vs. latest 30-day reporting periods, June&ndash;December 2026.</span></div>
             </div>
             <p className={styles.hlNote}><em>Search performance compares the first and latest 30-day periods in Google Search Console, June&ndash;November 2026.</em></p>
           </section>
@@ -264,6 +266,43 @@ export default function JensenCpaCaseStudy() {
           </ul>
           <p>These results show how dedicated service pages and relevant accounting content can expand a firm&rsquo;s search presence beyond its homepage.</p>
           <p>They also provide a foundation for continuing to attract prospective clients researching specific accounting needs.</p>
+
+          <h2 id="ai-search-performance">AI Search Visibility &amp; Performance</h2>
+          <p>As Jensen CPA&rsquo;s website expanded, its visibility across Google AI Overviews and AI Mode grew considerably.</p>
+          <p>Our content strategy focused on the questions incorporated business owners ask about Canadian corporate tax, shareholder compensation, business structures, and tax planning.</p>
+          <p>Many of these resources have since appeared in Google&rsquo;s AI-generated search experiences.</p>
+          <h3>+4,594% AI Search Impressions</h3>
+          <p>Impressions increased from 208 to 9,764 when comparing the first and latest 30-day reporting periods.</p>
+          <h3>+1,800% AI Search Clicks</h3>
+          <p>Website clicks from Google&rsquo;s AI search features increased from 4 to 76 over the same periods.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Metric</th><th scope="col" className={styles.num2}>First 30 Days</th><th scope="col" className={styles.num2}>Latest 30 Days</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">AI search impressions</th><td className={styles.num2}>208</td><td className={styles.num2}>9,764</td></tr>
+                <tr><th scope="row">AI search clicks</th><td className={styles.num2}>4</td><td className={styles.num2}>76</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className={styles.note}><em>Source: Google Search Console &mdash; Generative AI Performance, June 23&ndash;July 22 compared with November 21&ndash;December 20, 2026.</em></p>
+          <h3>Which Content Performed Best?</h3>
+          <p>Across the full reporting period, Jensen CPA recorded 24,550 AI search impressions and 202 website clicks.</p>
+          <p>Several specialist tax articles contributed to this visibility.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Educational Resource</th><th scope="col" className={styles.num2}>AI Search Impressions</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">The Passive Investment Income Trap</th><td className={styles.num2}>3,764</td></tr>
+                <tr><th scope="row">Corporate Tax Rates in Alberta</th><td className={styles.num2}>3,723</td></tr>
+                <tr><th scope="row">Section 85 Rollovers in Alberta</th><td className={styles.num2}>2,699</td></tr>
+                <tr><th scope="row">Sole Proprietorship vs. Corporation</th><td className={styles.num2}>2,400</td></tr>
+                <tr><th scope="row">Small Business Tax Deductions</th><td className={styles.num2}>1,923</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>These results illustrate how developing detailed, industry-specific resources can extend a firm&rsquo;s visibility into AI-powered search.</p>
+          <p><Link href="/services/geo">AI search optimization</Link> remains part of Jensen CPA&rsquo;s ongoing SEO strategy, alongside technical improvements, commercial page development, and educational content.</p>
+          <p className={styles.note}><em>Full reporting period: June 23&ndash;December 20, 2026.</em></p>
 
           <figure className={styles.review}>
             <svg className={styles.reviewMark} viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V21C0 9.6 6.4 2.4 18 0l2 5.4C13.4 7.6 10.4 11.6 10 17h9v19H0zm28 0V21C28 9.6 34.4 2.4 46 0l2 5.4C41.4 7.6 38.4 11.6 38 17h9v19H28z" fill="currentColor" /></svg>

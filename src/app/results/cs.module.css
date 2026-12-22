@@ -39,6 +39,9 @@
 .stat { display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 1px solid rgba(8, 20, 35, 0.12); }
 .statValue { font-size: clamp(32px, 3.2vw, 46px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; color: #0077CC; }
 .statLabel { font-size: 15px; line-height: 1.4; color: rgba(8, 20, 35, 0.7); }
+.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 600px) { .stats2 { grid-template-columns: 1fr; } }
+.statNote { font-size: 12px; line-height: 1.4; color: rgba(8, 20, 35, 0.5); }
 
 /* Body */
 .body { font-size: 18px; line-height: 1.7; color: rgba(8, 20, 35, 0.8); }
@@ -57,7 +60,10 @@
 .figure figcaption { margin-top: 12px; font-size: 14px; color: rgba(8, 20, 35, 0.6); }
 .table { width: 100%; margin: 8px 0 1.4em; border-collapse: collapse; font-size: 16px; }
 .table th { padding: 12px 16px; background: #081423; color: #FEFEFE; text-align: left; font-weight: 600; }
-.table td { padding: 12px 16px; border-bottom: 1px solid rgba(8, 20, 35, 0.12); }
+.table td, .table tbody th { padding: 12px 16px; border-bottom: 1px solid rgba(8, 20, 35, 0.12); }
+.table tbody th { background: transparent; color: inherit; font-weight: 400; text-align: left; }
+.table tr:nth-child(even) th[scope="row"] { background: #F1F3F6; }
+.tableWrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .table tr:nth-child(even) td { background: #F1F3F6; }
 .note { margin-top: 2em !important; padding: 18px 20px; background: #F1F3F6; font-size: 14px; line-height: 1.55; color: rgba(8, 20, 35, 0.65); }
 
