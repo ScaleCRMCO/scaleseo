@@ -21,10 +21,12 @@ const BOOKING_URL = "https://cal.com/corbinjensen-scaleseo/30min";
 const LINKEDIN_URL = "https://www.linkedin.com/in/corbin-jensen-seo/";
 
 const expertise: [string, string][] = [
-  ["Technical SEO", "Website crawling, indexing, structured data, internal linking, redirects, and technical improvements."],
-  ["Content & Search Strategy", "Keyword research, service-page development, competitor analysis, and useful content built around customer search intent."],
-  ["Local SEO", "Google Business Profile optimization, geographic targeting, local service pages, and local search visibility."],
-  ["Website Development", "Building and improving websites, including their structure, content, navigation, and technical foundations."],
+  ["Technical SEO", "Website crawling and indexing, site architecture, internal linking, structured data, redirects, canonicalization, and technical performance analysis."],
+  ["SEO & Content Strategy", "Commercial keyword research, competitor analysis, search intent, service-page development, and the creation of educational resources informed by industry expertise."],
+  ["Local & National SEO", "Google Business Profile optimization, geographic ranking analysis, local search strategies, and organic search development for businesses operating across multiple markets."],
+  ["Website Design & Development", "Website planning, custom development, content management, and search-friendly website architecture, including experience with Webflow, WordPress, and custom-coded Next.js websites."],
+  ["AI Search Optimization", "Research into how businesses appear across AI-powered search experiences, including AI visibility analysis, business information consistency, content development, and measurement through Google Search Console."],
+  ["Google Ads Management", "Paid search campaign development, commercial keyword targeting, conversion tracking, advertising budget management, and ongoing campaign optimization."],
 ];
 
 const work: Case[] = [
@@ -137,15 +139,15 @@ export default function CorbinJensenPage() {
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Corbin Jensen" }]} schema={false} />
           </div>
           <div className={about.labelled}>
-            <span className={about.sideLabel}>Founder bio</span>
+            <span className={about.sideLabel}>Founder Biography</span>
             <div>
               <h1 className={v.h2}>Corbin Jensen</h1>
-              <p className={about.role}><em>Founder &amp; SEO Specialist at Scale SEO</em></p>
+              <p className={about.role}><em>Founder &amp; Principal SEO Strategist at Scale SEO</em></p>
               <div className={about.founderGrid}>
                 <div className={about.founderText}>
-                  <p className={v.p}>Corbin Jensen is the founder of Scale SEO, an independent SEO consultancy based in Calgary, Alberta.</p>
-                  <p className={v.p}>He works directly with professional service and B2B businesses across Canada and internationally, helping them improve their Google Search visibility through technical SEO, content strategy, website development, and ongoing optimization.</p>
-                  <p className={v.p}>His experience includes working with accounting firms, consultants, contractors, and local service businesses in Canadian and Australian markets.</p>
+                  <p className={v.p}>Corbin Jensen is a Canadian SEO strategist and founder of <Link href="/" className={v.inlineLink} style={{ color: "#FEFEFE" }}>Scale SEO</Link>, an independent digital marketing consultancy based in Calgary, Alberta.</p>
+                  <p className={v.p}>He specializes in SEO, website development, and digital marketing for accounting firms, professional service providers, and established businesses.</p>
+                  <p className={v.p}>He works across Canadian and Australian markets, combining technical SEO, commercial search strategy, and website development.</p>
                   <blockquote className={v.quote}>
                     <p>&ldquo;I believe good SEO starts with understanding the business, not simply creating a list of keywords.&rdquo;</p>
                   </blockquote>
@@ -156,10 +158,10 @@ export default function CorbinJensenPage() {
                 </div>
                 <figure className={about.card}>
                   <div className={about.cardImg}>
-                    <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and SEO specialist at Scale SEO" fill priority sizes="(max-width: 900px) 90vw, 360px" />
+                    <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder and Principal SEO Strategist at Scale SEO" fill priority sizes="(max-width: 900px) 90vw, 360px" />
                   </div>
                   <figcaption>
-                    <span className={v.small}>Founder &amp; SEO Specialist</span>
+                    <span className={v.small}>Founder &amp; Principal SEO Strategist</span>
                     <strong>Corbin Jensen</strong>
                   </figcaption>
                   <div className={about.cardBtns}>
@@ -188,10 +190,10 @@ export default function CorbinJensenPage() {
 
       {/* Expertise — ruled numbered rows */}
       <section className={styles.sec}>
-        <div className={styles.side}><span className={styles.sideLabel}>Areas of expertise</span></div>
+        <div className={styles.side}><span className={styles.sideLabel}>Professional Expertise</span></div>
         <div>
           <h2 className={styles.h2}>Areas of Expertise</h2>
-          <p className={styles.lead}>Corbin&rsquo;s work covers the technical, content, and website development elements of SEO.</p>
+          <p className={styles.lead}>Corbin&rsquo;s experience covers the technical and commercial disciplines involved in building and growing business websites.</p>
           <ol className={styles.rows}>
             {expertise.map(([title, body], i) => (
               <li key={title}>
@@ -201,7 +203,6 @@ export default function CorbinJensenPage() {
               </li>
             ))}
           </ol>
-          <p className={styles.note}>His approach combines SEO research with direct implementation, helping businesses move beyond recommendations and make practical improvements to their websites.</p>
         </div>
       </section>
 
