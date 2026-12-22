@@ -180,7 +180,7 @@ export default function CorbinJensenPage() {
         <div className={styles.side}><span className={styles.sideLabel}>Background</span></div>
         <div className={styles.col}>
           <h2 className={styles.h2}>Professional Background &amp; Experience</h2>
-          <p className={styles.lead}>Originally from Calgary, Alberta, Corbin began his career in search marketing while living in Australia.</p>
+          <p>Originally from Calgary, Alberta, Corbin began his career in search marketing while living in Australia.</p>
           <p>His initial clients were Australian businesses seeking greater visibility on Google and more website enquiries. Collaborating directly with business owners provided hands-on experience in website development, local search optimization, content strategy, and the commercial aspects of online business growth.</p>
           <p>In 2025, Corbin founded Scale SEO in Calgary and continued serving clients in Australia.</p>
           <p>As his client base grew in both countries, Corbin developed a strong interest in how accounting firms and professional service businesses attract new clients.</p>
