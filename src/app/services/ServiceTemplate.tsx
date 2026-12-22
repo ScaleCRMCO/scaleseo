@@ -86,7 +86,7 @@ export type ServiceTemplateProps = {
   cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string; value?: string }[]; href: string; cta: string; img: string }[]; note?: string; variant?: "cards" };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
   process?: { label?: string; title: string; lead?: string; note?: string; variant?: "rows"; items: { title: string; body: string | string[] }[] };
-  fit?: { title: string; label: string; body: ReactNode };
+  fit?: { eyebrow?: string; title: string; label: string; body: ReactNode };
   pricing?: { title: string; price: string; unit: string; from?: string; body: string[]; points: string[]; note?: string; cta?: string };
   faqs?: { q: string; a: string[] }[];
   faqSchema?: boolean;
@@ -404,7 +404,9 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
             )}
             {p.fit && (
               <div className={s.fit}>
-                <h2 className={v.h2}>{p.fit.title}</h2>
+                {p.fit.eyebrow ? (
+                  <div className={s.fitHead}><span className={s.secLabel}>{p.fit.eyebrow}</span><h2 className={v.h2}>{p.fit.title}</h2></div>
+                ) : <h2 className={v.h2}>{p.fit.title}</h2>}
                 <p className={s.fitLabel}>{p.fit.label}</p>
                 <div className={s.fitBody}>{p.fit.body}</div>
               </div>

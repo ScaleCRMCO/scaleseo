@@ -95,9 +95,9 @@
 @media (max-width: 900px) { .stBody, .explainer, .measures li { grid-template-columns: 1fr; gap: 16px; } }
 .fitSolo { grid-template-columns: 1fr; }
 .fitSolo > .fit { display: grid; grid-template-columns: 1fr 1.6fr; column-gap: 64px; row-gap: 20px; align-items: start; }
-.fitSolo > .fit > h2 { grid-row: span 2; }
-.fitSolo > .fit > :not(h2) { grid-column: 2; }
-@media (max-width: 900px) { .fitSolo > .fit { grid-template-columns: 1fr; } .fitSolo > .fit > :not(h2) { grid-column: 1; } }
+.fitSolo > .fit > h2, .fitSolo > .fit > .fitHead { grid-row: span 2; }
+.fitSolo > .fit > :not(h2):not(.fitHead) { grid-column: 2; }
+@media (max-width: 900px) { .fitSolo > .fit { grid-template-columns: 1fr; } .fitSolo > .fit > :not(h2):not(.fitHead) { grid-column: 1; } }
 
 /* Bleed hero: image sits on the bottom edge of the navy band */
 .bleed { padding-bottom: 0; }

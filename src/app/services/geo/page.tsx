@@ -85,9 +85,10 @@ const included: { title: string; icon: string; body: string[] }[] = [
 ];
 
 const measures: [string, string][] = [
-  ["AI citations and mentions", "Whether your business or website appears in relevant AI-generated answers."],
-  ["AI referral traffic", "Visits arriving from identifiable AI platforms, where analytics data is available."],
-  ["Organic search performance", "Search visibility, website traffic, enquiries, and conversions associated with the wider SEO strategy."],
+  ["Brand Mentions", "We track how often your business shows up in the AI-generated answers we monitor and compare this with your competitors."],
+  ["Website Citations", "We look at which pages and external sources AI platforms reference when answering questions related to your services."],
+  ["AI Referral Traffic", "We measure website visits and inquiries that come from AI platforms, when analytics and conversion tracking make this possible."],
+  ["Accuracy & Representation", "Whether AI platforms accurately describe your business, services, expertise, and geographic markets."],
 ];
 
 const faqs: FaqItem[] = [
@@ -271,14 +272,15 @@ export default function GeoServicePage() {
           })),
         }}
         fit={{
-          title: "How Do You Measure AI Search Visibility?",
-          label: "AI search doesn\u2019t work exactly like traditional Google rankings, so we look at several indicators.",
+          eyebrow: "Performance & Reporting",
+          title: "How We Measure AI Search Visibility",
+          label: "AI-generated answers vary based on the question, platform, location, and context. To measure performance, we track several indicators over time.",
           body: (
             <>
               <ul className={tpl.measures}>
                 {measures.map(([k, d]) => <li key={k}><strong>{k}</strong><span>{d}</span></li>)}
               </ul>
-              <p>The goal isn&rsquo;t simply to increase mentions of your business. It&rsquo;s to improve relevant visibility and understand whether that visibility contributes to customer enquiries.</p>
+              <p>We review these findings alongside your wider organic search performance to identify opportunities and inform future work.</p>
             </>
           ),
         }}
