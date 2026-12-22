@@ -285,6 +285,10 @@ export default function JensenCpaCaseStudy() {
             </table>
           </div>
           <p className={styles.note}><em>Source: Google Search Console &mdash; Generative AI Performance, June 23&ndash;July 22 compared with November 21&ndash;December 20, 2026.</em></p>
+          <figure className={styles.figure}>
+            <Image src="/images/jensen-cpa-ai-search-performance.webp" alt="Google Search Console Generative AI features report for jensencpa.ca showing 202 clicks and 24.6K impressions over six months, with AI search impressions rising from June to December 2026" width={2000} height={768} sizes="(max-width: 900px) 100vw, 800px" />
+            <figcaption>Google AI search performance for Jensen CPA, June&ndash;December 2026.</figcaption>
+          </figure>
           <h3>Which Content Performed Best?</h3>
           <p>Across the full reporting period, Jensen CPA recorded 24,550 AI search impressions and 202 website clicks.</p>
           <p>Several specialist tax articles contributed to this visibility.</p>
