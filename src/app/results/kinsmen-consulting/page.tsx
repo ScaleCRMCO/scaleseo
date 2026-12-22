@@ -21,6 +21,7 @@ const toc = [
   ["challenge", "The Challenge"],
   ["strategy", "The SEO Strategy & Implementation"],
   ["results", "The Results"],
+  ["ai-search-performance", "AI Search Visibility & Performance"],
   ["different", "What Made This Campaign Different?"],
   ["by", "SEO Strategy & Implementation by Corbin Jensen"],
 ];
@@ -173,7 +174,7 @@ export default function KinsmenConsultingCaseStudy() {
 
       <section className={styles.highlights} aria-label="Highlights">
           <span className={styles.hlLabel}>Highlights</span>
-          <div className={styles.stats}>
+          <div className={`${styles.stats} ${styles.stats2}`}>
         <div className={styles.stat}>
           <span className={styles.statValue}>$500K</span>
           <span className={styles.statLabel}>Revenue generated from new jobs</span>
@@ -185,6 +186,11 @@ export default function KinsmenConsultingCaseStudy() {
         <div className={styles.stat}>
           <span className={styles.statValue}>Calgary</span>
           <span className={styles.statLabel}>Plus Rocky View County and Foothills County</span>
+        </div>
+        <div className={styles.stat}>
+          <span className={styles.statValue}>+206%</span>
+          <span className={styles.statLabel}>Google AI Search Impressions</span>
+          <span className={styles.statNote}>First vs. latest 30-day reporting periods, June&ndash;December 2026.</span>
         </div>
       </div>
           </section>
@@ -321,6 +327,44 @@ export default function KinsmenConsultingCaseStudy() {
             specific search demand with relevant service pages and an established
             contractor&rsquo;s capabilities.
           </p>
+
+          <h2 id="ai-search-performance">AI Search Visibility &amp; Performance</h2>
+          <p>Kinsmen Consulting&rsquo;s search visibility expanded across Google AI Overviews and AI Mode, particularly for specialist concrete construction services.</p>
+          <p>An important objective throughout the campaign was reaching homeowners and commercial clients researching larger construction projects, including custom concrete sport courts.</p>
+          <h3>+206% AI Search Impressions</h3>
+          <p>AI search impressions increased from 138 to 422 when comparing the first and latest 30-day reporting periods.</p>
+          <h3>+67% AI Search Clicks</h3>
+          <p>Website clicks from Google&rsquo;s AI search features increased from 6 to 10 over the same periods.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Performance Metric</th><th scope="col" className={styles.num2}>First 30 Days</th><th scope="col" className={styles.num2}>Latest 30 Days</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">AI search impressions</th><td className={styles.num2}>138</td><td className={styles.num2}>422</td></tr>
+                <tr><th scope="row">AI search clicks</th><td className={styles.num2}>6</td><td className={styles.num2}>10</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className={styles.note}><em>Source: Google Search Console &mdash; Generative AI Performance, June 21&ndash;July 20 compared with November 21&ndash;December 20, 2026.</em></p>
+          <h3>Reaching Customers Researching Sport Court Construction</h3>
+          <p>Custom sport court construction was one of the commercial priorities identified during the campaign.</p>
+          <p>We developed dedicated website content covering basketball, pickleball, and multi-use concrete courts, alongside educational resources addressing practical questions homeowners may have before starting a project.</p>
+          <p>One example was a guide explaining permit requirements for backyard sport courts in Calgary.</p>
+          <p>Across the full reporting period, Kinsmen Consulting recorded 1,893 AI search impressions and 51 website clicks.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Website Page</th><th scope="col" className={styles.num2}>AI Search Impressions</th><th scope="col" className={styles.num2}>AI Search Clicks</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Sport Court Construction</th><td className={styles.num2}>585</td><td className={styles.num2}>16</td></tr>
+                <tr><th scope="row">Calgary Sport Court Permit Guide</th><td className={styles.num2}>277</td><td className={styles.num2}>12</td></tr>
+                <tr><th scope="row">Homepage</th><td className={styles.num2}>284</td><td className={styles.num2}>9</td></tr>
+                <tr><th scope="row">Concrete Sidewalks</th><td className={styles.num2}>284</td><td className={styles.num2}>7</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Sport court content accounted for 55% of all website clicks from Google&rsquo;s AI search features.</p>
+          <p>This was particularly relevant to Kinsmen&rsquo;s business objectives. The two pages attracting the most AI search traffic were directly related to one of the company&rsquo;s priority construction services.</p>
+          <p>Our ongoing <Link href="/services/geo">AI search optimization</Link> work focuses on developing specialist service pages and practical resources that help prospective customers research, plan, and evaluate their construction projects.</p>
+          <p className={styles.note}><em>Full reporting period: June 21&ndash;December 20, 2026.</em></p>
 
           <h2 id="different">What Made This Campaign Different?</h2>
           <p>
