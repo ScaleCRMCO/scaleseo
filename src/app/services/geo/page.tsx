@@ -46,15 +46,15 @@ const included: { title: string; icon: string; body: string[] }[] = [
     title: "AI Search Visibility & Competitor Research",
     icon: "search",
     body: [
-      "We investigate how AI platforms respond to questions potential clients ask about your industry and services.",
-      "We review which businesses appear, what sources are referenced, how competitors are described, and where your business may be overlooked or inaccurately represented.",
+      "We look at how the AI platforms respond to the sorts of questions that a potential client might ask about your industry and your services.",
+      "We look at which businesses are mentioned, what sources are cited, how the competition are described and where your business may be missing entirely or being misrepresented.",
     ],
   },
   {
     title: "Content Strategy & Development",
     icon: "page",
     body: [
-      "We develop service pages, educational resources, case studies, and original insights that answer the questions prospective clients ask when researching and comparing businesses.",
+      "We produce service pages, educational content, case studies and original insights that answer the very questions that a prospective client will be asking as they’re researching and comparing businesses.",
       "Our work is built on your professional knowledge, your customer experience and your industry expertise.",
     ],
   },
@@ -62,7 +62,7 @@ const included: { title: string; icon: string; body: string[] }[] = [
     title: "Technical SEO & Structured Data",
     icon: "gear",
     body: [
-      "We review website accessibility, crawling, indexing, internal linking, and structured data to help search engines discover and interpret important information about your business.",
+      "We look at website accessibility, crawling, indexing, internal linking and structured data to help search engines find and understand the key information about your business.",
       "Where improvements are required, we implement them directly on your website.",
     ],
   },
@@ -70,7 +70,7 @@ const included: { title: string; icon: string; body: string[] }[] = [
     title: "Brand Authority & Business Information",
     icon: "building",
     body: [
-      "We strengthen the consistency and credibility of your business information across your website, professional profiles, industry directories, and relevant third-party publications.",
+      "We enhance the consistency and credibility of your business information across your website, your professional profiles, your industry directories and all the relevant third party publications.",
       "This includes how your company, services, locations, qualifications, and key people are represented online.",
     ],
   },
@@ -79,7 +79,7 @@ const included: { title: string; icon: string; body: string[] }[] = [
     icon: "chart",
     body: [
       "We monitor a selection of commercially relevant questions across AI search platforms, reviewing changes in brand mentions, citations, competitor visibility, and the accuracy of generated answers.",
-      "These findings help guide ongoing improvements to your search strategy.",
+      "These findings will help to inform the ongoing improvements to your search strategy.",
     ],
   },
 ];
@@ -252,8 +252,9 @@ export default function GeoServicePage() {
           ),
         }}
         included={{
+          label: "Our Capabilities",
           title: "What\u2019s Included in Our GEO Services?",
-          lead: "We blend technical SEO, original content creation and brand research to improve the information about your business that\u2019s out there on the web.",
+          lead: "We blend technical SEO, original content creation and brand research to improve the information that\u2019s out there about your business.",
           items: included,
           image: { src: "/images/calgary-skyline-bw.webp", alt: "Black and white panorama of the downtown Calgary skyline" },
         }}
