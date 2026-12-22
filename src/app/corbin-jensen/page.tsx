@@ -179,11 +179,13 @@ export default function CorbinJensenPage() {
       <section className={styles.sec}>
         <div className={styles.side}><span className={styles.sideLabel}>Background</span></div>
         <div className={styles.col}>
-          <h2 className={styles.h2}>Background &amp; SEO Experience</h2>
-          <p className={styles.lead}>Corbin developed his SEO experience through hands-on work improving business websites, researching search opportunities, and implementing changes directly.</p>
-          <p>Before establishing Scale SEO in Calgary in 2025, he worked with businesses in Australia on local SEO, website development, and organic search strategy.</p>
-          <p>Today, his work focuses primarily on professional service and B2B businesses, particularly accounting and advisory firms.</p>
-          <p>Unlike a traditional agency account manager, Corbin remains directly involved in each client&rsquo;s SEO strategy, website improvements, and performance analysis.</p>
+          <h2 className={styles.h2}>Professional Background &amp; Experience</h2>
+          <p className={styles.lead}>Originally from Calgary, Alberta, Corbin began his career in search marketing while living in Australia.</p>
+          <p>His initial clients were Australian businesses seeking greater visibility on Google and more website enquiries. Collaborating directly with business owners provided hands-on experience in website development, local search optimization, content strategy, and the commercial aspects of online business growth.</p>
+          <p>In 2025, Corbin founded Scale SEO in Calgary and continued serving clients in Australia.</p>
+          <p>As his client base grew in both countries, Corbin developed a strong interest in how accounting firms and professional service businesses attract new clients.</p>
+          <p>Collaborating with Canadian CPA practices and Australian accounting firms exposed him to diverse markets, industry terminology, and client acquisition challenges. This experience informed his approach to creating tailored search strategies for each firm&rsquo;s unique services and client relationships.</p>
+          <p>Today, Corbin manages SEO campaigns for businesses across Canada and Australia, with a primary focus on accounting, financial advisory, and professional services.</p>
           <Link href="/about" className={v.textLink}>Learn More About Scale SEO <VCorner /></Link>
         </div>
       </section>
