@@ -21,6 +21,7 @@ const toc = [
   ["challenge", "The Challenge"],
   ["strategy", "The SEO Strategy & Implementation"],
   ["results", "The Results"],
+  ["ai-search-performance", "AI Search Visibility & Performance"],
   ["different", "What Made This Campaign Different?"],
   ["by", "SEO Strategy & Implementation by Corbin Jensen"],
 ];
@@ -172,7 +173,7 @@ export default function EmpireAccountantsCaseStudy() {
 
       <section className={styles.highlights} aria-label="Highlights">
           <span className={styles.hlLabel}>Highlights</span>
-          <div className={styles.stats}>
+          <div className={`${styles.stats} ${styles.stats2}`}>
         <div className={styles.stat}>
           <span className={styles.statValue}>Page 5 &rarr; 1</span>
           <span className={styles.statLabel}>Priority commercial keyword rankings</span>
@@ -184,6 +185,11 @@ export default function EmpireAccountantsCaseStudy() {
         <div className={styles.stat}>
           <span className={styles.statValue}>Weekly</span>
           <span className={styles.statLabel}>New client enquiries through the firm&rsquo;s online presence</span>
+        </div>
+        <div className={styles.stat}>
+          <span className={styles.statValue}>73,041</span>
+          <span className={styles.statLabel}>Google AI Search Impressions</span>
+          <span className={styles.statNote}>May&ndash;December 2026.</span>
         </div>
       </div>
           </section>
@@ -324,6 +330,43 @@ export default function EmpireAccountantsCaseStudy() {
             These results reflect the combined work completed throughout the
             engagement, rather than a single isolated SEO change.
           </p>
+
+          <h2 id="ai-search-performance">AI Search Visibility &amp; Performance</h2>
+          <p>Empire Accountants&rsquo; extensive library of accounting and tax resources has developed a strong presence across Google AI Overviews and AI Mode.</p>
+          <p>Our ongoing SEO work includes improving existing educational resources, strengthening internal links, developing commercial service pages, and improving how the firm&rsquo;s professional expertise is communicated across its website.</p>
+          <h3>73,041 AI Search Impressions</h3>
+          <p>Between May and December 2026, links to Empire Accountants&rsquo; website appeared more than 73,000 times in Google&rsquo;s AI search features.</p>
+          <h3>930 AI Search Clicks</h3>
+          <p>Google&rsquo;s AI-powered search features generated 930 website clicks during the reporting period, including 858 from users in Australia.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Performance Metric</th><th scope="col" className={styles.num2}>Result</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">AI search impressions</th><td className={styles.num2}>73,041</td></tr>
+                <tr><th scope="row">AI search clicks</th><td className={styles.num2}>930</td></tr>
+                <tr><th scope="row">Australian AI search clicks</th><td className={styles.num2}>858</td></tr>
+                <tr><th scope="row">AI search click-through rate</th><td className={styles.num2}>1.27%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className={styles.note}><em>Source: Google Search Console &mdash; Generative AI Performance, May 18&ndash;December 20, 2026.</em></p>
+          <h3>Which Content Performed Best?</h3>
+          <p>Some of the strongest results came from educational resources addressing specific Australian accounting and taxation questions.</p>
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Educational Resource</th><th scope="col" className={styles.num2}>AI Search Impressions</th><th scope="col" className={styles.num2}>AI Search Clicks</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Understanding Director Loans</th><td className={styles.num2}>14,523</td><td className={styles.num2}>172</td></tr>
+                <tr><th scope="row">Sharing Your Property Space</th><td className={styles.num2}>10,507</td><td className={styles.num2}>279</td></tr>
+                <tr><th scope="row">GST for Health Service Professionals</th><td className={styles.num2}>4,583</td><td className={styles.num2}>66</td></tr>
+                <tr><th scope="row">Interest Tax Deductibility</th><td className={styles.num2}>4,550</td><td className={styles.num2}>46</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>These four articles accounted for more than 60% of the website&rsquo;s total AI search clicks during the reporting period.</p>
+          <p>The results highlight the value of maintaining a library of useful, technically accurate accounting resources that answer genuine client questions.</p>
+          <p><Link href="/services/geo">AI search optimization</Link> remains part of Empire Accountants&rsquo; ongoing SEO strategy, alongside technical improvements, content development, and local search optimization.</p>
+          <p className={styles.note}><em>Full reporting period: May 18&ndash;December 20, 2026.</em></p>
 
           <h2 id="different">What Made This Campaign Different?</h2>
           <p>
