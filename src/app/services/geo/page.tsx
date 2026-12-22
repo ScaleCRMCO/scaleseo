@@ -9,28 +9,40 @@ import AiPlatforms from "./AiPlatforms";
 
 const geoCases = [
   {
-    href: "/results/empire-accountants",
-    client: "Empire Accountants",
-    services: "Structured Data / Industry Content / Business Information Page",
-    image: "/images/empire-accountants-cover.webp",
-    metric: { from: 5, to: 1, prefix: "Page " },
-    metricLabel: "Target rankings, up from page 5",
-  },
-  {
+    name: "Jensen CPA — Calgary, Canada",
+    body: ["We developed a library of original Canadian tax resources alongside dedicated corporate accounting service pages. Monthly AI search impressions grew from 208 to 9,764, while clicks increased from 4 to 76."],
+    note: "Source: Google Search Console, June 23–July 22 compared with November 21–December 20, 2026.",
+    stats: [
+      { from: 0, to: 4594, value: "+4,594%", label: "AI search impressions" },
+      { from: 0, to: 1800, value: "+1,800%", label: "AI search clicks" },
+    ],
     href: "/results/jensen-cpa",
-    client: "Jensen CPA",
-    services: "Service Pages / Author Information / Technical SEO",
-    image: "/images/jensen-cpa-cover.webp",
-    metric: { to: 395, prefix: "+", suffix: "%" },
-    metricLabel: "Google Search impressions",
+    cta: "View Case Study",
+    img: "/images/jensen-cpa-cover.webp",
   },
   {
+    name: "Empire Accountants — Brisbane, Australia",
+    body: ["Our ongoing work includes improving the firm's existing accounting resources, website structure, and technical SEO. Educational articles covering director loans, GST, and Australian tax matters have become valuable sources of AI search traffic."],
+    note: "Source: Google Search Console, May 18–December 20, 2026.",
+    stats: [
+      { from: 0, to: 73041, value: "73,041", label: "AI search impressions" },
+      { from: 0, to: 930, value: "930", label: "AI search clicks" },
+    ],
+    href: "/results/empire-accountants",
+    cta: "View Case Study",
+    img: "/images/empire-accountants-cover.webp",
+  },
+  {
+    name: "Kinsmen Consulting — Calgary, Canada",
+    body: ["We developed dedicated content around high-value concrete construction services. The company's sport court page and supporting permit guide accounted for more than half of its AI search clicks."],
+    note: "Source: Google Search Console, June 21–December 20, 2026. Impression growth compares the first and latest 30-day periods.",
+    stats: [
+      { from: 0, to: 206, value: "+206%", label: "AI search impressions" },
+      { from: 0, to: 55, value: "55%", label: "of AI search clicks to sport court content" },
+    ],
     href: "/results/kinsmen-consulting",
-    client: "Kinsmen Consulting",
-    services: "Service Pages / Local SEO / Website Development",
-    image: "/images/kinsmen-hero.webp",
-    metric: { to: 500, prefix: "$", suffix: "K" },
-    metricLabel: "Revenue from new jobs",
+    cta: "View Case Study",
+    img: "/images/kinsmen-hero.webp",
   },
 ];
 
@@ -259,18 +271,15 @@ export default function GeoServicePage() {
           image: { src: "/images/calgary-skyline-bw.webp", alt: "Black and white panorama of the downtown Calgary skyline" },
         }}
         feature={<AiPlatforms />}
+        casesTop
         cases={{
-          title: "AI Search Optimization in Practice",
-          lead: "Begin seeing results in as soon as 30 days.",
-          items: geoCases.map((c) => ({
-            name: c.client,
-            tag: c.services,
-            stats: "to" in c.metric ? [{ from: (c.metric as { from?: number }).from ?? 0, to: (c.metric as { to: number }).to, prefix: (c.metric as { prefix?: string }).prefix, suffix: (c.metric as { suffix?: string }).suffix, label: c.metricLabel }] : [],
-            body: "text" in c.metric ? `${(c.metric as { text: string }).text}: ${c.metricLabel}` : "",
-            href: c.href,
-            cta: `View ${c.client} Case Study`,
-            img: c.image,
-          })),
+          variant: "cards",
+          label: "Selected Client Results",
+          title: "Measurable Results Across AI Search",
+          lead: "See how our work in technical SEO, website development, and original content has supported client visibility across Google AI Overviews and AI Mode.",
+          allLabel: "Explore All Client Results",
+          items: geoCases,
+          note: "Results are sourced from Google Search Console's Generative AI Performance reports covering AI Overviews and AI Mode. Individual results vary by industry, competition, and reporting period.",
         }}
         fit={{
           eyebrow: "Performance & Reporting",

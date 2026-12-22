@@ -92,6 +92,8 @@ export type ServiceTemplateProps = {
   faqSchema?: boolean;
   /** Show case studies straight after the hero, and the statement after "What's included". */
   casesFirst?: boolean;
+  /** Show case studies straight after the hero, leaving the statement in place. */
+  casesTop?: boolean;
   cta: { title: string; lead: ReactNode; secondary?: { href: string; label: string } };
 };
 
@@ -226,7 +228,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </div>
       </header>
 
-      {p.casesFirst ? casesSec : statementSec}
+      {p.casesFirst ? casesSec : <>{p.casesTop && casesSec}{statementSec}</>}
 
       {p.top}
 
@@ -320,7 +322,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </section>
       )}
 
-      {!p.casesFirst && casesSec}
+      {!p.casesFirst && !p.casesTop && casesSec}
 
       {p.afterCases}
 
