@@ -91,34 +91,13 @@ const measures: [string, string][] = [
 ];
 
 const faqs: FaqItem[] = [
-  {
-    q: "Can GEO help my business get more leads?",
-    a: [
-      "It can create additional opportunities for potential customers to discover your business while researching services through AI-powered search.",
-      "However, increased visibility doesn’t automatically produce enquiries. Results depend on search demand, your website, your services, and how customers choose providers.",
-    ],
-  },
-  {
-    q: "Is GEO different from SEO?",
-    a: [
-      "GEO builds on many of the same foundations as traditional SEO, including useful content, technical accessibility, clear website structure, and credible business information.",
-      "The difference is that GEO also considers how your business appears across AI-powered search experiences.",
-    ],
-  },
-  {
-    q: "Can you guarantee my business will appear in ChatGPT?",
-    a: [
-      "No. AI platforms determine which information and sources they use.",
-      "We focus on improving the website and business information you control rather than promising specific AI recommendations or citations.",
-    ],
-  },
-  {
-    q: "Do I need GEO if I’m already investing in SEO?",
-    a: [
-      "Not necessarily as a separate service.",
-      "For many businesses, AI search optimization can be incorporated into an existing SEO strategy. The right approach depends on your website’s current condition, business goals, and search opportunities.",
-    ],
-  },
+  { q: "What’s the difference between SEO and GEO?", a: ["Search engine optimization (SEO) is all about improving your visibility in search engines. Generative engine optimization (GEO) takes that a step further in terms of how your business appears in the AI-generated answers and recommendations.", "Both rely on accessible websites, useful content, and credible information."] },
+  { q: "Can you get my business recommended by ChatGPT?", a: ["We can improve the information about your business and deal with any issues that may be impacting its discoverability.", "However no provider can guarantee that ChatGPT or any other AI platform will in fact recommend a particular business. The answer generated will be dependent upon the question, the sources available and the system."] },
+  { q: "Do I need GEO if I’m already investing in SEO?", a: ["You may already have many of the foundations in place.", "An AI search visibility review can help identify opportunities that traditional keyword and ranking reports may overlook, including inaccurate business information, missing citations, and gaps in your coverage of customer questions."] },
+  { q: "How long does AI search optimization take?", a: ["Some of the improvements (e.g. fixing outmoded or inaccurate website info) can be done quite quickly. Original content creation, building up your reputation and earning the relevant third party references generally takes a lot of ongoing work.", "The time it takes for these changes to appear in AI-generated answers varies across platforms."] },
+  { q: "Which AI platforms do you work with?", a: ["We assess relevant search experiences across ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, and Claude, depending on your industry and target audience."] },
+  { q: "How much do GEO services cost?", a: ["AI search optimization is included within our ongoing SEO engagements where relevant. The scope depends on your website, existing visibility, competition, and business objectives.", "[View our pricing and engagement details](/pricing)"] },
+  { q: "Which businesses can benefit from GEO?", a: ["Businesses where the customer does their own research prior to making a purchase are the ones that are ideally placed to benefit from AI search optimization.", "This includes [accounting firms](/industries/accounting-firms), financial advisors, consultancies, professional service providers, and B2B companies."] },
 ];
 
 const geoJsonLd = {
@@ -304,7 +283,15 @@ export default function GeoServicePage() {
           ),
         }}
         faqs={faqs}
-        cta={{ title: "Work Directly With an SEO Specialist", lead: "If you\u2019re interested in improving how your business is discovered online, we can review your current website and recommend where AI search optimization fits into your broader strategy." }}
+        cta={{
+          title: "What Does AI Say About Your Business?",
+          lead: (
+            <>
+              <p>See how your business shows up online, which competitors are getting noticed, and where you can boost your visibility.</p>
+              <p>Talk one-on-one with <Link href="/corbin-jensen" className={v.inlineLink} style={{ color: "#FEFEFE" }}>Corbin Jensen</Link>, founder of Scale SEO, about your search presence and what you can do next.</p>
+            </>
+          ),
+        }}
       />
     </main>
   );
