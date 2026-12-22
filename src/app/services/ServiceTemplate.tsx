@@ -61,6 +61,8 @@ export type ServiceTemplateProps = {
   hideSecondary?: boolean;
   statementHeading?: boolean;
   top?: ReactNode;
+  /** Custom section rendered straight after the hero. */
+  afterHero?: ReactNode;
   title: string;
   heroLead: string;
   // Optional smaller paragraph under the lead
@@ -228,6 +230,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </div>
       </header>
 
+      {p.afterHero}
       {p.casesFirst ? casesSec : <>{p.casesTop && casesSec}{statementSec}</>}
 
       {p.top}
