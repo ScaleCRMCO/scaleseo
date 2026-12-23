@@ -1,8 +1,8 @@
 /* Article template — Bilberrry simplicity with Mamba's SEO elements:
    tags, author/date row, sticky table of contents, key takeaways, author box */
 .wrap { max-width: 1360px; margin: 0 auto; padding: 0 40px; }
-.page { background: #dbebf8; }
-.hero { padding: 140px 0 72px; background: #dbebf8; color: #081423; }
+.page { background: #F1F3F6; }
+.hero { padding: 140px 0 72px; background: #F1F3F6; color: #081423; }
 .crumbs { margin-bottom: 40px; }
 .head { max-width: 920px; }
 .tags { display: flex; gap: 8px; margin-bottom: 24px; }
@@ -83,7 +83,7 @@
 .authorLinkedin:hover { background: #081423; color: #FEFEFE; }
 
 /* Related */
-.related { padding: 96px 0; background: #dbebf8; border-top: 1px solid rgba(8, 20, 35, 0.1); color: #081423; }
+.related { padding: 96px 0; background: #F1F3F6; border-top: 1px solid rgba(8, 20, 35, 0.1); color: #081423; }
 .relatedGrid { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
 .relatedTitle { margin: 0; font-size: clamp(28px, 2.8vw, 40px) !important; line-height: 1.1; font-weight: 600 !important; letter-spacing: -0.03em; }
 .relatedList { list-style: none; margin: 0; padding: 0; }

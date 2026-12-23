@@ -72,7 +72,7 @@ function renderInline(text: string) {
       parts.push(text.slice(lastIndex, match.index));
     }
     if (match[1]) {
-      parts.push(<strong key={key++}>{match[1]}</strong>);
+      parts.push(<strong key={key++}>{renderInline(match[1])}</strong>);
     } else if (match[2] && match[3]) {
       const href = match[3];
       parts.push(
@@ -340,7 +340,7 @@ export default function BlogPostPage({
         </section>
       )}
 
-      <section className={`${v.white} ${v.ctaSec}`}>
+      <section className={`${v.grey} ${v.ctaSec}`}>
         <div className={v.wrap}>
           <div className={v.ctaBox} data-nav="dark">
             <h2 className={v.h2}>Ready to Grow Your Accounting Firm?</h2>
