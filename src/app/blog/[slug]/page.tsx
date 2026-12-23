@@ -6,7 +6,6 @@ import { notFound } from "next/navigation";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import Image, { getImageProps } from "next/image";
 import Script from "next/script";
-import CopyLink from "./CopyLink";
 import { covers, coverUrl } from "../covers";
 import { posts, getPost } from "../posts";
 import styles from "./page.module.css";
@@ -124,7 +123,6 @@ export default function BlogPostPage({
     },
   };
 
-  const url = `https://scaleseo.co/blog/${post.slug}`;
   const fmt = (iso: string) =>
     new Date(iso).toLocaleDateString("en-CA", {
       year: "numeric",
@@ -132,7 +130,6 @@ export default function BlogPostPage({
       day: "numeric",
       timeZone: "America/Edmonton",
     });
-  const enc = encodeURIComponent;
 
   const toc = post.body.filter((b): b is { type: "h2"; text: string } => b.type === "h2").map((b) => ({ id: slugify(b.text), text: b.text.replace(/\*\*/g, "") }));
   const related = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
@@ -142,7 +139,7 @@ export default function BlogPostPage({
   );
 
   return (
-    <main className={`v2 ${v.page}`}>
+    <main className={`v2 ${v.page} ${styles.page}`}>
       {/* Google Preferred Sources library — blog posts only, loaded after the page is idle */}
       <Script src="https://news.google.com/swg/js/v1/publisher.js" strategy="lazyOnload" />
       {/* Header: crumbs, tags, title, lead, author/date/read-time row, cover */}
@@ -211,21 +208,6 @@ export default function BlogPostPage({
               </ol>
             </nav>
           )}
-          <div className={styles.share}>
-            <span className={styles.sideLabel}>Share</span>
-            <span className={styles.shareBtns}>
-              <a href={`https://x.com/intent/post?url=${enc(url)}&text=${enc(post.title)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X" className={styles.shareBtn}>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z" /></svg>
-              </a>
-              <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn" className={styles.shareBtn}>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3v-11zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.8 1.2-1.8 2.5v4.9h-4v-11z" /></svg>
-              </a>
-              <a href={`https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook" className={styles.shareBtn}>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.6 2 14.4 2 11.9 2 10.2 3.5 10.2 6.3v2.2H7.5v3.7h2.7V22H14v-9.8h2.8l.4-3.7H14z" /></svg>
-              </a>
-              <CopyLink url={url} className={styles.shareBtn} />
-            </span>
-          </div>
           <div className={styles.sideCta}>
             <p>Want help applying this to your firm?</p>
             <Btn href="https://cal.com/corbinjensen-scaleseo/30min" external>Speak to an Expert</Btn>
