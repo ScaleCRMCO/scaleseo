@@ -10,9 +10,9 @@
 }
 .inner { display: flex; align-items: center; gap: 40px; max-width: 1360px; height: 72px; margin: 0 auto; padding: 0 40px; }
 .brand { display: flex; align-items: center; color: var(--nav-ink); text-decoration: none; margin-right: auto; }
-.logoText { display: inline-block; font-size: 32px; font-weight: 400; letter-spacing: 0; line-height: 1; white-space: nowrap; color: currentColor; -webkit-text-stroke: 0.046em var(--nav-bg); transition: -webkit-text-stroke-color 0.3s ease; }
-.logoO { position: relative; }
-.logoArrow { position: absolute; left: 0.2075em; top: 0.5125em; width: 0.28em; height: 0.28em; }
+.logoText { display: inline-block; font-size: 34px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; color: currentColor; }
+.logoO { position: relative; margin-right: 0.03em; }
+.logoArrow { position: absolute; left: 0.2255em; top: 0.4695em; width: 0.3em; height: 0.3em; }
 
 .links { display: flex; align-items: center; gap: 32px; }
 .link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 0; background: none; border: 0; font: inherit; font-size: 15px; font-weight: 500; color: var(--nav-ink); text-decoration: none; cursor: pointer; transition: color 0.2s ease; }
@@ -60,7 +60,7 @@
   .links, .cta { display: none; }
   .burger { display: flex; }
   .inner { height: 64px; padding: 0 20px; }
-  .logoText { font-size: 28px; }
+  .logoText { font-size: 30px; }
 }
 
 .mobileMenu {

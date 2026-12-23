@@ -109,7 +109,7 @@ body {
 :is(.home, .v2) * {
   font-family: 'DM Sans', system-ui, sans-serif !important;
 }
-/* The homepage blog section's "Scale SEO" wordmark is the one place that uses Righteous. */
+/* The homepage blog section's "Scale SEO" wordmark is the one place that uses Syne (also the nav logo). */
 .brand-wordmark,
 .brand-wordmark *,
 :is(.home, .v2) .brand-wordmark,
