@@ -154,6 +154,8 @@
 .blogHead, .blogHead .h2, .blogHead .p, .blogHead .eyebrow { color: var(--white); }
 .blogHead ::selection { background: var(--navy); color: var(--white); }
 .blogInner { position: relative; z-index: 1; }
+.wmO { position: relative; }
+.wmArrow { position: absolute; left: 0.2075em; top: 0.5125em; width: 0.28em; height: 0.28em; color: inherit; }
 .blogCards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .blogCard { display: flex; flex-direction: column; padding: 18px 18px 26px; border-radius: 8px; background: var(--white); color: var(--navy); text-decoration: none; transition: transform 0.25s ease, box-shadow 0.25s ease; }
 .blogCard:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(8, 20, 35, 0.18); }
@@ -166,7 +168,7 @@
 .blogMore { margin-top: 22px; font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
 .blogCard:hover .blogMore { color: #0077CC; }
 .blogAll { display: flex; justify-content: center; margin-top: 48px; }
-.wordmark { position: relative; z-index: 0; margin: -0.12em 0 -0.136em; font-size: 20.6vw; line-height: 1; text-align: center; white-space: nowrap; color: var(--navy); letter-spacing: -0.01em; user-select: none; pointer-events: none; }
+.wordmark { position: relative; z-index: 0; margin: -0.12em 0 -0.38em; font-size: 20.6vw; line-height: 1; text-align: center; white-space: nowrap; color: var(--navy); letter-spacing: -0.01em; user-select: none; pointer-events: none; }
 
 /* ---- CTA ---- */
 .ctaSec { padding: 0 0 40px; }

@@ -485,7 +485,9 @@ export function Blog() {
         </div>
         <div className={s.blogAll}><Btn href="/blog" tone="light">View All Resources</Btn></div>
       </div>
-      <div className={`${s.wordmark} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">Scale SEO</div>
+      <div className={`${s.wordmark} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">
+        Scale SE<span className={s.wmO}>O<svg className={s.wmArrow} viewBox="138 86 518 518" aria-hidden="true"><path fill="currentColor" d="M517.25 224.57 517.26 603.77 655.36 603.74 655.35 86.46H138.08V224.59Z" /></svg></span>
+      </div>
     </section>
   );
 }
