@@ -459,7 +459,7 @@ export function Blog() {
   return (
     <section className={`${s.sec} ${s.blogSec}`} id="blog" aria-labelledby="blog-h">
       <div className={`${s.wrap} ${s.blogInner}`}>
-        <div className={s.head}>
+        <div className={`${s.head} ${s.blogHead}`}>
           <div>
             <Eyebrow>Recent Articles</Eyebrow>
             <h2 id="blog-h" className={s.h2}>SEO Insights for Accounting Firms</h2>
