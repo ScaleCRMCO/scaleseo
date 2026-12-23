@@ -5,7 +5,11 @@
 .heroMark svg { width: 100%; height: auto; display: block; }
 .hero .crumbs a, .hero .crumbs span, .hero .crumbs li { color: rgba(254, 254, 254, 0.6) !important; }
 .heroGrid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: end; min-height: 440px; }
-.heroGrid > div:first-child { align-self: start; }
+.heroMain { align-self: stretch; display: flex; flex-direction: column; }
+/* Badges sit centred in the space between the H1 and the bottom of the hero. */
+.badges { flex: 1; display: flex; align-items: center; gap: 24px; }
+.badges a { display: block; position: relative; z-index: 1; }
+.badges img { display: block; height: auto; }
 .hero .h1 { max-width: 15ch; color: #FEFEFE; }
 .heroSide { max-width: 520px; justify-self: end; }
 .hero .lead { margin: 0; font-size: 20px; color: #FEFEFE; }
@@ -56,6 +60,7 @@
   .hero { padding: 112px 0 72px; }
   .heroGrid { grid-template-columns: 1fr; gap: 40px; min-height: 0; }
   .heroSide { justify-self: start; }
+  .badges { flex: none; margin-top: 28px; }
   .heroMark { width: 120vw; bottom: -30%; transform: translateX(-50%); }
   .labelled, .cols2, .cols2Dark, .cta, .results { grid-template-columns: 1fr; gap: 24px; }
   .sideLabel { padding-top: 0; }

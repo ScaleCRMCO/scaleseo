@@ -240,8 +240,18 @@ export default function ServicesPage() {
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Services" }]} schema={false} />
           </div>
           <div className={styles.heroGrid}>
-            <div>
+            <div className={styles.heroMain}>
               <h1 className={styles.h1}>SEO &amp; Digital Marketing Services</h1>
+              <div className={styles.badges}>
+                <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" aria-label="Semrush Certified Agency Partner">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/images/semrush-agency-partner.svg" alt="Semrush Certified Agency Partner" width={52} height={52} />
+                </a>
+                <a href="https://clutch.co/profile/scale-seo" target="_blank" rel="noopener noreferrer" aria-label="Scale SEO reviews on Clutch">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/images/clutch-reviewed.svg" alt="Reviewed on Clutch" width={134} height={26} />
+                </a>
+              </div>
             </div>
             <div className={styles.heroSide}>
               <p className={styles.lead}>We help established businesses get noticed, reach the right clients, and grow using search.</p>
