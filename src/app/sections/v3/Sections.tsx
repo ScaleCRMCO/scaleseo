@@ -458,7 +458,7 @@ export function Blog() {
         <div className={`${s.head} ${s.blogHead}`}>
           <div>
             <Eyebrow>Recent Articles</Eyebrow>
-            <h2 id="blog-h" className={s.h2}>SEO Insights for Accounting Firms</h2>
+            <h2 id="blog-h" className={s.h2}>SEO Insights</h2>
           </div>
           <div className={s.headSide}>
             <p className={s.p}>Practical resources covering SEO, Google Ads, website development, and client acquisition for accounting practices.</p>
