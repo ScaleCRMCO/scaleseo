@@ -6,7 +6,7 @@ import ClientLogos from "../../components/ClientLogos";
 import Signature from "../../components/Signature";
 import HeroMark from "../home/HeroMark";
 import { posts } from "../../blog/posts";
-import PostCard from "../../blog/PostCard";
+import { covers } from "../../blog/covers";
 import localFont from "next/font/local";
 
 // Righteous (SIL Open Font License), self-hosted. Used only for the large
@@ -450,12 +450,15 @@ export function Compare() {
 }
 
 /* 12. Blog */
+const blogDate = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-CA", { month: "short", day: "numeric", year: "numeric", timeZone: "America/Edmonton" });
+
 export function Blog() {
-  const latest = posts.slice(0, 3);
+  const latest = posts.slice(0, 2);
   if (!latest.length) return null;
   return (
     <section className={`${s.sec} ${s.blogSec}`} id="blog" aria-labelledby="blog-h">
-      <div className={s.wrap}>
+      <div className={`${s.wrap} ${s.blogInner}`}>
         <div className={s.head}>
           <div>
             <Eyebrow>Recent Articles</Eyebrow>
@@ -463,12 +466,24 @@ export function Blog() {
           </div>
           <div className={s.headSide}>
             <p className={s.p}>Practical resources covering SEO, Google Ads, website development, and client acquisition for accounting practices.</p>
-            <Btn href="/blog" tone="navy">View All Resources</Btn>
           </div>
         </div>
-        <div className={`${s.blog} ${s.cols3}`}>
-          {latest.map((post) => <PostCard key={post.slug} post={post} />)}
+        <div className={s.blogCards}>
+          {latest.map((post) => {
+            const cover = covers[post.slug];
+            return (
+              <Link key={post.slug} href={`/blog/${post.slug}`} className={s.blogCard}>
+                <span className={s.blogImg} style={cover?.bg ? { background: cover.bg } : undefined}>
+                  {cover && <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 900px) 100vw, 640px" style={cover.position ? { objectPosition: cover.position } : undefined} />}
+                </span>
+                <span className={s.blogMeta}><strong>{post.category}</strong><span>{blogDate(post.date)}</span></span>
+                <h3 className={s.blogTitle}>{post.title}</h3>
+                <span className={s.blogMore}>Read more</span>
+              </Link>
+            );
+          })}
         </div>
+        <div className={s.blogAll}><Btn href="/blog" tone="light">View All Resources</Btn></div>
       </div>
       <div className={`${s.wordmark} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">Scale SEO</div>
     </section>
