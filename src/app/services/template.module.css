@@ -1,5 +1,5 @@
 /* Service page template */
-.hero { padding: 132px 0 96px; }
+.hero { padding: 132px 0 96px; overflow-x: clip; }
 .heroGrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
 .heroText { display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
 .crumbs a, .crumbs span, .crumbs li { color: rgba(254, 254, 254, 0.6) !important; }

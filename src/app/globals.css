@@ -3,6 +3,18 @@
    Editing colors? Change the CSS variables in :root below.
    ========================================================================== */
 
+/* Instrument Sans (SIL Open Font License) — the heading typeface for every
+   h1-h6 site-wide. Self-hosted variable font (weights 400-700, normal width),
+   subset to Latin. Body text stays on DM Sans. */
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('/fonts/InstrumentSans-Variable.woff2') format('woff2-variations'),
+       url('/fonts/InstrumentSans-Variable.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Archivo Black — the brand typeface, self-hosted. Used anywhere the Scale
    SEO wordmark or other brand-level lockups appear (nav, footer, etc.) via
    the --brand token below. Everything else stays on Manrope. */
@@ -295,3 +307,15 @@ a:hover [class*="orner"], button:hover [class*="orner"] { transform: translate(4
 /* Bold H2s site-wide */
 main h2, footer h2, section h2 { font-weight: 600 !important; }
 
+/* Headings use Instrument Sans everywhere. The extra :is(.home, .v2) selector
+   beats theme.css's "everything is DM Sans" rule on the redesigned pages. */
+h1, h2, h3, h4, h5, h6,
+:is(.home, .v2) :is(h1, h2, h3, h4, h5, h6) {
+  font-family: 'Instrument Sans', 'DM Sans', system-ui, sans-serif !important;
+}
+/* Instrument Sans is narrower than DM Sans, so the tight tracking tuned for DM
+   Sans headings made them look cramped. One even tracking for all headings. */
+h1, h2,
+:is(.home, .v2) :is(h1, h2) { letter-spacing: -0.02em !important; }
+h3, h4, h5, h6,
+:is(.home, .v2) :is(h3, h4, h5, h6) { letter-spacing: -0.01em !important; }
