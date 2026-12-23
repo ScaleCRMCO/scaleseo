@@ -1,5 +1,15 @@
 /* Services hub — Bilberrry numbered list on the shared v3 system */
-.hero { padding: 152px 0 72px; }
+.hero { position: relative; overflow: hidden; padding: 148px 0 104px; }
+.heroWrap { position: relative; }
+.heroMark { position: absolute; left: 50%; bottom: -46%; width: min(66vw, 860px); transform: translateX(-38%); color: rgba(0, 153, 255, 0.14); pointer-events: none; }
+.heroMark svg { width: 100%; height: auto; display: block; }
+.hero .crumbs a, .hero .crumbs span, .hero .crumbs li { color: rgba(254, 254, 254, 0.6) !important; }
+.heroGrid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: end; min-height: 440px; }
+.heroGrid > div:first-child { align-self: start; }
+.heroLabel { display: block; margin-bottom: 24px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0099FF; }
+.hero .h1 { max-width: 11ch; font-size: clamp(44px, 5.8vw, 82px); line-height: 1; color: #FEFEFE; }
+.heroSide { max-width: 520px; justify-self: end; }
+.hero .lead { margin: 0; font-size: 20px; color: #FEFEFE; }
 .crumbs { margin-bottom: 40px; }
 .labelled { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
 .sideLabel { padding-top: 14px; font-size: 15px; font-weight: 600; }
@@ -44,7 +54,10 @@
 .points li::before { content: ""; position: absolute; left: 0; top: 1.3em; width: 8px; height: 8px; background: #0099FF; }
 
 @media (max-width: 900px) {
-  .hero { padding: 112px 0 48px; }
+  .hero { padding: 112px 0 72px; }
+  .heroGrid { grid-template-columns: 1fr; gap: 40px; min-height: 0; }
+  .heroSide { justify-self: start; }
+  .heroMark { width: 120vw; bottom: -30%; transform: translateX(-50%); }
   .labelled, .cols2, .cols2Dark, .cta, .results { grid-template-columns: 1fr; gap: 24px; }
   .sideLabel { padding-top: 0; }
   .quick { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
@@ -55,5 +68,5 @@
 .ctaSolo { grid-template-columns: 1fr; max-width: none; }
 .ctaSolo > div { max-width: 760px; }
 
-.heroBody { margin: 28px 0 0; max-width: 720px; }
+.heroBody { margin: 20px 0 0; font-size: 16px; line-height: 1.65; color: rgba(254, 254, 254, 0.72); }
 .heroBtn { margin-top: 32px; }

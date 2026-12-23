@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { withShare } from "../../lib/share";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
+import HeroMark from "../sections/home/HeroMark";
 import { type FaqItem } from "./ServicesFaq";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
@@ -232,20 +233,20 @@ export default function ServicesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
-      <header className={`${v.white} ${styles.hero}`}>
-        <div className={v.wrap}>
+      <header className={`${v.navy} ${styles.hero}`} data-nav="dark">
+        <HeroMark className={styles.heroMark} />
+        <div className={`${v.wrap} ${styles.heroWrap}`}>
           <div className={styles.crumbs}>
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Services" }]} schema={false} />
           </div>
-          <div className={styles.labelled}>
-            <span className={styles.sideLabel}>Our services</span>
+          <div className={styles.heroGrid}>
             <div>
+              <span className={styles.heroLabel}>Our services</span>
               <h1 className={styles.h1}>SEO &amp; Digital Marketing Services</h1>
+            </div>
+            <div className={styles.heroSide}>
               <p className={styles.lead}>We help established businesses get noticed, reach the right clients, and grow using search.</p>
-              <p className={`${v.p} ${styles.heroBody}`}>Scale SEO is an independent digital marketing agency and SEO consultancy in Calgary, Alberta. We offer SEO, website design and development, Google Ads management, and AI search optimization for accounting firms, professional service providers, and established businesses in Canada and around the world.</p>
-              <ul className={styles.quick}>
-                {services.map((x) => <li key={x.href}><Link href={x.href}>/ {x.title}</Link></li>)}
-              </ul>
+              <p className={styles.heroBody}>Scale SEO is an independent digital marketing agency and SEO consultancy in Calgary, Alberta. We offer SEO, website design and development, Google Ads management, and AI search optimization for accounting firms, professional service providers, and established businesses in Canada and around the world.</p>
               <div className={styles.heroBtn}><Btn href={BOOKING_URL} external>Book a Strategy Call</Btn></div>
             </div>
           </div>
