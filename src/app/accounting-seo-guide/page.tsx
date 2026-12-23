@@ -6,6 +6,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
 import b from "../blog/[slug]/page.module.css";
+import AuthorCard from "../blog/AuthorCard";
 import g from "./page.module.css";
 import { loadGuide, plainText, type Block } from "./parse";
 
@@ -242,14 +243,7 @@ export default function AccountingSeoGuide() {
           </details>
           <Body blocks={blocks} />
 
-          <section className={b.authorBox} aria-label="About the author">
-            <span className={b.authorImg}><Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder of Scale SEO" fill sizes="96px" /></span>
-            <div>
-              <span className={b.metaLabel}>About the author</span>
-              <Link href="/corbin-jensen" className={b.authorName}>Corbin Jensen</Link>
-              <span className={b.metaSub}>Founder of Scale SEO</span>
-            </div>
-          </section>
+          <AuthorCard role="Founder of Scale SEO" />
         </article>
       </div>
     </main>

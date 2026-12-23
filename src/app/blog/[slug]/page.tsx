@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withShare } from "../../../lib/share";
 import Link from "next/link";
+import AuthorCard from "../AuthorCard";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import Image, { getImageProps } from "next/image";
@@ -326,17 +327,7 @@ export default function BlogPostPage({
           })}
 
           {/* Author box */}
-          <section className={styles.authorBox} aria-label="About the author">
-            <span className={styles.authorImg}>
-              <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder of Scale SEO" fill sizes="96px" />
-            </span>
-            <div>
-              <span className={styles.metaLabel}>About the author</span>
-              <Link href="/corbin-jensen" className={styles.authorName}>Corbin Jensen</Link>
-              <span className={styles.metaSub}>Founder, Scale SEO</span>
-              <p className={styles.authorLead}>Written by the person who does the SEO work, not an account manager.</p>
-            </div>
-          </section>
+<AuthorCard role="Founder, Scale SEO" lead="Written by the person who does the SEO work, not an account manager." />
         </article>
       </div>
 

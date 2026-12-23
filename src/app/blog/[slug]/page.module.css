@@ -70,13 +70,17 @@
 .reference a:hover { color: #0099FF; }
 .reference p { margin: 4px 0 0; font-size: 15px; color: rgba(8, 20, 35, 0.65); }
 
-.authorBox { display: flex; gap: 24px; align-items: flex-start; margin-top: 64px; padding: 28px; background: #F1F3F6; }
-.authorBox > div { display: flex; flex-direction: column; gap: 2px; }
-.authorImg { position: relative; width: 88px; height: 88px; flex: none; overflow: hidden; }
+.authorBox { display: flex; gap: 28px; align-items: center; margin-top: 64px; padding: 36px 36px; background: #a3caeb; color: #081423; }
+.authorText { display: flex; flex: 1; flex-direction: column; gap: 2px; min-width: 0; }
+.authorImg { position: relative; width: 96px; height: 96px; flex: none; overflow: hidden; border-radius: 50%; background: #FEFEFE; }
 .authorImg img { object-fit: cover; }
-.authorName { margin-top: 4px; font-size: 20px; font-weight: 600; color: #081423; text-decoration: none; }
-.authorName:hover { color: #0099FF; }
-.authorLead { margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: rgba(8, 20, 35, 0.75); }
+.authorLabel { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(8, 20, 35, 0.62); }
+.authorName { margin-top: 4px; font-size: 22px; font-weight: 600; color: #081423; text-decoration: none; transition: color 0.2s ease; }
+.authorName:hover { text-decoration: underline; text-underline-offset: 4px; }
+.authorRole { font-size: 14px; color: rgba(8, 20, 35, 0.72); }
+.authorLead { margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: #081423; }
+.authorLinkedin { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; flex: none; align-self: center; background: #FEFEFE; color: #081423; transition: background-color 0.2s ease, color 0.2s ease; }
+.authorLinkedin:hover { background: #081423; color: #FEFEFE; }
 
 /* Related */
 .related { padding: 96px 0; background: #FEFEFE; border-top: 1px solid rgba(8, 20, 35, 0.1); color: #081423; }
@@ -108,7 +112,8 @@
   .meta > .byline + * { padding-left: 0; border-left: 0; }
   .relatedRow { grid-template-columns: 110px 1fr; gap: 16px; }
   .relatedName { font-size: 16px; }
-  .authorBox { flex-direction: column; }
+  .authorBox { flex-direction: column; align-items: flex-start; gap: 20px; padding: 28px 24px; }
+  .authorLinkedin { align-self: flex-start; }
   .takeaways { padding: 22px 20px; }
 }
 .prefBtn { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; padding: 10px 18px 10px 14px; border: 1px solid rgba(8, 20, 35, 0.18); border-radius: 999px; color: #081423; font-size: 15px; font-weight: 500; text-decoration: none; transition: border-color 0.2s ease, background-color 0.2s ease; }
