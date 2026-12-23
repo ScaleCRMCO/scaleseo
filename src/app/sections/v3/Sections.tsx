@@ -7,11 +7,7 @@ import Signature from "../../components/Signature";
 import HeroMark from "../home/HeroMark";
 import { posts } from "../../blog/posts";
 import { covers } from "../../blog/covers";
-import localFont from "next/font/local";
-
-// Righteous (SIL Open Font License), self-hosted. Used only for the large
-// "Scale SEO" wordmark at the foot of the homepage blog section.
-const wordmarkFont = localFont({ src: "../../fonts/Righteous-Regular.woff2", weight: "400", display: "swap", variable: "--font-wordmark" });
+import { wordmarkFont } from "../../fonts/wordmark";
 
 const CAL = "https://cal.com/corbinjensen-scaleseo/30min";
 
@@ -487,24 +483,6 @@ export function Blog() {
       </div>
       <div className={`${s.wordmark} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">
         Scale SE<span className={s.wmO}>O<svg className={s.wmArrow} viewBox="138 86 518 518" aria-hidden="true"><path fill="currentColor" d="M517.25 224.57 517.26 603.77 655.36 603.74 655.35 86.46H138.08V224.59Z" /></svg></span>
-      </div>
-    </section>
-  );
-}
-
-/* 13. Closing CTA — contained navy panel */
-export function Cta() {
-  return (
-    <section className={`${s.white} ${s.ctaSec} ${s.ctaSecTop}`} id="contact">
-      <div className={s.wrap}>
-        <div className={s.ctaBox} data-nav="dark">
-          <HeroMark className={s.ctaMark} />
-          <Eyebrow>Contact</Eyebrow>
-          <h2 className={s.h2}>Let&rsquo;s talk about your business.</h2>
-          <p className={s.p}>Whether you&rsquo;re an accounting firm or another type of business, we&rsquo;d love to learn about your objectives and where you want to go from here.</p>
-          <p className={s.p}>Just let us know what you&rsquo;re aiming for and we&rsquo;ll go through whether Scale SEO is the right option for you.</p>
-          <Btn href={CAL} external>Book a Strategy Call</Btn>
-        </div>
       </div>
     </section>
   );

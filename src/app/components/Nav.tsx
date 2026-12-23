@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import styles from "./Nav.module.css";
+import { wordmarkFont } from "../fonts/wordmark";
 
 const seoLinks = [
   { href: "/services/seo", name: "SEO Services", sub: "Complete SEO management" },
@@ -90,12 +91,8 @@ export default function Nav() {
             <span className={styles.srOnly}>Scale SEO</span>
             {/* Visual wordmark: "Scale SE" + the O drawn as the mark; hidden from
                 assistive tech and text extraction in favour of the text above */}
-            <span className={styles.logoText} aria-hidden="true">
-              Scale SE
-              <svg className={styles.logoMark} viewBox="0 0 366 366" fill="none" stroke="#0099FF" aria-hidden="true">
-                <circle cx="183" cy="183" r="164" strokeWidth="44" />
-                <path d="M101 139 H224.5 V262" strokeWidth="46" />
-              </svg>
+            <span className={`${styles.logoText} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">
+              Scale SE<span className={styles.logoO}>O<svg className={styles.logoArrow} viewBox="138 86 518 518" aria-hidden="true"><path fill="currentColor" d="M517.25 224.57 517.26 603.77 655.36 603.74 655.35 86.46H138.08V224.59Z" /></svg></span>
             </span>
           </Link>
 

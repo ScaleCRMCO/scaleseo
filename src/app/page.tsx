@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { withShare } from "../lib/share";
-import { Hero, Intro, Services, Cases, Founder, HandsOn, Industries, Process, Compare, Faq, Blog, Cta } from "./sections/v3/Sections";
+import { Hero, Intro, Services, Cases, Founder, HandsOn, Industries, Process, Compare, Faq, Blog } from "./sections/v3/Sections";
 import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
@@ -89,7 +89,6 @@ export default function Home() {
       <Process />
       <Compare />
       <Faq faqs={faqs} />
-      <Cta />
       <Blog />
     </main>
   );

@@ -172,7 +172,6 @@
 
 /* ---- CTA ---- */
 .ctaSec { padding: 0 0 40px; }
-.ctaSecTop { padding: 120px 0; }
 .ctaBox { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding: 96px 64px; background: var(--navy); color: var(--white); --dim: rgba(254, 254, 254, 0.7); }
 .ctaBox .eyebrow, .ctaBox .h2 { margin: 0; position: relative; }
 .ctaBox .p { max-width: 560px; position: relative; }

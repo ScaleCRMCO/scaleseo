@@ -1,7 +1,7 @@
 /* Slim single-row nav (Mamba/Bilberrry): logo | links | slim CTA, inside the
    1280px column. White by default, navy over data-nav="dark" sections. */
 .nav {
-  --nav-ink: #081423; --nav-blue: #0099FF; --nav-rule: rgba(8, 20, 35, 0.1); --nav-dim: rgba(8, 20, 35, 0.72);
+  --nav-ink: #081423; --nav-bg: #FEFEFE; --nav-blue: #0099FF; --nav-rule: rgba(8, 20, 35, 0.1); --nav-dim: rgba(8, 20, 35, 0.72);
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
   padding-top: env(safe-area-inset-top, 0px);
   background: #FEFEFE; border-bottom: 1px solid var(--nav-rule); color: var(--nav-ink);
@@ -10,8 +10,9 @@
 }
 .inner { display: flex; align-items: center; gap: 40px; max-width: 1360px; height: 72px; margin: 0 auto; padding: 0 40px; }
 .brand { display: flex; align-items: center; color: var(--nav-ink); text-decoration: none; margin-right: auto; }
-.logoText { display: inline-flex; align-items: center; font-size: 28px; font-weight: 700; letter-spacing: -0.035em; line-height: 1; white-space: nowrap; color: currentColor; }
-.logoMark { width: 0.78em; height: 0.78em; margin-left: 0.04em; overflow: visible; }
+.logoText { display: inline-block; font-size: 32px; font-weight: 400; letter-spacing: 0; line-height: 1; white-space: nowrap; color: currentColor; -webkit-text-stroke: 0.046em var(--nav-bg); transition: -webkit-text-stroke-color 0.3s ease; }
+.logoO { position: relative; }
+.logoArrow { position: absolute; left: 0.2075em; top: 0.5125em; width: 0.28em; height: 0.28em; }
 
 .links { display: flex; align-items: center; gap: 32px; }
 .link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 0; background: none; border: 0; font: inherit; font-size: 15px; font-weight: 500; color: var(--nav-ink); text-decoration: none; cursor: pointer; transition: color 0.2s ease; }
@@ -46,7 +47,7 @@
 .megaAll:hover { background: #F1F3F6; color: #0099FF; }
 
 /* Dark variant */
-.dark { --nav-ink: #FEFEFE; --nav-rule: rgba(254, 254, 254, 0.14); background: #081423; }
+.dark { --nav-ink: #FEFEFE; --nav-bg: #081423; --nav-rule: rgba(254, 254, 254, 0.14); background: #081423; }
 
 /* Burger + mobile */
 .burger { display: none; flex-direction: column; justify-content: center; gap: 7px; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; }
@@ -59,7 +60,7 @@
   .links, .cta { display: none; }
   .burger { display: flex; }
   .inner { height: 64px; padding: 0 20px; }
-  .logoText { font-size: 24px; }
+  .logoText { font-size: 28px; }
 }
 
 .mobileMenu {
