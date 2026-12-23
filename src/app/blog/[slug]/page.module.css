@@ -79,8 +79,9 @@
 .authorName:hover { text-decoration: underline; text-underline-offset: 4px; }
 .authorRole { font-size: 14px; color: rgba(8, 20, 35, 0.72); }
 .authorLead { margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: #081423; }
-.authorLinkedin { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; flex: none; align-self: center; background: #FEFEFE; color: #081423; transition: background-color 0.2s ease, color 0.2s ease; }
-.authorLinkedin:hover { background: #081423; color: #FEFEFE; }
+.authorLinkedin { display: inline-flex; flex: none; align-self: center; line-height: 0; transition: transform 0.2s ease, opacity 0.2s ease; }
+.authorLinkedin svg { display: block; }
+.authorLinkedin:hover { transform: translateY(-2px); opacity: 0.9; }
 
 /* Related */
 .related { padding: 96px 0; background: #FEFEFE; border-top: 1px solid rgba(8, 20, 35, 0.1); color: #081423; }
