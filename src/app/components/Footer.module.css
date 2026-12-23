@@ -30,8 +30,6 @@
 .row:hover { color: #0099FF; }
 .row:hover .corner { opacity: 1; }
 
-.wordmark { display: block; padding-bottom: 48px; }
-.logo { display: block; width: 100%; height: auto; }
 
 .bottom { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding: 24px 0 32px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--dim); }
 .bottomRight { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }

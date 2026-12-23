@@ -117,12 +117,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Wordmark, contained to the column */}
-        <Link href="/" className={styles.wordmark} aria-label="Scale SEO home">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/scaleseo-wordmark-white.svg" alt="Scale SEO" className={styles.logo} />
-        </Link>
-
         <div className={styles.bottom}>
           <div className={styles.copy}>
             © 2026 Scale SEO
