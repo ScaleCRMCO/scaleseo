@@ -148,9 +148,14 @@
 
 /* ---- blog ---- */
 .blog { display: grid; gap: 24px; }
+.sec.blogSec { padding-bottom: 0; }
+.blogSec { position: relative; overflow: hidden; background: #0099FF; color: var(--navy); --dim: rgba(8, 20, 35, 0.78); --rule: rgba(8, 20, 35, 0.2); }
+.blogSec .mark { color: var(--navy); }
+.wordmark { margin: 72px 0 -0.24em; font-size: min(19.6vw, 286px); line-height: 1; text-align: center; white-space: nowrap; color: var(--navy); letter-spacing: -0.01em; user-select: none; pointer-events: none; }
 
 /* ---- CTA ---- */
 .ctaSec { padding: 0 0 40px; }
+.ctaSecTop { padding: 120px 0; }
 .ctaBox { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding: 96px 64px; background: var(--navy); color: var(--white); --dim: rgba(254, 254, 254, 0.7); }
 .ctaBox .eyebrow, .ctaBox .h2 { margin: 0; position: relative; }
 .ctaBox .p { max-width: 560px; position: relative; }
@@ -171,6 +176,8 @@
 @media (max-width: 760px) {
   .wrap { padding: 0 20px; }
   .sec { padding: 80px 0; }
+  .sec.blogSec { padding-bottom: 0; }
+  .wordmark { margin-top: 48px; }
   .head, .split { grid-template-columns: 1fr; gap: 24px; }
   .head > .p, .headSide { justify-self: start; }
   .head { margin-bottom: 48px; }

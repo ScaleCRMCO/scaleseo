@@ -7,6 +7,11 @@ import Signature from "../../components/Signature";
 import HeroMark from "../home/HeroMark";
 import { posts } from "../../blog/posts";
 import PostCard from "../../blog/PostCard";
+import localFont from "next/font/local";
+
+// Righteous (SIL Open Font License), self-hosted. Used only for the large
+// "Scale SEO" wordmark at the foot of the homepage blog section.
+const wordmarkFont = localFont({ src: "../../fonts/Righteous-Regular.woff2", weight: "400", display: "swap", variable: "--font-wordmark" });
 
 const CAL = "https://cal.com/corbinjensen-scaleseo/30min";
 
@@ -449,7 +454,7 @@ export function Blog() {
   const latest = posts.slice(0, 3);
   if (!latest.length) return null;
   return (
-    <section className={`${s.white} ${s.sec}`} id="blog" aria-labelledby="blog-h">
+    <section className={`${s.sec} ${s.blogSec}`} id="blog" aria-labelledby="blog-h">
       <div className={s.wrap}>
         <div className={s.head}>
           <div>
@@ -465,6 +470,7 @@ export function Blog() {
           {latest.map((post) => <PostCard key={post.slug} post={post} />)}
         </div>
       </div>
+      <div className={`${s.wordmark} ${wordmarkFont.variable} brand-wordmark`} aria-hidden="true">Scale SEO</div>
     </section>
   );
 }
@@ -472,7 +478,7 @@ export function Blog() {
 /* 13. Closing CTA — contained navy panel */
 export function Cta() {
   return (
-    <section className={`${s.white} ${s.ctaSec}`} id="contact">
+    <section className={`${s.white} ${s.ctaSec} ${s.ctaSecTop}`} id="contact">
       <div className={s.wrap}>
         <div className={s.ctaBox} data-nav="dark">
           <HeroMark className={s.ctaMark} />

@@ -89,8 +89,8 @@ export default function Home() {
       <Process />
       <Compare />
       <Faq faqs={faqs} />
-      <Blog />
       <Cta />
+      <Blog />
     </main>
   );
 }
