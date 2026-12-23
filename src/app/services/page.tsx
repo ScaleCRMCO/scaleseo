@@ -241,7 +241,6 @@ export default function ServicesPage() {
           </div>
           <div className={styles.heroGrid}>
             <div>
-              <span className={styles.heroLabel}>Our services</span>
               <h1 className={styles.h1}>SEO &amp; Digital Marketing Services</h1>
             </div>
             <div className={styles.heroSide}>
