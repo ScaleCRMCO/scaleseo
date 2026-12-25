@@ -123,11 +123,11 @@ export default function WebDevelopmentPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ServiceTemplate
         crumb="Web Development"
-        title="Website Design & Development for Accounting Firms in Canada"
-        heroLead="Custom, fast-loading websites built to turn high-intent search visitors into corporate tax, bookkeeping, and fractional CFO retainers."
+        title="Calgary Web Design and Development"
+        heroLead="We create custom websites that help you attract more customers and support your business as it grows. At Scale SEO, we design and build websites for professional service firms and established businesses in Calgary, throughout Canada, and around the world."
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-tablets.webp", alt: "Two tablets showing a business website being designed and coded in a website builder" }}
-        heroSecondary={{ href: "/results", label: "View Client Results" }}
+        heroSecondary={{ href: "/results", label: "View Our Work" }}
         statementLabel="Website development"
         statementHeading
         statement="Built for Search & Conversion"
