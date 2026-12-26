@@ -66,79 +66,181 @@ const faqs: FaqItem[] = [
   { q: "Do you work with businesses outside Calgary?", a: ["Yes. Scale SEO is based in Calgary, Alberta, and works remotely with businesses throughout Canada and internationally, including Australia."] },
 ];
 
-// Supplied schema. The FAQPage node is built from the `faqs` array above so
-// it always matches the visible FAQ (the FAQ section's own schema is off).
-const PAGE = "https://scaleseo.co/services/web-development";
+// Supplied schema.
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: "Calgary Web Design & Development",
-      description: "We offer custom website design and development in Calgary. Our team helps professional service firms and established businesses across Canada build and improve their websites.",
-      isPartOf: { "@id": "https://scaleseo.co/#website" },
-      about: { "@id": `${PAGE}#service` },
-      mainEntity: { "@id": `${PAGE}#service` },
-      publisher: { "@id": "https://scaleseo.co/#organization" },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      inLanguage: "en-CA",
+      "@id": "https://scaleseo.co/services/web-development#webpage",
+      "url": "https://scaleseo.co/services/web-development",
+      "name": "Calgary Web Design & Development | Scale SEO",
+      "description": "Custom website design and development in Calgary. Scale SEO builds and improves websites for professional service firms and established businesses across Canada.",
+      "isPartOf": {
+        "@id": "https://scaleseo.co/#website"
+      },
+      "about": {
+        "@id": "https://scaleseo.co/services/web-development#service"
+      },
+      "mainEntity": {
+        "@id": "https://scaleseo.co/services/web-development#service"
+      },
+      "publisher": {
+        "@id": "https://scaleseo.co/#organization"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://scaleseo.co/services/web-development#primaryimage"
+      },
+      "breadcrumb": {
+        "@id": "https://scaleseo.co/services/web-development#breadcrumb"
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://scaleseo.co/services/web-development#primaryimage",
+      "url": "https://scaleseo.co/images/web-development-tablets.webp",
+      "contentUrl": "https://scaleseo.co/images/web-development-tablets.webp",
+      "caption": "Website design and development for business websites"
     },
     {
       "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "Website Design & Development for Accounting Firms",
-      serviceType: "Website Design and Development",
-      url: PAGE,
-      description: "Custom website design, development, redesigns, and expansion for Canadian accounting firms, CPA practices, tax firms, and bookkeepers. Includes practice area and service page architecture, technical SEO foundations, structured data, flexible CMS builds (including Webflow), and conversion-focused lead capture.",
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-      provider: { "@id": "https://scaleseo.co/#organization" },
-      areaServed: [
-        { "@type": "City", name: "Calgary" },
-        { "@type": "AdministrativeArea", name: "Alberta" },
-        { "@type": "Country", name: "Canada" },
+      "@id": "https://scaleseo.co/services/web-development#service",
+      "name": "Calgary Web Design and Development",
+      "serviceType": [
+        "Website Design",
+        "Website Development",
+        "Website Redesign"
       ],
-      audience: { "@type": "BusinessAudience", audienceType: "Canadian accounting firms, CPA practices, tax specialists, and bookkeepers" },
-      offers: {
+      "url": "https://scaleseo.co/services/web-development",
+      "description": "Scale SEO provides custom website design, development and website redesign services in Calgary, Alberta. Projects include website architecture, responsive design, technical SEO, content development, custom functionality, integrations and conversion tracking. Scale SEO works with professional service firms and established businesses across Canada and internationally, with particular experience in accounting, financial services and construction.",
+      "provider": {
+        "@id": "https://scaleseo.co/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/services/web-development#webpage"
+      },
+      "image": {
+        "@id": "https://scaleseo.co/services/web-development#primaryimage"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada"
+            }
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Alberta"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Professional service firms, accounting firms, financial service providers, construction companies and established businesses"
+      },
+      "offers": {
         "@type": "Offer",
-        url: "https://scaleseo.co/pricing",
-        description: "Custom quote. Standalone website projects and major redevelopments are scoped and quoted separately based on project requirements. Routine website improvements can be included in monthly SEO management.",
-        seller: { "@id": "https://scaleseo.co/#organization" },
+        "url": "https://scaleseo.co/pricing",
+        "description": "Website design and development projects are quoted individually based on website size, design requirements, custom functionality and technical complexity.",
+        "seller": {
+          "@id": "https://scaleseo.co/#organization"
+        }
       },
-      hasOfferCatalog: {
+      "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        name: "Accounting Website Development Services",
-        itemListElement: [
-          "Custom Website Design & User Experience",
-          "Practice Area & Service Page Architecture",
-          "Technical SEO & Core Web Vitals Foundations",
-          "Flexible CMS & Ongoing Website Expansion",
-          "Conversion-Focused Lead Capture",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
+        "name": "Website Design and Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Website Design",
+              "description": "Responsive website design tailored to each business, its brand and its customers across desktop, tablet and mobile devices."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Development",
+              "description": "Custom website development using Webflow, Next.js and other suitable technologies, including improvements to existing websites."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Structure & Content",
+              "description": "Website architecture, navigation planning, service page development and supporting content informed by customer search behaviour."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Technical SEO",
+              "description": "Technical search engine optimization covering website performance, indexing, metadata, structured data, internal linking and redirects."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Functionality & Integrations",
+              "description": "Custom website functionality including interactive calculators, quotation forms, booking systems and third-party software integrations."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Analytics & Conversion Tracking",
+              "description": "Google Analytics and Google Search Console configuration, including tracking for enquiries, form submissions, phone calls and bookings."
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${PAGE}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://scaleseo.co/" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://scaleseo.co/services" },
-        { "@type": "ListItem", position: 3, name: "Web Development", item: PAGE },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${PAGE}#faq`,
-      isPartOf: { "@id": `${PAGE}#webpage` },
-      inLanguage: "en-CA",
-      mainEntity: faqs.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a.filter((x) => !/^\[[^\]]+\]\([^)]+\)$/.test(x)).map((x) => x.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")).join(" ") },
-      })),
-    },
-  ],
+      "@id": "https://scaleseo.co/services/web-development#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://scaleseo.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://scaleseo.co/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Web Development",
+          "item": "https://scaleseo.co/services/web-development"
+        }
+      ]
+    }
+  ]
 };
 
 
