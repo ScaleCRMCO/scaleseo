@@ -10,9 +10,9 @@ import sc from "./showcase.module.css";
 import { Btn } from "../../sections/v3/ui";
 
 export const metadata: Metadata = withShare({
-  title: { absolute: "Website Design & Development for Accounting Firms | Scale SEO" },
+  title: { absolute: "Calgary Web Design & Development | Scale SEO" },
   description:
-    "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
+    "We offer custom website design and development in Calgary. Our team helps professional service firms and established businesses across Canada build and improve their websites.",
   alternates: { canonical: "/services/web-development" },
 });
 
@@ -76,8 +76,8 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${PAGE}#webpage`,
       url: PAGE,
-      name: "Website Design & Development for Accounting Firms | Scale SEO",
-      description: "Custom website design and development for Canadian accounting firms and CPA practices. Fast, conversion-focused sites built with technical SEO from day one.",
+      name: "Calgary Web Design & Development",
+      description: "We offer custom website design and development in Calgary. Our team helps professional service firms and established businesses across Canada build and improve their websites.",
       isPartOf: { "@id": "https://scaleseo.co/#website" },
       about: { "@id": `${PAGE}#service` },
       mainEntity: { "@id": `${PAGE}#service` },
