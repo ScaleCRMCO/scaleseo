@@ -17,10 +17,10 @@ export const metadata: Metadata = withShare({
 });
 
 const steps: { title: string; body: string }[] = [
-  { title: "Audit & Architecture", body: "We review your current website, competitor positioning, and target services to map out a clear sitemap, wireframe structure, and project scope." },
-  { title: "Design & Build", body: "We design custom, authoritative layouts and build out your core practice area pages with technical SEO, mobile speed, and CRA-accurate terminology baked in." },
-  { title: "QA, Tracking & Launch", body: "Before going live, we test every form, mobile breakpoint, redirect, and Google Analytics / Search Console tracking event so zero data or rankings are lost." },
-  { title: "Ongoing Expansion", body: "After launch, your site can continue growing through monthly SEO, new service pages, and conversion refinements backed by real search data." },
+  { title: "Research & Planning", body: "We\u2019ll go through your business, your existing website, your competitors and your target customers. On that basis we\u2019ll put together the site structure, the functionality and the project scope." },
+  { title: "Design & Development", body: "We design and develop your website, build out the individual pages and integrate in all the features that your business requires. You\u2019ll have the opportunity to review the work as we go." },
+  { title: "Testing & Launch", body: "We test your website on different devices, check forms and tracking, set up any needed redirects, and review technical SEO before launch." },
+  { title: "Ongoing Support", body: "Following launch we can of course carry on with the maintenance of your site, adding new features, developing content and continuing with our [ongoing SEO services](/services/seo)." },
 ];
 
 const faqs: FaqItem[] = [
@@ -285,7 +285,7 @@ export default function WebDevelopmentPage() {
           "We combine custom web development with technical SEO from day one, building sites that position your firm as the clear authority in your market and make it effortless for qualified prospects to book a consultation.",
         ]}
         statementTags={["Custom Website Design & UX", "Practice Area & Service Page Architecture", "Technical SEO & Speed Foundations", "Flexible CMS & Ongoing Expansion", "Conversion-Focused Lead Capture"]}
-        process={{ title: "Our Website Development Process", lead: "From planning to launch and beyond, each stage builds on the one before it.", items: steps }}
+        process={{ label: "Our Process", title: "From Planning to Launch", items: steps }}
         pricing={{
           title: "Website Development Pricing",
           from: "Pricing",

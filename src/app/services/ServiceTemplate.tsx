@@ -380,15 +380,15 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         <section className={`${v.white} ${v.sec}`}>
           <div className={v.wrap}>
             <div className={v.head}>
-              <div><h2 className={v.h2}>{p.process.title}</h2></div>
-              <p className={v.p}>{p.process.lead}</p>
+              <div>{p.process.label && <span className={s.secLabel}>{p.process.label}</span>}<h2 className={v.h2}>{p.process.title}</h2></div>
+              {p.process.lead && <p className={v.p}>{p.process.lead}</p>}
             </div>
             <ol className={`${v.timeline} ${p.process.items.length === 4 ? v.cols4 : v.cols3}`}>
               {p.process.items.map((x, i) => (
                 <li key={x.title} className={v.step}>
                   <span className={v.stepDot}>0{i + 1}</span>
                   <h3 className={v.h3}>{x.title}</h3>
-                  {(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b} className={v.p}>{b}</p>)}
+                  {(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b} className={v.p}>{withLinks(b)}</p>)}
                 </li>
               ))}
             </ol>
