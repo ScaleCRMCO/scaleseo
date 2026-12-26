@@ -9,37 +9,31 @@ import au from "./audit.module.css";
 import CapsSection from "../CapsSection";
 
 export const metadata: Metadata = withShare({
-  title: { absolute: "SEO Audit Services Calgary | Scale SEO" },
+  title: { absolute: "SEO Audit Services Calgary | Technical SEO Audits | Scale SEO" },
   description:
-    "Independent SEO audits for Calgary and Canadian businesses. Get a clear review of your website, technical issues, search visibility and opportunities.",
+    "Independent SEO audits in Calgary and across Canada. Identify technical issues, investigate traffic declines and receive a prioritized action plan.",
   alternates: { canonical: "/services/seo-audits" },
 });
 
 const faqs: FaqItem[] = [
+  { q: "How long does an SEO audit take?", a: ["Turnaround time is dependent on the size of your site and the extent of the investigation. We\u2019ll provide you with an expected delivery date as part of the quotation process."] },
   {
-    q: "How much does an SEO audit cost?",
+    q: "Can you audit a website that\u2019s already receiving SEO services?",
     a: [
-      "Standalone audits are quoted individually. The cost depends on your website’s size, technical complexity, and whether you need a focused technical review or a broader assessment of keywords, competitors, and search opportunities.",
-      "We’ll confirm the scope and price before beginning.",
+      "Yes. We provide independent assessments for businesses working with existing SEO agencies or internal marketing teams.",
+      "We can look at your current search performance, spot the issues and give you a second view on your current strategy.",
     ],
   },
-  {
-    q: "Do you fix the issues found during the audit?",
-    a: [
-      "Implementation isn’t automatically included in a standalone audit.",
-      "You’ll receive recommendations that you can use independently. If you need help making the changes, we can discuss a separate development project or ongoing SEO engagement.",
-    ],
-  },
-  {
-    q: "Do I need to sign up for monthly SEO?",
-    a: ["No. A standalone audit is a one-time consulting service with no ongoing commitment."],
-  },
+  { q: "Do you fix the issues identified during the audit?", a: ["Implementation is quoted separately. You\u2019re more than welcome to use your own dev/marketing team or we can obviously provide that through a dedicated project or through our [ongoing SEO services](/services/seo)."] },
   {
     q: "What access do you need?",
     a: [
-      "We can review many aspects of a website without administrative access. Google Search Console access is useful for understanding existing search performance and indexing issues, but we’ll confirm what’s needed before the audit begins.",
+      "We can assess many aspects of your website using publicly available information.",
+      "Access to Google Search Console and Google Analytics will allow us to look at historical performance, indexing issues and any changes to organic traffic. We\u2019ll confirm what level of access is required prior to us starting.",
     ],
   },
+  { q: "Do I need to commit to monthly SEO?", a: ["No. A standalone SEO audit is a one-off consulting service with no ongoing commitment."] },
+  { q: "Do you provide SEO audits outside Calgary?", a: ["Yes we work remotely with businesses all over Canada and internationally."] },
 ];
 
 
@@ -50,8 +44,8 @@ const auditsJsonLd = {
       "@type": "WebPage",
       "@id": "https://scaleseo.co/services/seo-audits#webpage",
       "url": "https://scaleseo.co/services/seo-audits",
-      "name": "SEO Audit Services Calgary | Scale SEO",
-      "description": "Independent SEO audits for Calgary and Canadian businesses. Get a clear review of your website, technical issues, search visibility and opportunities.",
+      "name": "SEO Audit Services Calgary | Technical SEO Audits | Scale SEO",
+      "description": "Independent SEO audits in Calgary and across Canada. Identify technical issues, investigate traffic declines and receive a prioritized action plan.",
       "isPartOf": {
         "@id": "https://scaleseo.co/#website"
       },
