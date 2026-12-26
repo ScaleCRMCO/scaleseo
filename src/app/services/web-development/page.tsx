@@ -24,17 +24,46 @@ const steps: { title: string; body: string }[] = [
 ];
 
 const faqs: FaqItem[] = [
-  { q: "Can you improve my existing website?", a: ["Yes. We regularly improve established websites through design updates, new service pages, technical SEO fixes, and structural improvements. A complete rebuild isn\u2019t always necessary."] },
-  { q: "Which website platforms do you work with?", a: ["Our experience includes Webflow and other content management systems, along with custom code and technical website implementations. We recommend platforms based on each project\u2019s requirements."] },
+  {
+    q: "How much does website design cost in Calgary?",
+    a: [
+      "Our website projects are quoted on a project by project basis according to the number of pages, the design requirements and the amount of custom functionality and development required.",
+      "We provide a clear scope and a clear project cost prior to development getting underway.",
+      "[View our pricing](/pricing)",
+    ],
+  },
+  { q: "How long does it take to build a website?", a: ["Timelines are going to be dictated by the size of the site, the amount of content, the level of functionality and the review process. We\u2019ll establish an expected delivery schedule prior to the project commencing."] },
+  {
+    q: "Which website platforms do you work with?",
+    a: [
+      "We build websites using Webflow and bespoke frameworks such as Next.js. We also work with websites that are already built on platforms such as WordPress.",
+      "Our recommendation will be down to your requirements, your budget and how you intend to manage the site.",
+    ],
+  },
   {
     q: "Is SEO included with a new website?",
     a: [
-      "New websites include foundational SEO considerations such as site architecture, metadata, internal linking, and search accessibility.",
-      "Ongoing optimization and content development are available through our [monthly SEO services](/services/seo).",
+      "Yes. Technical SEO is built into the website development process (technical SEO, search research, page structure, metadata, internal linking etc).",
+      "Ongoing SEO, content publishing and authority building are all available as standalone campaigns.",
     ],
   },
-  { q: "Will I own my website?", a: ["Yes. You retain ownership of your website, content, accounts, and digital assets."] },
-  { q: "Do you work with accounting firms outside Calgary?", a: ["Yes. While Scale SEO is headquartered in Calgary, Alberta, we design and build websites remotely for CPA practices, tax firms, and bookkeepers across Canada—including Toronto, Vancouver, Edmonton, Ottawa, and Montreal—as well as select international partners."] },
+  {
+    q: "Will redesigning my website affect my Google rankings?",
+    a: [
+      "Website redesigns can have an impact on organic search performance, especially when you\u2019re changing URLs, content or navigation.",
+      "We look at the current search performance, identify the good pages and put in place the appropriate redirects to minimize the risk of us losing any visibility.",
+    ],
+  },
+  {
+    q: "Do you specialize in website design for accounting firms?",
+    a: [
+      "Yes, we have quite a bit of experience building websites for accounting firms and financial services providers in Canada and Australia.",
+      "This is about structuring the site around individual accounting services, client industries and advisory expertise.",
+      "[Explore our work with accounting firms](/industries/accounting-firms)",
+    ],
+  },
+  { q: "Will I own my website?", a: ["Yes. You keep ownership of your website, your original content, your custom code and your business accounts (subject to applicable third party platform and software licences)."] },
+  { q: "Do you work with businesses outside Calgary?", a: ["Yes. Scale SEO is based in Calgary, Alberta, and works remotely with businesses throughout Canada and internationally, including Australia."] },
 ];
 
 // Supplied schema. The FAQPage node is built from the `faqs` array above so
@@ -106,7 +135,7 @@ const jsonLd = {
       mainEntity: faqs.map((f) => ({
         "@type": "Question",
         name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a.map((x) => x.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")).join(" ") },
+        acceptedAnswer: { "@type": "Answer", text: f.a.filter((x) => !/^\[[^\]]+\]\([^)]+\)$/.test(x)).map((x) => x.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")).join(" ") },
       })),
     },
   ],
