@@ -171,9 +171,10 @@ export default function PricingPage() {
           <div className={styles.crumbs}>
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Pricing" }]} schema={false} />
           </div>
-          <h1 className={styles.h1}>SEO &amp; Website Development Pricing for Accounting Firms</h1>
-          <p className={styles.heroP}>Transparent, founder-led search management and custom web development for Canadian CPA practices, tax firms, and bookkeepers.</p>
-          <p className={styles.heroP}>Every engagement is scoped around your firm&rsquo;s practice areas, local market competition, and revenue targets&mdash;with clear deliverables agreed upon before we start.</p>
+          <h1 className={styles.h1}>SEO &amp; Digital Marketing Pricing</h1>
+          <p className={styles.heroLead}>Clear pricing. Flexible engagements.</p>
+          <p className={styles.heroP}>Scale SEO provides search engine optimization, website development and Google Ads management for professional service firms and established businesses across Canada and internationally.</p>
+          <p className={styles.heroP}>Every engagement is individually scoped with the work, fees and expectations all agreed prior to us starting.</p>
           <div className={styles.heroBtn}><Btn href={BOOKING_URL} external tone="blue">Book a Strategy Call</Btn></div>
           <div className={styles.badges}>
             <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" aria-label="Scale SEO — Semrush Certified Agency Partner">

@@ -2,6 +2,7 @@
 .hero { position: relative; overflow: hidden; padding: 140px 0 56px; background: radial-gradient(ellipse 85% 70% at 50% 100%, rgba(0, 153, 255, 0.22) 0%, rgba(0, 153, 255, 0.08) 45%, rgba(254, 254, 254, 0) 75%), #FEFEFE; }
 .heroInner { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .eyebrow { margin-top: 8px; font-size: 15px; font-weight: 600; color: #0099FF; }
+.heroLead { margin: 0 0 6px; font-size: clamp(19px, 1.6vw, 22px); line-height: 1.4; font-weight: 500; color: #081423; }
 .heroP { margin: 14px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: rgba(8, 20, 35, 0.72); }
 .badges { display: flex; align-items: center; justify-content: center; gap: 36px; margin-top: 56px; }
 .badges a { display: block; transition: transform 0.2s ease; }
