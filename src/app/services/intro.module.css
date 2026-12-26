@@ -1,4 +1,6 @@
-/* Centred intro statement under a service page hero (web development, SEO audits). */
-.intro { padding: 136px 0 72px; text-align: center; }
-.introText { max-width: 940px; margin: 0 auto; font-size: clamp(24px, 2.5vw, 34px); line-height: 1.32; font-weight: 500; letter-spacing: -0.015em; color: var(--navy, #081423); text-wrap: balance; }
-@media (max-width: 900px) { .intro { padding: 96px 0 48px; } }
+/* Centred intro statement under a service page hero (web development, SEO
+   audits): a short, narrow paragraph in brand blue with generous space around
+   it, like a pull statement. #0077CC keeps blue text readable on white. */
+.intro { padding: 120px 0 96px; text-align: center; }
+.introText { max-width: 640px; margin: 0 auto; font-size: clamp(19px, 1.6vw, 23px); line-height: 1.45; font-weight: 400; letter-spacing: -0.005em; color: #0077CC; text-wrap: balance; }
+@media (max-width: 900px) { .intro { padding: 80px 0 56px; } }
