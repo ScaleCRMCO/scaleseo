@@ -6,6 +6,7 @@ import ServiceTemplate from "../ServiceTemplate";
 import Image from "next/image";
 import v from "../../sections/v3/v3.module.css";
 import au from "./audit.module.css";
+import CapsSection from "../CapsSection";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "SEO Audit Services Calgary | Scale SEO" },
@@ -178,6 +179,13 @@ const auditsJsonLd = {
   ]
 };
 
+const reviewItems = [
+  { title: "Technical SEO & Indexing", body: "We look at how search engines find, crawl, and index your website. This covers things like redirects, canonical URLs, broken links, XML sitemaps, structured data, and how well your site performs." },
+  { title: "On-Page SEO & Website Structure", body: "We check your service pages, content, headings, metadata, and internal links to spot gaps, competing pages, and ways to improve your website\u2019s structure." },
+  { title: "Keywords & Search Performance", body: "With search data, we find out which searches bring visitors to your site, where your visibility has changed, and which important searches you could target better." },
+  { title: "Competitor Analysis & Local SEO", body: "When it makes sense, we compare your website to others competing for the same customers. We also check your Google Business Profile, local search presence, and how well you target your area." },
+];
+
 const reasons = [
   "Your organic traffic or inquiries have declined.",
   "Your important service pages aren\u2019t ranking on Google.",
@@ -225,6 +233,18 @@ export default function SeoAuditsPage() {
           "No ongoing commitment required.",
         ]}
         afterHero={<WhenAudit />}
+        top={
+          <CapsSection
+            id="review-h"
+            eyebrow="Our Audit Process"
+            title="What We Review"
+            lead={[
+              "We use website crawling tools, Google Search Console data, and hands-on analysis to check how your website is performing.",
+              "Each audit focuses on the specific questions you want answered.",
+            ]}
+            items={reviewItems}
+          />
+        }
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-hero.webp", alt: "Laptop showing an SEO audit dashboard with site health scores and issue reports" }}
         heroSecondary={{ href: "/contact", label: "Request an SEO Audit" }}

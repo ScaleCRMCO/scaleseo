@@ -7,6 +7,7 @@ import Image from "next/image";
 import v from "../../sections/v3/v3.module.css";
 import t from "../template.module.css";
 import sc from "./showcase.module.css";
+import CapsSection from "../CapsSection";
 import { Btn } from "../../sections/v3/ui";
 
 export const metadata: Metadata = withShare({
@@ -289,37 +290,6 @@ const capabilities: { title: string; body: string }[] = [
   { title: "Analytics & Conversion Tracking", body: "We set up GA and GSC and have tracking in place for the key actions we\u2019re interested in (form submissions, calls, consultation bookings etc)." },
 ];
 
-const Mark = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 366 366" fill="none" stroke="currentColor" aria-hidden="true">
-    <circle cx="183" cy="183" r="164" strokeWidth="36" />
-    <path d="M101 139 H224.5 V262" strokeWidth="38" />
-  </svg>
-);
-
-function Capabilities() {
-  return (
-    <section className={`${v.navy} ${sc.caps}`} data-nav="dark" aria-labelledby="caps-h">
-      <div className={sc.capsMark} aria-hidden="true"><Mark /></div>
-      <div className={`${v.wrap} ${sc.capsInner}`}>
-        <span className={sc.capsEyebrow}>Our Capabilities</span>
-        <h2 id="caps-h" className={`${v.h2} ${sc.capsH2}`}>What&rsquo;s Included in Our Website Development Services?</h2>
-        <div className={sc.capsGrid}>
-          <p className={sc.capsLead}>Every website is individually scoped around your business, customers and technical requirements.</p>
-          <ul className={sc.capsList}>
-            {capabilities.map((c) => (
-              <li key={c.title}>
-                <Mark className={sc.capIcon} />
-                <h3 className={sc.capTitle}>{c.title}</h3>
-                <p className={sc.capBody}>{c.body}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function Intro() {
   return (
     <section className={`${v.white} ${sc.intro}`}>
@@ -373,7 +343,7 @@ export default function WebDevelopmentPage() {
         title="Calgary Web Design and Development"
         heroLead="We create custom websites that help you attract more customers and support your business as it grows."
         afterHero={<><Intro /><Showcase /></>}
-        top={<Capabilities />}
+        top={<CapsSection id="caps-h" eyebrow="Our Capabilities" title={"What\u2019s Included in Our Website Development Services?"} lead={["Every website is individually scoped around your business, customers and technical requirements."]} items={capabilities} />}
         hideStatement
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-tablets.webp", alt: "Two tablets showing a business website being designed and coded in a website builder" }}
