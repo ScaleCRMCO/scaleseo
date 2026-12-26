@@ -9,8 +9,8 @@ import { Btn } from "../sections/v3/ui";
 import { Faq } from "../sections/v3/Faq";
 import styles from "./page.module.css";
 
-const TITLE = "SEO & Web Design Pricing for Accounting Firms | Scale SEO";
-const DESC = "Transparent monthly SEO starting at $3,000 CAD, plus custom-quoted accounting websites. Month-to-month terms, founder-led execution, and zero lock-ins.";
+const TITLE = "SEO & Digital Marketing Pricing | Scale SEO";
+const DESC = "Explore Scale SEO\u2019s pricing for monthly SEO, website development, SEO audits and Google Ads management. Monthly SEO starts at $3,000 CAD.";
 
 export const metadata: Metadata = withShare({
   title: { absolute: TITLE },
@@ -73,24 +73,37 @@ const factors = [
 ];
 
 const faqs: FaqItem[] = [
-  { q: "How much does monthly SEO cost?", a: [
-    "Our comprehensive monthly SEO engagements generally start at $3,000 CAD, plus applicable taxes.",
-    "Final pricing depends on your website, competition, and the work required. Smaller, focused engagements may be quoted below this amount when a full campaign isn’t necessary.",
-  ] },
-  { q: "What is included in a monthly SEO engagement?", a: [
-    "Every campaign is individually scoped. Depending on your priorities, work may include technical SEO, content development, website improvements, local and national search, and relevant authority-building initiatives.",
-    "We also provide ongoing reporting, direct communication, and biweekly strategy discussions.",
-  ] },
-  { q: "Are website development and Google Ads included?", a: [
-    "Ongoing website improvements can form part of your SEO engagement.",
-    "Complete website builds, major redevelopment projects, and Google Ads management are scoped separately where required. Advertising spend and approved external costs are not included unless expressly agreed.",
+  { q: "Is $3,000 the minimum monthly SEO investment?", a: [
+    "Our SEO campaigns start at $3,000 CAD per month, plus applicable taxes.",
+    "Smaller scale engagements may be available if the business requires a more focused scope of work. We\u2019ll then be in a position to assess whether that\u2019s the right route to take once we\u2019ve had a look at your site and your objectives.",
   ] },
   { q: "Do you require a long-term contract?", a: [
-    "No. Our ongoing SEO engagements operate month-to-month.",
-    "We establish the initial strategy and priorities together, with no requirement to commit to a lengthy fixed-term agreement.",
+    "No. Our monthly SEO services are on a month to month basis.",
+    "SEO is a long term investment and we set realistic expectations around your campaign from the outset.",
   ] },
-  { q: "Do you work with accounting firms outside Calgary?", a: [
-    "Yes. While based in Calgary, Alberta, we work remotely with CPA practices, tax firms, and bookkeepers across Canada and with select international partners.",
+  { q: "Is AI search optimization included in your SEO pricing?", a: [
+    "Yes. We incorporate [AI search optimization](/services/geo) into our ongoing SEO campaigns where relevant.",
+    "This can involve monitoring AI search visibility, optimizing website content, enhancing business information and dealing with the technical requirements that underpin discovery in AI search.",
+  ] },
+  { q: "Are there any additional costs?", a: [
+    "Your proposal details the work which is covered by our fees.",
+    "Further costs could be website hosting, third party software, advertising spend, major website build or external publication costs.",
+    "Any further costs which require your approval are discussed prior to us going ahead.",
+  ] },
+  { q: "How many pages or articles will you produce each month?", a: [
+    "We work out the content requirements in line with your SEO strategy.",
+    "Some months will be spent developing a number of new service pages. Others will be spent on optimizing existing content, fixing technical issues or increasing our presence in a particular market.",
+    "We review completed work and upcoming priorities with you every two weeks.",
+  ] },
+  { q: "Can I start with a one-time project?", a: [
+    "Yes. We can do website development and [standalone SEO audits](/services/seo-audits) without any ongoing monthly commitment.",
+  ] },
+  { q: "Who will manage my SEO campaign?", a: [
+    "You\u2019ll work directly with [Corbin Jensen](/corbin-jensen), the founder of Scale SEO, for the entire duration of your project.",
+    "This includes strategy, implementation, reporting, and regular performance reviews.",
+  ] },
+  { q: "Do you work with businesses outside Canada?", a: [
+    "Yes. Scale SEO is based in Calgary, Alberta, and works remotely with businesses across Canada and internationally, including clients in Australia.",
   ] },
 ];
 
