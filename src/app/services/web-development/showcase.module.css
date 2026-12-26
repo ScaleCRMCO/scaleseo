@@ -36,3 +36,26 @@
   .row:nth-child(even) .frame { order: 0; }
   .all { margin-top: 64px; }
 }
+
+/* "What's Included" capabilities: navy band, huge faint logo mark behind,
+   heading across the top, lead on the left, capability list on the right. */
+.caps { position: relative; overflow: hidden; padding: 128px 0 136px; }
+.capsMark { position: absolute; left: 50%; top: 34%; width: min(1500px, 130vw); transform: translateX(-50%); color: rgba(254, 254, 254, 0.045); pointer-events: none; }
+.capsMark svg { display: block; width: 100%; height: auto; }
+.capsInner { position: relative; z-index: 1; }
+.capsEyebrow { display: block; margin-bottom: 20px; font-size: 14px; font-weight: 600; color: #0099FF; }
+.capsH2 { max-width: 22ch; margin: 0; color: #FEFEFE; }
+.capsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 88px; }
+.capsLead { position: sticky; top: 120px; align-self: start; max-width: 420px; margin: 0; font-size: 20px; line-height: 1.5; color: #FEFEFE; }
+.capsList { display: flex; flex-direction: column; gap: 56px; margin: 0; padding: 0; list-style: none; }
+.capIcon { display: block; width: 34px; height: 34px; margin-bottom: 18px; color: #0099FF; }
+.capTitle { margin: 0 0 14px; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.2; font-weight: 600; color: #0099FF; }
+.capBody { margin: 0; font-size: 17px; line-height: 1.6; color: rgba(254, 254, 254, 0.78); }
+
+@media (max-width: 900px) {
+  .caps { padding: 96px 0; }
+  .capsGrid { grid-template-columns: 1fr; gap: 48px; margin-top: 40px; }
+  .capsLead { position: static; font-size: 18px; }
+  .capsList { gap: 44px; }
+  .capsMark { top: 45%; width: 180vw; }
+}

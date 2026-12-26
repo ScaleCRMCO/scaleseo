@@ -16,14 +16,6 @@ export const metadata: Metadata = withShare({
   alternates: { canonical: "/services/web-development" },
 });
 
-const included: { title: string; body: string; icon: string }[] = [
-  { title: "Website Design & User Experience", icon: "page", body: "Clean, authoritative layouts tailored for Canadian CPA practices and financial advisors—engineered to look sharp on desktop, tablet, and mobile." },
-  { title: "Service Pages & Site Architecture", icon: "building", body: "Dedicated, structured pages for corporate tax, bookkeeping, assurance, and advisory services so prospective clients and Google clearly understand what you offer." },
-  { title: "Technical SEO Foundations", icon: "gear", body: "Clean code, fast Core Web Vitals, search-friendly navigation, metadata, canonical tags, redirects, and custom Schema.org structured data built in before launch." },
-  { title: "Flexible Content Management", icon: "pen", body: "Modern CMS architecture (including Webflow and custom builds) that lets your team or ours publish new articles, team bios, and service pages without breaking your layout." },
-  { title: "Conversion-Focused Lead Capture", icon: "chart", body: "Strategic calls to action, friction-free consultation forms, and clear trust signals designed to turn website visitors into booked discovery calls." },
-];
-
 const steps: { title: string; body: string }[] = [
   { title: "Audit & Architecture", body: "We review your current website, competitor positioning, and target services to map out a clear sitemap, wireframe structure, and project scope." },
   { title: "Design & Build", body: "We design custom, authoritative layouts and build out your core practice area pages with technical SEO, mobile speed, and CRA-accurate terminology baked in." },
@@ -158,6 +150,46 @@ const projects: { name: string; tag: string; body: string[]; stat?: { value: str
   },
 ];
 
+const capabilities: { title: string; body: string }[] = [
+  { title: "Custom Website Design", body: "We build responsive websites that reflect your brand, communicate your expertise and make it easy for people to browse your services on any device." },
+  { title: "Website Development", body: "We build websites using Webflow, Next.js and the like. Performance, reliability and the ability to scale in the future are all key considerations." },
+  { title: "Website Structure & Content", body: "We\u2019re building out your navigation, your service pages and all the supporting content around how your customers will be searching for information and assessing your business." },
+  { title: "Technical SEO", body: "We look at page speed, indexing, metadata, structured data, internal linking and all the other technical stuff that underpins organic search visibility." },
+  { title: "Custom Functionality & Integrations", body: "Depending on your requirements we can develop interactive calculators, quote forms, booking systems and integrations with your existing business software." },
+  { title: "Analytics & Conversion Tracking", body: "We set up GA and GSC and have tracking in place for the key actions we\u2019re interested in (form submissions, calls, consultation bookings etc)." },
+];
+
+const Mark = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 366 366" fill="none" stroke="currentColor" aria-hidden="true">
+    <circle cx="183" cy="183" r="164" strokeWidth="36" />
+    <path d="M101 139 H224.5 V262" strokeWidth="38" />
+  </svg>
+);
+
+function Capabilities() {
+  return (
+    <section className={`${v.navy} ${sc.caps}`} data-nav="dark" aria-labelledby="caps-h">
+      <div className={sc.capsMark} aria-hidden="true"><Mark /></div>
+      <div className={`${v.wrap} ${sc.capsInner}`}>
+        <span className={sc.capsEyebrow}>Our Capabilities</span>
+        <h2 id="caps-h" className={`${v.h2} ${sc.capsH2}`}>What&rsquo;s Included in Our Website Development Services?</h2>
+        <div className={sc.capsGrid}>
+          <p className={sc.capsLead}>Every website is individually scoped around your business, customers and technical requirements.</p>
+          <ul className={sc.capsList}>
+            {capabilities.map((c) => (
+              <li key={c.title}>
+                <Mark className={sc.capIcon} />
+                <h3 className={sc.capTitle}>{c.title}</h3>
+                <p className={sc.capBody}>{c.body}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Intro() {
   return (
     <section className={`${v.white} ${sc.intro}`}>
@@ -211,6 +243,7 @@ export default function WebDevelopmentPage() {
         title="Calgary Web Design and Development"
         heroLead="We create custom websites that help you attract more customers and support your business as it grows."
         afterHero={<><Intro /><Showcase /></>}
+        top={<Capabilities />}
         hideStatement
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-tablets.webp", alt: "Two tablets showing a business website being designed and coded in a website builder" }}
@@ -223,29 +256,6 @@ export default function WebDevelopmentPage() {
           "We combine custom web development with technical SEO from day one, building sites that position your firm as the clear authority in your market and make it effortless for qualified prospects to book a consultation.",
         ]}
         statementTags={["Custom Website Design & UX", "Practice Area & Service Page Architecture", "Technical SEO & Speed Foundations", "Flexible CMS & Ongoing Expansion", "Conversion-Focused Lead Capture"]}
-        panels={{
-          label: "Two Ways We Work With Your Firm",
-          title: "New Websites & Existing Site Expansion",
-          lead: "Whether your firm is launching from scratch or upgrading an outdated site, every build is structured around clean UX, mobile speed, and long-term search growth.",
-          items: [
-            {
-              title: "New Website Design & Development",
-              strong: "Built around your practice, not a template.",
-              body: <p>If you are launching a new firm or replacing a legacy site, we design and build a custom, modern website from the ground up. Every core service—from corporate tax and assurance to fractional CFO advisory—gets a dedicated, search-ready page engineered to convert.</p>,
-            },
-            {
-              title: "Existing Website Redesign & Expansion",
-              strong: "Upgrade what you already have.",
-              body: <p>Not every firm needs to start over. We regularly modernize established accounting websites by overhauling page layouts, fixing technical bottlenecks, improving site speed, and building out new service or location pages to capture untapped search demand.</p>,
-            },
-          ],
-        }}
-        included={{
-          title: "What\u2019s Included in Website Development?",
-          lead: "Every project is individually scoped around your firm\u2019s practice areas, compliance needs, and existing tech stack.",
-          items: included,
-          image: { src: "/images/toronto-skyline-bw.webp", alt: "Black and white downtown Toronto skyline" },
-        }}
         process={{ title: "Our Website Development Process", lead: "From planning to launch and beyond, each stage builds on the one before it.", items: steps }}
         pricing={{
           title: "Website Development Pricing",
