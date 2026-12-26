@@ -1,0 +1,24 @@
+/* "When Does an SEO Audit Make Sense?" — image left (slightly tilted, like a
+   photo laid on the page), mark + large heading top right, text block set in
+   below it. */
+.sec { position: relative; overflow: hidden; padding: 136px 0; background: #F1F3F6; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.media { position: relative; margin-top: 24px; }
+.img { display: block; width: 100%; height: auto; border-radius: 8px; transform: rotate(-3deg); box-shadow: 0 30px 70px rgba(8, 20, 35, 0.18); }
+.mark { display: block; width: 44px; height: 44px; margin-bottom: 28px; color: #0099FF; }
+.eyebrow { display: block; margin-bottom: 18px; font-size: 14px; font-weight: 600; color: #0077CC; }
+.h2 { margin: 0; max-width: 14ch; font-size: clamp(36px, 3.6vw, 52px) !important; line-height: 1.06; }
+.text { margin: 48px 0 0 auto; max-width: 470px; }
+.text p { margin: 0 0 18px; font-size: 17px; line-height: 1.6; color: rgba(8, 20, 35, 0.78); }
+.text p.lead { font-size: 19px; line-height: 1.5; color: #081423; }
+.list { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.list li { position: relative; padding-left: 28px; font-size: 17px; line-height: 1.5; color: #081423; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.32em; width: 14px; height: 14px; border: 3px solid #0099FF; border-radius: 50%; box-sizing: border-box; }
+
+@media (max-width: 900px) {
+  .sec { padding: 96px 0; }
+  .grid { grid-template-columns: 1fr; gap: 56px; }
+  .media { order: 2; margin: 0 8px; }
+  .img { transform: rotate(-2deg); }
+  .text { margin: 32px 0 0; max-width: none; }
+}

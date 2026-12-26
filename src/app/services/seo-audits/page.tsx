@@ -3,7 +3,9 @@ import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
+import Image from "next/image";
 import v from "../../sections/v3/v3.module.css";
+import au from "./audit.module.css";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "SEO Audit Services Calgary | Scale SEO" },
@@ -176,6 +178,40 @@ const auditsJsonLd = {
   ]
 };
 
+const reasons = [
+  "Your organic traffic or inquiries have declined.",
+  "Your important service pages aren\u2019t ranking on Google.",
+  "Competitors consistently appear ahead of your business.",
+  "You\u2019ve recently redesigned or migrated your website.",
+  "You\u2019re investing in SEO and want an independent second opinion.",
+  "You\u2019re considering a new SEO campaign and want to establish a starting point.",
+];
+
+function WhenAudit() {
+  return (
+    <section className={au.sec} aria-labelledby="when-h">
+      <div className={`${v.wrap} ${au.grid}`}>
+        <div className={au.media}>
+          <Image src="/images/seo-audit-laptops.webp" alt="Hands typing on a laptop showing code, with a second laptop open beside it" width={1200} height={900} sizes="(max-width: 900px) 90vw, 620px" className={au.img} />
+        </div>
+        <div>
+          <svg className={au.mark} viewBox="0 0 366 366" fill="none" stroke="currentColor" aria-hidden="true">
+            <circle cx="183" cy="183" r="164" strokeWidth="36" />
+            <path d="M101 139 H224.5 V262" strokeWidth="38" />
+          </svg>
+          <span className={au.eyebrow}>Independent SEO Consulting</span>
+          <h2 id="when-h" className={`${v.h2} ${au.h2}`}>When Does an SEO Audit Make Sense?</h2>
+          <div className={au.text}>
+            <p className={au.lead}>An SEO audit helps you find out why your website isn&rsquo;t performing well and shows where your next investment could make the most difference.</p>
+            <p>An audit could be useful if any of these apply to you:</p>
+            <ul className={au.list}>{reasons.map((r) => <li key={r}>{r}</li>)}</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function SeoAuditsPage() {
   return (
     <main className={`v2 ${v.page}`}>
@@ -183,7 +219,12 @@ export default function SeoAuditsPage() {
       <ServiceTemplate
         crumb="SEO Audits"
         title="SEO Audit Services in Calgary"
-        heroLead={"Find out what\u2019s holding your website back in Google Search and what you should improve first."}
+        heroLead={"Understand what\u2019s affecting your visibility on Google and where to focus your efforts."}
+        heroBody={[
+          "Scale SEO offers independent SEO audits to businesses in Calgary and throughout Canada. You\u2019ll get a full audit of your site, a prioritized list of recommendations and clear next steps.",
+          "No ongoing commitment required.",
+        ]}
+        afterHero={<WhenAudit />}
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-hero.webp", alt: "Laptop showing an SEO audit dashboard with site health scores and issue reports" }}
         heroSecondary={{ href: "/contact", label: "Request an SEO Audit" }}

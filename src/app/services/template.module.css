@@ -216,6 +216,7 @@
 
 /* Optional second hero paragraph */
 .heroBody { margin: 16px 0 0; max-width: 56ch; }
+.heroBody + .heroBody { margin-top: 0; }
 
 /* Case cards (Mamba-style): grey card, image, text, ruled stats, full-width button */
 .ccGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; }

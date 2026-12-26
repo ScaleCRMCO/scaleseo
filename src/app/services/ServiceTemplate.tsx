@@ -68,7 +68,7 @@ export type ServiceTemplateProps = {
   title: string;
   heroLead: string;
   // Optional smaller paragraph under the lead
-  heroBody?: string;
+  heroBody?: string | string[];
   heroImage: { src: string; alt: string };
   heroBleed?: boolean;
   heroImgScale?: number;
@@ -202,7 +202,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
             </div>
             <h1 className={s.h1}>{p.title}</h1>
             <p className={v.lead}>{p.heroLead}</p>
-            {p.heroBody && <p className={`${v.p} ${s.heroBody}`}>{p.heroBody}</p>}
+            {p.heroBody && (Array.isArray(p.heroBody) ? p.heroBody : [p.heroBody]).map((b) => <p key={b} className={`${v.p} ${s.heroBody}`}>{b}</p>)}
             <div className={s.btns}>
               {p.primaryHref ? <Btn href={p.primaryHref}>{p.primaryLabel ?? "Book a Strategy Call"}</Btn> : <Btn href={CAL} external>{p.primaryLabel ?? "Book a Strategy Call"}</Btn>}
               {!p.hideSecondary && <Btn href={p.heroSecondary?.href ?? "/results"} tone="line">{p.heroSecondary?.label ?? "View Client Results"}</Btn>}
