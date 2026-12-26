@@ -286,18 +286,6 @@ export default function WebDevelopmentPage() {
         ]}
         statementTags={["Custom Website Design & UX", "Practice Area & Service Page Architecture", "Technical SEO & Speed Foundations", "Flexible CMS & Ongoing Expansion", "Conversion-Focused Lead Capture"]}
         process={{ label: "Our Process", title: "From Planning to Launch", items: steps }}
-        pricing={{
-          title: "Website Development Pricing",
-          from: "Pricing",
-          price: "Custom Quote",
-          unit: "Scoped per project",
-          body: [
-            "Website projects are quoted individually based on design requirements, page count, functionality, and technical complexity.",
-            "We provide a clear scope before development begins. Hosting, ongoing maintenance, and monthly SEO services are available separately.",
-          ],
-          points: ["You retain 100% ownership of your website, code, content, and accounts."],
-          cta: "View Website & SEO Pricing",
-        }}
         faqs={faqs}
         faqSchema={false}
         cta={{ title: "Build a Better Website", lead: "Whether you\u2019re planning a new website or looking to improve an existing one, we\u2019ll help you identify the right approach for your business. Tell us about your project, and we\u2019ll discuss the next steps." }}
