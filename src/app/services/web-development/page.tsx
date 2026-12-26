@@ -8,6 +8,7 @@ import v from "../../sections/v3/v3.module.css";
 import t from "../template.module.css";
 import sc from "./showcase.module.css";
 import CapsSection from "../CapsSection";
+import IntroStatement from "../IntroStatement";
 import { Btn } from "../../sections/v3/ui";
 
 export const metadata: Metadata = withShare({
@@ -290,16 +291,6 @@ const capabilities: { title: string; body: string }[] = [
   { title: "Analytics & Conversion Tracking", body: "We set up GA and GSC and have tracking in place for the key actions we\u2019re interested in (form submissions, calls, consultation bookings etc)." },
 ];
 
-function Intro() {
-  return (
-    <section className={`${v.white} ${sc.intro}`}>
-      <div className={v.wrap}>
-        <p className={sc.introText}>At Scale SEO, we design and build websites for professional service firms and established businesses in Calgary, throughout Canada, and around the world.</p>
-      </div>
-    </section>
-  );
-}
-
 function Showcase() {
   return (
     <section className={`${v.white} ${sc.show}`} aria-labelledby="projects-h">
@@ -342,7 +333,7 @@ export default function WebDevelopmentPage() {
         crumb="Web Development"
         title="Calgary Web Design and Development"
         heroLead="We create custom websites that help you attract more customers and support your business as it grows."
-        afterHero={<><Intro /><Showcase /></>}
+        afterHero={<><IntroStatement>At Scale SEO, we design and build websites for professional service firms and established businesses in Calgary, throughout Canada, and around the world.</IntroStatement><Showcase /></>}
         top={<CapsSection id="caps-h" eyebrow="Our Capabilities" title={"What\u2019s Included in Our Website Development Services?"} lead={["Every website is individually scoped around your business, customers and technical requirements."]} items={capabilities} />}
         hideStatement
         heroImgScale={0.62}

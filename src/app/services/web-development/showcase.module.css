@@ -1,8 +1,6 @@
 /* Web development page: intro statement + "Selected Website Projects" showcase.
    Project images follow the framed-screenshot look: the site screenshot sits
    inset over a blurred, darkened copy of itself, cropped at the bottom. */
-.intro { padding: 136px 0 72px; text-align: center; }
-.introText { max-width: 940px; margin: 0 auto; font-size: clamp(24px, 2.5vw, 34px); line-height: 1.32; font-weight: 500; letter-spacing: -0.015em; color: var(--navy, #081423); }
 
 .show { padding: 72px 0 128px; }
 .list { display: flex; flex-direction: column; gap: 96px; }
@@ -29,7 +27,6 @@
 .all { display: flex; justify-content: center; margin-top: 96px; }
 
 @media (max-width: 900px) {
-  .intro { padding: 96px 0 48px; }
   .show { padding: 48px 0 96px; }
   .list { gap: 64px; }
   .row, .row:nth-child(even) { grid-template-columns: 1fr; gap: 28px; }

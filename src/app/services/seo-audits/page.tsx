@@ -7,6 +7,7 @@ import Image from "next/image";
 import v from "../../sections/v3/v3.module.css";
 import au from "./audit.module.css";
 import CapsSection from "../CapsSection";
+import IntroStatement from "../IntroStatement";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "SEO Audit Services Calgary | Technical SEO Audits | Scale SEO" },
@@ -199,11 +200,8 @@ export default function SeoAuditsPage() {
         crumb="SEO Audits"
         title="SEO Audit Services in Calgary"
         heroLead={"Understand what\u2019s affecting your visibility on Google and where to focus your efforts."}
-        heroBody={[
-          "Scale SEO offers independent SEO audits to businesses in Calgary and throughout Canada. You\u2019ll get a full audit of your site, a prioritized list of recommendations and clear next steps.",
-          "No ongoing commitment required.",
-        ]}
-        afterHero={<WhenAudit />}
+        heroBody="No ongoing commitment required."
+        afterHero={<><IntroStatement>Scale SEO offers independent SEO audits to businesses in Calgary and throughout Canada. You&rsquo;ll get a full audit of your site, a prioritized list of recommendations and clear next steps.</IntroStatement><WhenAudit /></>}
         hideStatement
         top={
           <CapsSection
