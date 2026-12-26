@@ -8,7 +8,7 @@ export const pageDates: Record<string, string> = {
   "/services": "2026-12-23",
   "/services/seo": "2026-12-20",
   "/services/geo": "2026-12-22",
-  "/services/web-development": "2026-12-25",
+  "/services/web-development": "2026-12-26",
   "/services/google-ads-management": "2026-11-17",
   "/services/seo-audits": "2026-11-17",
   "/services/national-seo": "2026-11-22",

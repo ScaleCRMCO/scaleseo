@@ -3,7 +3,11 @@ import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
+import Image from "next/image";
 import v from "../../sections/v3/v3.module.css";
+import t from "../template.module.css";
+import sc from "./showcase.module.css";
+import { Btn } from "../../sections/v3/ui";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "Website Design & Development for Accounting Firms | Scale SEO" },
@@ -117,6 +121,87 @@ const jsonLd = {
 };
 
 
+const projects: { name: string; tag: string; body: string[]; stat?: { value: string; label: string }; href: string; cta: string; img: string; alt: string; h: number }[] = [
+  {
+    name: "Jensen CPA \u2014 Calgary, Alberta",
+    tag: "Website Redesign & SEO",
+    body: [
+      "We redeveloped Jensen CPA\u2019s website around its core accounting services, giving corporate tax, bookkeeping and fractional CFO services dedicated pages.",
+      "Following the redevelopment and ongoing SEO campaign, organic search clicks increased from 77 to 235 across two comparable 30-day periods.",
+    ],
+    stat: { value: "+205%", label: "organic search clicks" },
+    href: "/results/jensen-cpa",
+    cta: "View Jensen CPA Case Study",
+    img: "/images/website-jensen-cpa.webp",
+    alt: "Jensen CPA website homepage: Chartered Professional Accountants Calgary",
+    h: 914,
+  },
+  {
+    name: "Kinsmen Consulting \u2014 Calgary, Alberta",
+    tag: "Website Development & Search Strategy",
+    body: ["We expanded Kinsmen\u2019s website to better represent its commercial and residential concrete services, including dedicated pages for sport courts, structural slabs and other specialized projects."],
+    href: "/results/kinsmen-consulting",
+    cta: "View Kinsmen Consulting Case Study",
+    img: "/images/website-kinsmen-consulting.webp",
+    alt: "Kinsmen Consulting website homepage: Concrete Contractor Calgary",
+    h: 918,
+  },
+  {
+    name: "Empire Accountants \u2014 Brisbane, Australia",
+    tag: "Ongoing Website Development & SEO",
+    body: ["We improved the firm\u2019s existing website through new accounting service pages, clearer navigation, internal linking and technical improvements."],
+    href: "/results/empire-accountants",
+    cta: "View Empire Accountants Case Study",
+    img: "/images/website-empire-accountants.webp",
+    alt: "Empire Accountants website homepage: Brisbane Accountants & Advisors for Growing Businesses",
+    h: 925,
+  },
+];
+
+function Intro() {
+  return (
+    <section className={`${v.white} ${sc.intro}`}>
+      <div className={v.wrap}>
+        <p className={sc.introText}>At Scale SEO, we design and build websites for professional service firms and established businesses in Calgary, throughout Canada, and around the world.</p>
+      </div>
+    </section>
+  );
+}
+
+function Showcase() {
+  return (
+    <section className={`${v.white} ${sc.show}`} aria-labelledby="projects-h">
+      <div className={v.wrap}>
+        <div className={v.head}>
+          <div>
+            <span className={t.secLabel}>Selected Website Projects</span>
+            <h2 id="projects-h" className={v.h2}>Websites We&rsquo;ve Built &amp; Improved</h2>
+          </div>
+          <p className={v.p}>Explore our work across accounting, construction and professional services in Canada and Australia.</p>
+        </div>
+        <div className={sc.list}>
+          {projects.map((p) => (
+            <article key={p.href} className={sc.row}>
+              <Link href={p.href} className={sc.frame} aria-label={p.cta} tabIndex={-1}>
+                <span className={sc.frameBg} aria-hidden="true"><Image src={p.img} alt="" fill sizes="96px" /></span>
+                <span className={sc.shot}><Image src={p.img} alt={p.alt} width={1600} height={p.h} sizes="(max-width: 900px) 80vw, 600px" /></span>
+              </Link>
+              <div className={sc.body}>
+                <p className={sc.tag}>{p.tag}</p>
+                <h3 className={sc.name}>{p.name}</h3>
+                {p.body.map((b) => <p key={b} className={sc.copy}>{b}</p>)}
+                {p.stat && <div className={sc.stat}><span className={sc.statNum}>{p.stat.value}</span><span className={sc.statLabel}>{p.stat.label}</span></div>}
+                <Link href={p.href} className={sc.more}>{p.cta}</Link>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className={sc.all}><Btn href="/results" tone="navy">Explore All Client Projects</Btn></div>
+      </div>
+    </section>
+  );
+}
+
 export default function WebDevelopmentPage() {
   return (
     <main className={`v2 ${v.page}`}>
@@ -124,7 +209,9 @@ export default function WebDevelopmentPage() {
       <ServiceTemplate
         crumb="Web Development"
         title="Calgary Web Design and Development"
-        heroLead="We create custom websites that help you attract more customers and support your business as it grows. At Scale SEO, we design and build websites for professional service firms and established businesses in Calgary, throughout Canada, and around the world."
+        heroLead="We create custom websites that help you attract more customers and support your business as it grows."
+        afterHero={<><Intro /><Showcase /></>}
+        hideStatement
         heroImgScale={0.62}
         heroImage={{ src: "/images/web-development-tablets.webp", alt: "Two tablets showing a business website being designed and coded in a website builder" }}
         heroSecondary={{ href: "/results", label: "View Our Work" }}
@@ -158,15 +245,6 @@ export default function WebDevelopmentPage() {
           lead: "Every project is individually scoped around your firm\u2019s practice areas, compliance needs, and existing tech stack.",
           items: included,
           image: { src: "/images/toronto-skyline-bw.webp", alt: "Black and white downtown Toronto skyline" },
-        }}
-        cases={{
-          label: "Selected Website Projects",
-          title: "Real Websites Built for Accounting Firms",
-          lead: "See how we\u2019ve restructured websites for accounting practices in Canada and internationally to improve user experience and organic search visibility.",
-          items: [
-            { name: "Jensen CPA \u2014 Calgary, Canada", tag: "Website Redesign & SEO", stats: [], body: "Redeveloped the website for a Calgary accounting firm, improving its service-page structure, navigation, and technical SEO foundations.", href: "/results/jensen-cpa", cta: "View Project", img: "/images/jensen-cpa-cover.webp" },
-            { name: "Empire Accountants \u2014 Brisbane, Australia", tag: "Ongoing Website Development & SEO", stats: [], body: "Improved website structure, service pages, internal linking, and technical SEO to support greater visibility for accounting and advisory services.", href: "/results/empire-accountants", cta: "View Project", img: "/images/empire-accountants-cover.webp" },
-          ],
         }}
         process={{ title: "Our Website Development Process", lead: "From planning to launch and beyond, each stage builds on the one before it.", items: steps }}
         pricing={{

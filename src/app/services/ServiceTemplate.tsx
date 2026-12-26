@@ -60,6 +60,8 @@ export type ServiceTemplateProps = {
   primaryHref?: string;
   hideSecondary?: boolean;
   statementHeading?: boolean;
+  /** Leave out the statement section (e.g. when afterHero replaces it). */
+  hideStatement?: boolean;
   top?: ReactNode;
   /** Custom section rendered straight after the hero. */
   afterHero?: ReactNode;
@@ -231,7 +233,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
       </header>
 
       {p.afterHero}
-      {p.casesFirst ? casesSec : <>{p.casesTop && casesSec}{statementSec}</>}
+      {p.casesFirst ? casesSec : <>{p.casesTop && casesSec}{!p.hideStatement && statementSec}</>}
 
       {p.top}
 
@@ -300,7 +302,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
           </div>
         </section>
       )}
-      {p.casesFirst && statementSec}
+      {p.casesFirst && !p.hideStatement && statementSec}
 
       {p.feature}
 
