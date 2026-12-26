@@ -15,29 +15,6 @@ export const metadata: Metadata = withShare({
   alternates: { canonical: "/services/seo-audits" },
 });
 
-const included: { title: string; icon: string; body: string }[] = [
-  {
-    title: "Technical SEO & Indexing",
-    icon: "gear",
-    body: "We review how Google can discover and access your website, including indexing issues, redirects, canonical URLs, broken links, and other technical problems affecting important pages.",
-  },
-  {
-    title: "Website Content & Structure",
-    icon: "page",
-    body: "We assess your main pages, headings, metadata, internal links, and website organization to identify weaknesses, overlapping content, and opportunities for improvement.",
-  },
-  {
-    title: "Keywords & Search Performance",
-    icon: "search",
-    body: "Where search data is available, we review the queries bringing visitors to your website, the pages gaining visibility, and potential opportunities you’re currently missing.",
-  },
-  {
-    title: "Competitors & Local SEO",
-    icon: "pin",
-    body: "For audits requiring a broader strategy review, we examine relevant search competitors and local visibility to identify where your website could better compete for valuable searches.",
-  },
-];
-
 const faqs: FaqItem[] = [
   {
     q: "How much does an SEO audit cost?",
@@ -233,6 +210,7 @@ export default function SeoAuditsPage() {
           "No ongoing commitment required.",
         ]}
         afterHero={<WhenAudit />}
+        hideStatement
         top={
           <CapsSection
             id="review-h"
@@ -264,12 +242,6 @@ export default function SeoAuditsPage() {
               <p>The goal isn&rsquo;t to produce a long list of technical warnings. It&rsquo;s to identify what actually matters for your business and where improvements should begin.</p>
             </>
           ),
-        }}
-        included={{
-          title: "What\u2019s Included in an SEO Audit?",
-          lead: "Each audit is scoped to your website, business goals, and the questions you need answered.",
-          items: included,
-          image: { src: "/images/vancouver-aerial-bw.webp", alt: "Black and white aerial view of downtown Vancouver" },
         }}
         splits={[
           {
