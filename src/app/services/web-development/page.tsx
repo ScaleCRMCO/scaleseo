@@ -150,7 +150,6 @@ const projects: { name: string; tag: string; body: string[]; stat?: { value: str
       "We redeveloped Jensen CPA\u2019s website around its core accounting services, giving corporate tax, bookkeeping and fractional CFO services dedicated pages.",
       "Following the redevelopment and ongoing SEO campaign, organic search clicks increased from 77 to 235 across two comparable 30-day periods.",
     ],
-    stat: { value: "+205%", label: "organic search clicks" },
     href: "/results/jensen-cpa",
     cta: "View Jensen CPA Case Study",
     img: "/images/website-jensen-cpa.webp",
