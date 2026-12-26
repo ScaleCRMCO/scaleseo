@@ -245,42 +245,26 @@ export default function SeoAuditsPage() {
         }}
         splits={[
           {
+            label: "Your Audit Report",
             title: "What You\u2019ll Receive",
             body: (
               <>
-                <p>A completed standalone SEO audit includes a written assessment of your website, with findings explained in plain English and recommendations prioritized by importance.</p>
-                <p>Rather than recommending every possible improvement, we focus on the issues and opportunities most relevant to your business.</p>
-                <p>You can implement the recommendations yourself, share them with your developer or marketing team, or discuss having Scale SEO handle the work separately.</p>
-                <p><strong>Standalone audits are quoted individually</strong> based on your website&rsquo;s size, complexity, and the depth of analysis required.</p>
+                <p>You&rsquo;ll get a written SEO audit put together by <Link href="/corbin-jensen">Corbin Jensen</Link>, the founder of Scale SEO.</p>
+                <p>Your report will include the following, based on what we agree on:</p>
+                <ul>
+                  <li>An executive summary of your website&rsquo;s search performance.</li>
+                  <li>Specific issues and the pages they affect.</li>
+                  <li>Supporting data and examples.</li>
+                  <li>Recommendations for resolving each issue.</li>
+                  <li>Opportunities to improve your search visibility.</li>
+                  <li>A prioritized action plan for implementation.</li>
+                </ul>
+                <p>You can use these recommendations with your own team, share them with your current agency or developer, or have Scale SEO handle the work for you.</p>
               </>
             ),
-            image: { src: "/images/toronto-skyline-bw.webp", alt: "Black and white downtown Toronto skyline" },
-            cta: { href: "/contact", label: "Request a Custom Audit Quote" },
+            image: { src: "/images/seo-audit-report.webp", alt: "Developer typing at a desk with code on a monitor and two laptops" },
           },
         ]}
-        panels={{
-          title: "SEO Audits vs. Monthly SEO",
-          lead: "Not every business needs ongoing SEO management.",
-          items: [
-            {
-              title: "Standalone SEO Audit",
-              strong: "An independent assessment and practical roadmap.",
-              body: <p>A standalone audit is useful when you want an independent assessment, a second opinion, or a practical roadmap for your existing team to implement.</p>,
-            },
-            {
-              title: "Monthly SEO",
-              strong: "Implementation, content, and ongoing improvement.",
-              body: (
-                <>
-                  <p>If you&rsquo;re considering <Link href="/services/seo">monthly SEO services</Link>, we provide a complimentary initial SEO assessment as part of evaluating a potential engagement.</p>
-                  <p>This covers your website&rsquo;s main SEO issues, relevant competitors, and initial search opportunities, including local SEO considerations where applicable.</p>
-                  <p>Monthly SEO goes further by implementing improvements, developing content, monitoring performance, and adjusting the strategy over time.</p>
-                  <p>The initial assessment is not a substitute for a detailed standalone audit.</p>
-                </>
-              ),
-            },
-          ],
-        }}
         faqs={faqs}
         cta={{ title: "Get an Independent Review of Your Website", lead: "If you\u2019re unsure why your website isn\u2019t performing as expected, we can review your requirements and recommend an appropriate audit scope." }}
       />

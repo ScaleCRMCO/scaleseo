@@ -129,6 +129,10 @@
 .splitLead { margin: 0; font-size: 20px; line-height: 1.45; font-weight: 500; color: #FEFEFE; }
 .splitBody { display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.6; color: rgba(254, 254, 254, 0.72); }
 .splitBody p { margin: 0; }
+.splitLabel { display: block; margin-bottom: 16px; font-size: 14px; font-weight: 600; color: #0099FF; }
+.splitBody ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.splitBody li { position: relative; padding-left: 28px; color: #FEFEFE; }
+.splitBody li::before { content: ""; position: absolute; left: 0; top: 0.36em; width: 14px; height: 14px; border: 3px solid #0099FF; border-radius: 50%; box-sizing: border-box; }
 .splitBody strong { color: #FEFEFE; }
 .splitImg { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #0d1d31; }
 .splitImg img { object-fit: cover; }

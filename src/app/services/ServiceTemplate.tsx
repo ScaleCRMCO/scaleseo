@@ -85,7 +85,7 @@ export type ServiceTemplateProps = {
   explainer?: { title: string; lead: string; body: ReactNode };
   feature?: ReactNode;
   feature2?: ReactNode;
-  splits?: { title: string; lead?: string; body: ReactNode; image: { src: string; alt: string }; cta?: { href: string; label: string } }[];
+  splits?: { label?: string; title: string; lead?: string; body: ReactNode; image: { src: string; alt: string }; cta?: { href: string; label: string } }[];
   included?: { label?: string; title: string; lead: string; note?: string; cta?: { href: string; label: string }; items: { title: string; body: string | string[]; icon: string }[]; image: { src: string; alt: string } };
   cases?: { label?: string; title: string; lead: string; allLabel?: string; items: { name: string; body: string | string[]; note?: string; tag?: string; stats: { from: number; to: number; prefix?: string; suffix?: string; label: string; value?: string }[]; href: string; cta: string; img: string }[]; note?: string; variant?: "cards" };
   markets?: { title: string; items: { title: string; body: string; icon: string; href?: string; cta?: string }[]; outro?: string };
@@ -313,6 +313,7 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
             {p.splits.map((x, i) => (
               <div key={x.title} className={`${s.split} ${i % 2 ? s.splitFlip : ""}`}>
                 <div className={s.splitText}>
+                  {x.label && <span className={s.splitLabel}>{x.label}</span>}
                   <h2 className={v.h2}>{x.title}</h2>
                   {x.lead && <p className={s.splitLead}>{x.lead}</p>}
                   <div className={s.splitBody}>{x.body}</div>
