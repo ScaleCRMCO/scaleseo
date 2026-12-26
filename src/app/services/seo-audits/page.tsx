@@ -56,26 +56,29 @@ const auditsJsonLd = {
       "mainEntity": {
         "@id": "https://scaleseo.co/services/seo-audits#service"
       },
-      "breadcrumb": {
-        "@id": "https://scaleseo.co/services/seo-audits#breadcrumb"
-      },
       "publisher": {
         "@id": "https://scaleseo.co/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://scaleseo.co/services/seo-audits#breadcrumb"
       },
       "inLanguage": "en-CA"
     },
     {
       "@type": "Service",
       "@id": "https://scaleseo.co/services/seo-audits#service",
-      "name": "SEO Audit Services",
+      "name": "SEO Audit Services in Calgary",
       "alternateName": [
-        "SEO Audits",
+        "Technical SEO Audit",
         "Website SEO Audit",
-        "Technical SEO Audit"
+        "Independent SEO Audit"
       ],
       "serviceType": "SEO Audit",
       "url": "https://scaleseo.co/services/seo-audits",
-      "description": "Standalone SEO audit services that assess technical SEO, crawlability, indexing, on-page optimization, content, internal linking, website architecture and organic search performance, with prioritized recommendations for improvement.",
+      "description": "Scale SEO provides independent SEO audits for businesses in Calgary and across Canada. Audits assess technical SEO, crawling and indexing, website structure, on-page optimization, internal linking, organic search performance, competitors and local search visibility. Clients receive a written assessment with prioritized findings and practical recommendations.",
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/services/seo-audits#webpage"
+      },
       "provider": {
         "@id": "https://scaleseo.co/#organization"
       },
@@ -95,34 +98,21 @@ const auditsJsonLd = {
       ],
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Businesses seeking an independent SEO assessment and prioritized implementation roadmap"
+        "audienceType": "Businesses seeking an independent website assessment, technical SEO review or second opinion on their existing SEO strategy"
       },
-      "offers": [
-        {
-          "@type": "Offer",
-          "@id": "https://scaleseo.co/services/seo-audits#standard-audit-offer",
-          "name": "SEO Audit",
-          "description": "Standalone SEO audit covering technical website health, crawlability, indexing, on-page SEO, internal linking, website performance, basic keyword visibility and prioritized recommendations.",
-          "url": "https://scaleseo.co/services/seo-audits",
-          "availability": "https://schema.org/InStock",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "SEO Audit"
-          }
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://scaleseo.co/services/seo-audits#offer",
+        "name": "Standalone SEO Audit",
+        "url": "https://scaleseo.co/services/seo-audits",
+        "description": "One-time SEO audit quoted individually according to website size, technical complexity and the depth of analysis required. Implementation is available separately with no ongoing commitment required.",
+        "seller": {
+          "@id": "https://scaleseo.co/#organization"
         },
-        {
-          "@type": "Offer",
-          "@id": "https://scaleseo.co/services/seo-audits#advanced-audit-offer",
-          "name": "Advanced SEO Audit",
-          "description": "Advanced SEO audit including technical and on-page analysis plus detailed keyword research, competitor analysis, content gaps, website architecture, internal linking, local SEO where relevant, and a prioritized implementation roadmap.",
-          "url": "https://scaleseo.co/services/seo-audits",
-          "availability": "https://schema.org/InStock",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Advanced SEO Audit"
-          }
+        "itemOffered": {
+          "@id": "https://scaleseo.co/services/seo-audits#service"
         }
-      ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -258,6 +248,7 @@ export default function SeoAuditsPage() {
           },
         ]}
         faqs={faqs}
+        faqSchema={false}
         cta={{ title: "Get an Independent Review of Your Website", lead: "If you\u2019re unsure why your website isn\u2019t performing as expected, we can review your requirements and recommend an appropriate audit scope." }}
       />
     </main>
