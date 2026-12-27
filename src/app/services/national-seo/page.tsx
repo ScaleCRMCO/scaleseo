@@ -10,7 +10,7 @@ import v from "../../sections/v3/v3.module.css";
 
 const TITLE = "National SEO Services Canada | Scale SEO";
 const DESCRIPTION =
-  "National SEO services for Canadian businesses. Improve search visibility across Canada with founder-led SEO, technical improvements and content strategy.";
+  "Reach customers across Canada with national SEO services for professional service firms and B2B businesses. Explore our strategy, experience and pricing.";
 const URL = "https://scaleseo.co/services/national-seo";
 
 export const metadata: Metadata = withShare({
