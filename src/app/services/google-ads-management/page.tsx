@@ -4,6 +4,8 @@ import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
+import gi from "./included.module.css";
+import Image from "next/image";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "Google Ads Management Calgary | Scale SEO" },
@@ -14,40 +16,41 @@ export const metadata: Metadata = withShare({
 
 const PAGE = "https://scaleseo.co/services/google-ads-management";
 
-const included: { title: string; icon: string; body: string[] }[] = [
-  {
-    title: "Campaign Strategy & Setup",
-    icon: "search",
-    body: [
-      "We research relevant search terms, assess competition, and structure campaigns around your services, locations, and advertising budget.",
-      "This includes keyword targeting, ad copy, campaign settings, and negative keywords.",
-    ],
-  },
-  {
-    title: "Conversion Tracking",
-    icon: "chart",
-    body: [
-      "We track meaningful actions, including phone calls and website enquiries, to understand how campaigns contribute to your business.",
-      "The focus is on lead quality, not just clicks.",
-    ],
-  },
-  {
-    title: "Landing Page Optimization",
-    icon: "page",
-    body: [
-      "A good advertisement needs a relevant landing page.",
-      "We review your service pages, messaging, and enquiry process to help visitors find the information they need and take the next step.",
-    ],
-  },
-  {
-    title: "Ongoing Optimization",
-    icon: "gear",
-    body: [
-      "We monitor search terms, budgets, bidding, and conversion performance.",
-      "Campaigns are refined using actual performance data, with a focus on reducing wasted spend and improving results over time.",
-    ],
-  },
+const included = [
+  { title: "Campaign Strategy & Setup", body: "We conduct keyword research, competitor analysis, ad copywriting, and campaign setup tailored to your services, target locations, and budget." },
+  { title: "Search Term & Budget Management", body: "We review the searches that trigger your ads, remove irrelevant terms, and adjust bids and budgets based on campaign performance." },
+  { title: "Landing Page Optimization", body: "We review and enhance landing pages receiving advertising traffic to ensure potential customers clearly understand your services and can easily make an enquiry." },
+  { title: "Conversion Tracking & Reporting", body: "We track phone calls, form submissions, and other relevant actions. We review ad spend and discuss inquiry quality with you to guide future decisions." },
 ];
+
+function Included() {
+  return (
+    <section className={`${v.white} ${gi.sec}`} aria-labelledby="included-h">
+      <div className={v.wrap}>
+        <div className={gi.top}>
+          <span className={gi.label}>Our Capabilities</span>
+          <p className={gi.lead}>We manage Google Search campaigns from initial research and setup to ongoing optimization and reporting.</p>
+        </div>
+        <div className={gi.band}>
+          <Image src="/images/calgary-downtown-bow-river.webp" alt="Downtown Calgary skyline and the Bow River" fill sizes="(max-width: 1440px) 100vw, 1280px" />
+        </div>
+        <h2 id="included-h" className={`${v.h2} ${gi.h2}`}>What&rsquo;s Included in <span>Google Ads Management?</span></h2>
+        <ul className={gi.cols}>
+          {included.map((x) => (
+            <li key={x.title}>
+              <svg className={gi.icon} viewBox="0 0 366 366" fill="none" stroke="currentColor" aria-hidden="true">
+                <circle cx="183" cy="183" r="164" strokeWidth="36" />
+                <path d="M101 139 H224.5 V262" strokeWidth="38" />
+              </svg>
+              <h3 className={gi.title}>{x.title}</h3>
+              <p className={gi.body}>{x.body}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
 
 const steps: { title: string; body: string }[] = [
   { title: "Review", body: "We assess your website, target market, advertising goals, and existing campaign performance." },
@@ -116,18 +119,15 @@ export default function GoogleAdsPage() {
       <ServiceTemplate
         crumb="Google Ads Management"
         title="Google Ads Management in Calgary"
-        heroLead="Scale SEO provides Google Ads management for accounting firms, professional services, and established businesses across Canada and Australia."
+        heroLead="Reach potential clients while your organic search visibility grows."
+        heroBody="Scale SEO manages Google Ads campaigns for accounting firms, professional service providers, and established businesses across Canada and internationally."
         heroImgScale={0.85}
         heroImage={{ src: "/images/google-ads-search-results.webp", alt: "Monitor showing sponsored Google Ads results for a corporate tax search" }}
         statementLabel="Google Ads management"
         statement="We build and manage search campaigns around relevant keywords, qualified enquiries, and measurable business outcomes."
         statementNote="Reach potential clients when they’re searching for your services."
-        included={{
-          title: "What\u2019s Included in Google Ads Management?",
-          lead: "Every campaign is built around your services, locations, and advertising budget, with a focus on lead quality rather than clicks.",
-          items: included,
-          image: { src: "/images/toronto-skyline-bw.webp", alt: "Black and white downtown Toronto skyline" },
-        }}
+        statementTags={[]}
+        includedSlot={<Included />}
         splits={[
           {
             title: "Google Ads & SEO, Working Together",
