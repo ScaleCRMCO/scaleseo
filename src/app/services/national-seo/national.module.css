@@ -1,0 +1,33 @@
+/* National SEO page: "Which Services Can You Compete for Nationally?" with
+   the local/provincial/national search example table. */
+.sec { padding: 120px 0; }
+.grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 72px; align-items: start; }
+.label { display: block; margin-bottom: 16px; font-size: 14px; font-weight: 600; color: #0077CC; }
+.h2 { max-width: 16ch; }
+.intro { display: flex; flex-direction: column; gap: 16px; margin-top: 28px; }
+.after { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+.after a { align-self: flex-start; margin-top: 8px; }
+
+.tableWrap { background: #FEFEFE; border: 1px solid rgba(8, 20, 35, 0.08); box-shadow: 0 24px 48px -32px rgba(8, 20, 35, 0.35); }
+.caption { padding: 22px 28px 0; font-size: 14px; font-weight: 600; color: rgba(8, 20, 35, 0.6); text-align: left; caption-side: top; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { padding: 18px 28px 12px; font-size: 13px; font-weight: 600; text-align: left; color: rgba(8, 20, 35, 0.55); border-bottom: 1px solid rgba(8, 20, 35, 0.1); }
+.table td { padding: 18px 28px; font-size: 16px; color: #081423; border-bottom: 1px solid rgba(8, 20, 35, 0.07); }
+.table tr:last-child td { border-bottom: 0; }
+.table td:last-child { width: 1%; white-space: nowrap; }
+
+.pill { white-space: nowrap; display: inline-block; padding: 6px 12px; font-size: 13px; font-weight: 600; line-height: 1; border-radius: 999px; }
+.local { background: #F1F3F6; color: rgba(8, 20, 35, 0.7); }
+.provincial { background: rgba(0, 153, 255, 0.12); color: #0077CC; }
+.national { background: #0099FF; color: #FEFEFE; }
+.potential { background: transparent; color: #0077CC; box-shadow: inset 0 0 0 1.5px #0099FF; }
+
+@media (max-width: 900px) {
+  .sec { padding: 80px 0; }
+  .grid { grid-template-columns: 1fr; gap: 40px; }
+  .caption { padding: 18px 18px 0; }
+  .table th, .table td { padding-left: 18px; padding-right: 18px; }
+  .table td { font-size: 15px; }
+  .table th:last-child, .table td:last-child { padding-left: 0; }
+  .pill { padding: 5px 9px; font-size: 12px; }
+}

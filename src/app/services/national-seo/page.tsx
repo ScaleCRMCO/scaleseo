@@ -4,6 +4,8 @@ import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate, { ICONS } from "../ServiceTemplate";
 import CapsSection from "../CapsSection";
+import ns from "./national.module.css";
+import { Btn } from "../../sections/v3/ui";
 import v from "../../sections/v3/v3.module.css";
 
 const TITLE = "National SEO Services Canada | Scale SEO";
@@ -46,6 +48,55 @@ const audiences = [
     ],
   },
 ];
+
+const searchExamples: { q: string; o: string; c: "local" | "provincial" | "national" | "potential" }[] = [
+  { q: "Accountant near me", o: "Local", c: "local" },
+  { q: "Bookkeeping services Calgary", o: "Local", c: "local" },
+  { q: "Corporate tax accountant Alberta", o: "Provincial", c: "provincial" },
+  { q: "Fractional CFO services Canada", o: "National", c: "national" },
+  { q: "Accounting for construction companies", o: "Potentially national", c: "potential" },
+  { q: "Virtual bookkeeping for law firms", o: "Potentially national", c: "potential" },
+];
+
+function CompeteNationally() {
+  return (
+    <section className={`${v.grey} ${ns.sec}`} aria-labelledby="compete-h">
+      <div className={`${v.wrap} ${ns.grid}`}>
+        <div>
+          <span className={ns.label}>Our Approach</span>
+          <h2 id="compete-h" className={`${v.h2} ${ns.h2}`}>Which Services Can You Compete for Nationally?</h2>
+          <div className={ns.intro}>
+            <p className={v.p}>One of the first things we do is decide which services are worth promoting across Canada.</p>
+            <p className={v.p}>Some searches are clearly biased towards businesses that are close to the customer. Others are driven by industry knowledge, specialist expertise or the ability to solve a particular problem.</p>
+            <p className={v.p}>Think of an accounting firm providing a range of different services.</p>
+          </div>
+        </div>
+        <div>
+          <div className={ns.tableWrap}>
+            <table className={ns.table}>
+              <thead>
+                <tr><th scope="col">Search example</th><th scope="col">Likely opportunity</th></tr>
+              </thead>
+              <tbody>
+                {searchExamples.map((x) => (
+                  <tr key={x.q}>
+                    <td>{x.q}</td>
+                    <td><span className={`${ns.pill} ${ns[x.c]}`}>{x.o}</span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className={ns.after}>
+            <p className={v.p}>Understanding the differences enables us to work out which pages we should be developing, where we should be spending our budget and which of the competitors we should be looking at.</p>
+            <p className={v.p}>For a lot of businesses the best strategy is to have an established local presence alongside the ability to reach out to customers nationally.</p>
+            <Btn href="/industries/accounting-firms" tone="navy">Explore Our Work With Accounting Firms</Btn>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 const capabilities = [
   { title: "National Keyword & Competitor Research", body: "We investigate how potential customers search for your services across Canada, which businesses appear in those results and where your website has opportunities to compete." },
@@ -286,9 +337,17 @@ export default function NationalSeoPage() {
         heroImage={{ src: "/images/gsc-performance-mockup-3d.webp", alt: "Google Search Console performance data showing clicks and impressions growth" }}
         heroSecondary={{ href: "/contact", label: "Discuss Your SEO Project" }}
         statementLabel="National SEO"
-        statement="Based in Calgary, Scale SEO works with accounting firms, professional service businesses, and B2B companies that serve customers beyond a single city or region."
-        statementNote="Reach customers beyond your local market."
-        statementBody={["From technical SEO and website improvements to content strategy and competitor research, every campaign is managed directly by founder Corbin Jensen and built around your business goals."]}
+        statementHeading
+        statement={"Your Customers Don\u2019t Always Need to Be Local."}
+        statementBody={[
+          "An accounting firm in Calgary can offer fractional CFO services to a business in Toronto. A consultancy in Vancouver can provide advice to clients across Canada.",
+          "Yet a lot of businesses have websites which are purely local in nature and only attract customers from the city in which they\u2019re based.",
+          "National SEO will help you get more visibility for searches relating to your services, your expertise and your industry across a broader geographical market.",
+          "We identify where that opportunity lies and then build your site around the customers you want to reach.",
+          "[Learn How Businesses Rank Across Canada](/blog/how-accounting-firms-rank-on-google-in-canada)",
+        ]}
+        statementTags={[]}
+        top={<CompeteNationally />}
         includedSlot={
           <CapsSection
             id="caps-h"
