@@ -9,9 +9,9 @@ import IntroStatement from "../IntroStatement";
 import Image from "next/image";
 
 export const metadata: Metadata = withShare({
-  title: { absolute: "Google Ads Management Calgary | Scale SEO" },
+  title: { absolute: "Google Ads Management Calgary | PPC Services | Scale SEO" },
   description:
-    "Google Ads management in Calgary for accounting firms and professional services. Search campaigns, conversion tracking, and ongoing optimization.",
+    "Google Ads management in Calgary for accounting firms and professional service businesses. Generate enquiries through targeted paid search campaigns.",
   alternates: { canonical: "/services/google-ads-management" },
 });
 
@@ -88,9 +88,9 @@ const adsJsonLd = {
       "@type": "WebPage",
       "@id": `${PAGE}#webpage`,
       url: PAGE,
-      name: "Google Ads Management Calgary | Scale SEO",
+      name: "Google Ads Management Calgary | PPC Services | Scale SEO",
       description:
-        "Google Ads management in Calgary for accounting firms and professional services. Search campaigns, conversion tracking, and ongoing optimization.",
+        "Google Ads management in Calgary for accounting firms and professional service businesses. Generate enquiries through targeted paid search campaigns.",
       isPartOf: { "@id": "https://scaleseo.co/#website" },
       mainEntity: { "@id": `${PAGE}#service` },
       publisher: { "@id": "https://scaleseo.co/#organization" },
@@ -153,20 +153,6 @@ export default function GoogleAdsPage() {
             ),
             image: { src: "/images/jensen-cpa-cover.webp", alt: "The Jensen CPA team in Calgary" },
             cta: { href: "/services/seo", label: "Explore Monthly SEO Services" },
-          },
-          {
-            title: "Google Ads Management in Practice",
-            lead: "MSV Plumbing Services \u2014 Brisbane, Australia",
-            body: (
-              <>
-                <p><strong>Google Ads, SEO &amp; Website Development</strong></p>
-                <p>We manage Google Search campaigns for MSV Plumbing Services, targeting high-intent plumbing searches across Brisbane.</p>
-                <p>Our work includes keyword research, location targeting, negative keywords, call conversion tracking, and ongoing optimization.</p>
-                <p>With SEO and website development managed alongside advertising, we can make improvements across both the campaigns and the pages receiving traffic.</p>
-              </>
-            ),
-            image: { src: "/images/msv-plumbing-cover.webp", alt: "Matthew Main of MSV Plumbing Services with his work ute in Brisbane" },
-            cta: { href: "/results/msv-plumbing-services", label: "View MSV Plumbing Services Case Study" },
           },
         ]}
         pricing={{
