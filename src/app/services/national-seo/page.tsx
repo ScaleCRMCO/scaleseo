@@ -289,34 +289,6 @@ export default function NationalSeoPage() {
         statement="Based in Calgary, Scale SEO works with accounting firms, professional service businesses, and B2B companies that serve customers beyond a single city or region."
         statementNote="Reach customers beyond your local market."
         statementBody={["From technical SEO and website improvements to content strategy and competitor research, every campaign is managed directly by founder Corbin Jensen and built around your business goals."]}
-        explainer={{
-          title: "What Is National SEO?",
-          lead: "National SEO is the process of improving a website\u2019s visibility for searches across an entire country, rather than focusing primarily on one city or local service area.",
-          body: (
-            <>
-              <p>For example, an accounting firm serving businesses throughout Canada may want to appear for searches related to corporate tax planning or fractional CFO services, regardless of where the potential client is located.</p>
-              <p>Unlike local SEO, which often focuses on location-specific searches and Google Business Profiles, national SEO places greater emphasis on broader search terms, specialized service pages, website authority, and competition across larger markets.</p>
-              <p>The goal isn&rsquo;t simply to attract more visitors. It&rsquo;s to reach people across your target country who are actively looking for the services you provide.</p>
-            </>
-          ),
-        }}
-        panels={{
-          title: "How National SEO Differs From Local SEO",
-          lead: "National and local SEO share many of the same foundations, but the audience and competitive environment can be different.",
-          items: [
-            { title: "Local SEO", strong: "Customers in a particular city or service area.", body: <p>Local SEO focuses on reaching customers in a particular city or service area. It may involve Google Business Profile optimization, local service pages, and location-specific search terms.</p> },
-            { title: "National SEO", strong: "Customers across a country.", body: <p>National SEO focuses on reaching customers across a country. The strategy generally places greater emphasis on broader search demand, specialized content, competitive research, and the strength of your website as a whole.</p> },
-          ],
-          note: (
-            <>
-              <p>Some businesses benefit from both approaches.</p>
-              <div>
-                <p>For example, an accounting firm may want to attract local bookkeeping clients while also reaching businesses across Canada for specialized tax advisory services.</p>
-                <p>The right strategy depends on where your customers are located and which services you want to grow.</p>
-              </div>
-            </>
-          ),
-        }}
         includedSlot={
           <CapsSection
             id="caps-h"
