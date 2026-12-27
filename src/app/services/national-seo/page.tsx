@@ -341,7 +341,8 @@ export default function NationalSeoPage() {
       <ServiceTemplate
         crumb="National SEO Services"
         title="National SEO Services in Canada"
-        heroLead="Scale SEO provides national SEO services for businesses looking to improve their visibility on Google and reach customers across Canada."
+        heroLead="Reach customers beyond your local market."
+        heroBody="At Scale SEO, we help professional service firms, B2B companies, and established businesses find and win customers across Canada with national search engine optimization."
         heroImage={{ src: "/images/gsc-performance-mockup-3d.webp", alt: "Google Search Console performance data showing clicks and impressions growth" }}
         heroSecondary={{ href: "/contact", label: "Discuss Your SEO Project" }}
         statementLabel="National SEO"
