@@ -53,18 +53,32 @@ function Included() {
   );
 }
 
-const steps: { title: string; body: string }[] = [
-  { title: "Review", body: "We assess your website, target market, advertising goals, and existing campaign performance." },
-  { title: "Launch", body: "We develop the campaign structure, configure targeting and tracking, and prepare the landing pages." },
-  { title: "Optimize", body: "We monitor campaign performance, refine targeting, and report on enquiries, costs, and opportunities for improvement." },
-];
-
 const faqs: FaqItem[] = [
-  { q: "Can I use Google Ads without monthly SEO?", a: ["Yes. We offer standalone Google Ads management as well as integrated SEO and paid search campaigns."] },
-  { q: "How quickly can Google Ads generate leads?", a: ["Campaigns can begin showing eligible ads shortly after launch. Generating qualified enquiries depends on your budget, competition, targeting, and landing page performance."] },
-  { q: "Do I need a separate landing page?", a: ["Not always. Existing service pages may be suitable if they\u2019re relevant to the advertisement and make it easy for visitors to enquire."] },
-  { q: "Do you manage Google Ads outside Calgary?", a: ["Yes. We work with accounting firms and established service businesses across Canada and Australia, tailoring campaigns to their target markets."] },
-  { q: "Do I own my Google Ads account?", a: ["Yes. You retain ownership of your advertising account, campaign data, and assets."] },
+  {
+    q: "How much does Google Ads management cost?",
+    a: [
+      "Our monthly management fees are quoted individually based on your campaign requirements, target markets, and advertising budget.",
+      "Advertising spend is paid directly to Google and is separate from our management fees.",
+      "[View Our Pricing](/pricing)",
+    ],
+  },
+  {
+    q: "How much should I spend on Google Ads?",
+    a: [
+      "Your budget depends on the cost to reach potential customers, demand for your services, and the value of acquiring a new client.",
+      "We assess these factors before recommending a starting budget.",
+    ],
+  },
+  {
+    q: "Is Google Ads included in monthly SEO?",
+    a: [
+      "Google Ads is an optional service, quoted separately from our monthly SEO management.",
+      "When appropriate, we manage both campaigns together to ensure your paid and organic search strategies support the same business objectives.",
+    ],
+  },
+  { q: "How quickly can Google Ads generate inquiries?", a: ["Ads can appear shortly after campaign approval. Inquiries may follow soon after, though performance depends on your budget, competition, offer, and website."] },
+  { q: "Will I own my Google Ads account?", a: ["Yes. You retain ownership of your advertising account, campaign history, and data throughout our engagement."] },
+  { q: "Do you manage Google Ads outside Calgary?", a: ["Yes. We work with businesses across Canada and internationally, tailoring campaigns to their services and target audiences."] },
 ];
 
 const adsJsonLd = {
@@ -155,7 +169,6 @@ export default function GoogleAdsPage() {
             cta: { href: "/results/msv-plumbing-services", label: "View MSV Plumbing Services Case Study" },
           },
         ]}
-        process={{ title: "Our Google Ads Process", lead: "From review to launch to ongoing optimization, each stage builds on the one before it.", items: steps }}
         pricing={{
           title: "Google Ads Management Pricing",
           from: "Pricing",
