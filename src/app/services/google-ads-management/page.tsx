@@ -5,6 +5,7 @@ import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate from "../ServiceTemplate";
 import v from "../../sections/v3/v3.module.css";
 import gi from "./included.module.css";
+import IntroStatement from "../IntroStatement";
 import Image from "next/image";
 
 export const metadata: Metadata = withShare({
@@ -120,13 +121,10 @@ export default function GoogleAdsPage() {
         crumb="Google Ads Management"
         title="Google Ads Management in Calgary"
         heroLead="Reach potential clients while your organic search visibility grows."
-        heroBody="Scale SEO manages Google Ads campaigns for accounting firms, professional service providers, and established businesses across Canada and internationally."
         heroImgScale={0.85}
         heroImage={{ src: "/images/google-ads-search-results.webp", alt: "Monitor showing sponsored Google Ads results for a corporate tax search" }}
-        statementLabel="Google Ads management"
-        statement="We build and manage search campaigns around relevant keywords, qualified enquiries, and measurable business outcomes."
-        statementNote="Reach potential clients when they’re searching for your services."
-        statementTags={[]}
+        hideStatement
+        afterHero={<IntroStatement>Scale SEO manages Google Ads campaigns for accounting firms, professional service providers, and established businesses across Canada and internationally.</IntroStatement>}
         includedSlot={<Included />}
         splits={[
           {

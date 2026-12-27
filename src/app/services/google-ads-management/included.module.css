@@ -1,7 +1,9 @@
 /* Google Ads "What's Included": wide image band, oversized H2 overlapping
    its bottom edge, then four staggered columns with blue logo marks. */
-.sec { padding: 112px 0 128px; }
-.top { display: flex; justify-content: space-between; align-items: flex-end; gap: 48px; margin-bottom: 32px; }
+/* Top padding is small because the intro statement above already ends with
+   96px of space: together they give an even ~120px gap. */
+.sec { padding: 24px 0 128px; }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 48px; margin-bottom: 32px; }
 .label { display: block; font-size: 14px; font-weight: 600; color: #0077CC; }
 .lead { max-width: 460px; margin: 0; font-size: 17px; line-height: 1.6; color: var(--dim); }
 .band { position: relative; height: clamp(220px, 26vw, 380px); overflow: hidden; background: #0d1d31; }
@@ -22,7 +24,7 @@
   .cols li:nth-child(even) { margin-top: 56px; }
 }
 @media (max-width: 700px) {
-  .sec { padding: 80px 0 88px; }
+  .sec { padding: 24px 0 88px; }
   .top { flex-direction: column; align-items: flex-start; gap: 16px; }
   .cols { grid-template-columns: 1fr; gap: 44px; margin-top: 56px; }
   .cols li:nth-child(n) { margin-top: 0; }

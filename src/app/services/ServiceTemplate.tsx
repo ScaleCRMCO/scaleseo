@@ -74,8 +74,8 @@ export type ServiceTemplateProps = {
   heroImgScale?: number;
   heroSecondary?: { href: string; label: string };
   panels?: { label?: string; title: string; lead: string; note?: ReactNode; items: { title: string; strong: string; body: ReactNode }[] };
-  statementLabel: string;
-  statement: string;
+  statementLabel?: string;
+  statement?: string;
   statementNote?: string;
   statementNoteAfter?: boolean;
   statementTags?: string[];
