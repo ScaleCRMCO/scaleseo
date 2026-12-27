@@ -22,33 +22,6 @@ export const metadata: Metadata = withShare({
 
 /* === Content ============================================================ */
 
-const audiences = [
-  {
-    title: "Accounting & Financial Services",
-    icon: "building",
-    body: [
-      "Accounting firms offering specialized services, such as corporate tax, business advisory, and fractional CFO support, may work with clients across multiple provinces.",
-      "A national SEO strategy can help these firms reach businesses searching for their expertise rather than focusing exclusively on local accounting searches.",
-    ],
-  },
-  {
-    title: "Professional Services & Consulting",
-    icon: "briefcase",
-    body: [
-      "Consultancies, advisory firms, and other professional service businesses often work with clients remotely.",
-      "Their SEO strategy should reflect the industries, business problems, and specialized services they support, not necessarily the city where their office is located.",
-    ],
-  },
-  {
-    title: "B2B & Specialized Service Providers",
-    icon: "chart",
-    body: [
-      "B2B companies may serve a smaller group of potential customers spread across a much larger geographic market.",
-      "National SEO helps these businesses develop visibility for relevant industry searches, specialized solutions, and the questions prospective customers ask before choosing a provider.",
-    ],
-  },
-];
-
 const searchExamples: { q: string; o: string; c: "local" | "provincial" | "national" | "potential" }[] = [
   { q: "Accountant near me", o: "Local", c: "local" },
   { q: "Bookkeeping services Calgary", o: "Local", c: "local" },
@@ -140,13 +113,6 @@ const cases = [
     cta: "View Empire Accountants Case Study",
     img: "/images/empire-accountants-cover.webp",
   },
-];
-
-const steps = [
-  { title: "Website & Market Review", body: "Assess your current website, search visibility, target services, and national competitors." },
-  { title: "Strategy & Priorities", body: "Develop a plan based on relevant search opportunities, technical requirements, and business objectives." },
-  { title: "Implementation", body: "Improve existing pages, resolve technical issues, develop content, and strengthen your website’s structure." },
-  { title: "Ongoing Optimization", body: "Monitor performance, review results, and adjust the strategy as new opportunities and challenges emerge." },
 ];
 
 const reasons = [
@@ -357,22 +323,11 @@ export default function NationalSeoPage() {
             items={capabilities}
           />
         }
-        markets={{
-          title: "Who Benefits From National SEO?",
-          outro: "National SEO is particularly relevant for businesses that aren\u2019t limited by their physical location.",
-          items: audiences.map((a) => ({ title: a.title, icon: a.icon, body: a.body.join(" ") })),
-        }}
         cases={{
           title: "Experience With Professional Service SEO",
           lead: "Scale SEO has worked with professional service and B2B businesses in Canada and Australia, providing technical SEO, website development, content strategy, and ongoing search optimization.",
           items: cases.map((c) => ({ name: c.name, body: c.body.join(" "), stats: c.stats, href: c.href, cta: c.cta, img: c.img })),
           note: "These projects demonstrate relevant SEO experience, although their results should not be interpreted as evidence of nationwide rankings.",
-        }}
-        process={{
-          title: "How National SEO Engagements Work",
-          lead: "Scale SEO takes a hands-on approach, with each engagement managed directly by founder Corbin Jensen.",
-          items: steps,
-          note: "The focus is on practical implementation, clear communication, and steady improvements rather than unnecessary deliverables.",
         }}
         feature2={
           <section className={`${v.grey} ${v.sec}`}>
