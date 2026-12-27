@@ -60,37 +60,6 @@ const capabilities = [
   { title: "Performance Monitoring & Reporting", body: "We monitor search visibility, organic traffic and enquiries, paying particular attention to the services and geographic markets you\u2019re looking to grow." },
 ];
 
-const strategy = [
-  {
-    title: "Start With Your Most Valuable Services",
-    body: [
-      "A business doesn’t need to rank for every industry-related search.",
-      "The starting point is identifying the services that generate meaningful business opportunities and understanding how prospective customers search for them.",
-    ],
-  },
-  {
-    title: "Understand the National Competition",
-    body: [
-      "Your competitors in organic search may be different from the businesses you compete with locally.",
-      "National keyword research helps identify established competitors, relevant search intent, and opportunities where your business can offer something useful or distinctive.",
-    ],
-  },
-  {
-    title: "Develop Content Worth Finding",
-    body: [
-      "Detailed service pages, original insights, useful resources, and real examples of your work can help customers evaluate your expertise.",
-      "The objective is to build a website that answers relevant questions and gives visitors a reason to choose your business.",
-    ],
-  },
-  {
-    title: "Improve Based on Performance",
-    body: [
-      "National SEO is an ongoing process.",
-      "As your website develops, search performance and customer behaviour provide information that helps refine content, improve existing pages, and identify new opportunities.",
-    ],
-  },
-];
-
 const cases = [
   {
     name: "Jensen CPA",
@@ -138,47 +107,55 @@ const reasons = [
 
 const faqs: FaqItem[] = [
   {
-    q: "How much do national SEO services cost?",
+    q: "How much do national SEO services cost in Canada?",
     a: [
-      "Ongoing SEO services at Scale SEO start from $3,000 CAD per month, plus applicable taxes.",
-      "The cost of a national campaign depends on your website, target market, competition, and the work required.",
-      "[View SEO Pricing](/pricing)",
+      "Our ongoing SEO services are $3k CAD/month plus applicable taxes.",
+      "National campaigns are individually scoped based on your website, the services you\u2019re targeting, your competition and the amount of work involved in getting into new markets.",
+      "[View Our SEO Pricing](/pricing)",
     ],
   },
   {
     q: "How long does national SEO take?",
     a: [
-      "National SEO generally takes several months to produce meaningful improvements, although timelines vary depending on your website’s starting position, competition, and target searches.",
-      "Highly competitive national keywords may require a longer-term approach.",
+      "Competing for the established national searches can take many months or indeed longer.",
+      "Your website as it currently stands, your industry standing, your competition and the quality of your existing content all have a bearing on how quickly you can make progress.",
+      "[Read Our Guide to SEO Timelines](/blog/how-long-does-seo-take)",
     ],
   },
   {
-    q: "Can a small business compete nationally?",
+    q: "Do we need an office in every province to be able to rank nationally?",
     a: [
-      "Yes, but targeting the right searches is important.",
-      "Smaller businesses may have better opportunities with specialized services, industry-specific searches, and useful content than with broad keywords dominated by established brands.",
+      "No. A business can appear in organic search results across Canada from a single office.",
+      "Google Maps and local business listings work in a different way. You can\u2019t just get a business listed on Google Maps because you\u2019re near it. There are rules about eligibility based on proximity and location.",
     ],
   },
   {
-    q: "Do I need separate pages for every Canadian city?",
+    q: "Do I need separate website pages for every Canadian city?",
     a: [
-      "Not necessarily.",
-      "If your business serves customers nationally, useful service and industry pages may be more appropriate than creating separate landing pages for every city.",
-      "Location pages can be valuable when they provide distinct information relevant to customers in those markets.",
+      "Usually, no.",
+      "Location pages can be useful when your offering (your services, your local experience, your customer requirements) is different in different markets.",
+      "When the same service is delivered remotely across Canada, a comprehensive national service page may be the better starting point.",
     ],
   },
   {
-    q: "Do you provide national SEO services outside Canada?",
+    q: "Can I continue targeting local customers while expanding nationally?",
     a: [
-      "Yes. Scale SEO is based in Calgary and primarily serves Canadian businesses, but also works with clients internationally, including businesses in the United States and Australia.",
-      "National SEO strategies can be developed for other countries based on the business’s target audience, competition, and website requirements.",
+      "Yes. We can maintain and develop your existing local search presence while targeting broader opportunities for selected services.",
+      "For instance a consultancy may be attracting local clients in Calgary all the time, while at the same time promoting its specialist advisory services across Canada.",
     ],
   },
   {
-    q: "Is national SEO different from international SEO?",
+    q: "Can a smaller business compete against national companies?",
     a: [
-      "Yes. National SEO focuses on search visibility within a particular country.",
-      "International SEO involves targeting audiences across multiple countries or languages and may require additional considerations such as localized content, country-specific targeting, and international website architecture.",
+      "Yes, smaller businesses can quite often spot opportunities via specialist services, specialist knowledge of the industry and an intimate knowledge of customer needs that the larger players will be covering in a more general way.",
+      "We look at the competition first before we recommend which searches are worth doing.",
+    ],
+  },
+  {
+    q: "Do you provide national SEO outside Canada?",
+    a: [
+      "Yes. Scale SEO are based in Calgary, Alberta and work with businesses across Canada and internationally (including in Australia).",
+      "Campaigns are built around the search behaviour, the competition and the customer requirements of each market.",
     ],
   },
 ];
@@ -348,25 +325,6 @@ export default function NationalSeoPage() {
             lead={["We manage the research, implementation and ongoing development of your national SEO campaign."]}
             items={capabilities}
           />
-        }
-        feature={
-          <section className={`${v.grey} ${v.sec}`} style={{ paddingTop: 0 }}>
-            <div className={v.wrap}>
-              <div className={v.head}>
-                <div><h2 className={v.h2}>Building a National SEO Strategy</h2></div>
-                <p className={v.p}>Competing nationally requires more than adding the word &ldquo;Canada&rdquo; to your website.</p>
-              </div>
-              <ol className={`${v.cards} ${v.cols4}`}>
-                {strategy.map((x, i) => (
-                  <li key={x.title} className={v.card}>
-                    <span className={v.cardNum}>0{i + 1}</span>
-                    <h3 className={v.h3}>{x.title}</h3>
-                    {x.body.map((b) => <p key={b} className={v.p}>{b}</p>)}
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </section>
         }
         markets={{
           title: "Who Benefits From National SEO?",
