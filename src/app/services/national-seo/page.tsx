@@ -179,7 +179,7 @@ const faqs: FaqItem[] = [
 
 
 /* === Schema — WebPage + Service (areaServed Canada) + BreadcrumbList.
-   FAQPage comes from <ServicesFaq>. === */
+   No FAQPage schema on this page. === */
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -188,7 +188,7 @@ const jsonLd = {
       "@id": "https://scaleseo.co/services/national-seo#webpage",
       "url": "https://scaleseo.co/services/national-seo",
       "name": "National SEO Services Canada | Scale SEO",
-      "description": "National SEO services for Canadian businesses. Improve search visibility across Canada with founder-led SEO, technical improvements and content strategy.",
+      "description": "Reach customers across Canada with national SEO services for professional service firms and B2B businesses. Explore our strategy, experience and pricing.",
       "isPartOf": {
         "@id": "https://scaleseo.co/#website"
       },
@@ -209,10 +209,17 @@ const jsonLd = {
     {
       "@type": "Service",
       "@id": "https://scaleseo.co/services/national-seo#service",
-      "name": "National SEO Services",
-      "serviceType": "National Search Engine Optimization",
-      "description": "Founder-led national SEO services helping Canadian businesses improve organic search visibility across the country through technical SEO, keyword research, service page optimization, content strategy, and ongoing search optimization.",
+      "name": "National SEO Services in Canada",
+      "alternateName": [
+        "National Search Engine Optimization",
+        "Nationwide SEO Services"
+      ],
+      "serviceType": "National SEO",
       "url": "https://scaleseo.co/services/national-seo",
+      "description": "Scale SEO provides national search engine optimization services for professional service firms, accounting practices, consultancies and B2B companies looking to reach customers across Canada. Campaigns include national keyword and competitor research, technical SEO, service page development, website architecture, internal linking, content strategy, digital PR, AI search optimization and ongoing performance reporting.",
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/services/national-seo#webpage"
+      },
       "provider": {
         "@id": "https://scaleseo.co/#organization"
       },
@@ -222,37 +229,20 @@ const jsonLd = {
       },
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Accounting firms, professional service businesses, consulting firms, and B2B companies"
+        "audienceType": "Accounting firms, professional service providers, consulting firms, B2B companies and established businesses serving customers across Canada"
       },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "National SEO Services",
-        "itemListElement": [
-          {
-            "@type": "OfferCatalog",
-            "name": "National Keyword and Competitor Research"
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "Technical SEO"
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "Service Page Optimization"
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "SEO Content Strategy"
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "Website Structure and Internal Linking"
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "SEO Performance Monitoring"
-          }
-        ]
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://scaleseo.co/services/national-seo#offer",
+        "name": "Monthly National SEO Management",
+        "url": "https://scaleseo.co/pricing",
+        "description": "Ongoing SEO management starting at $3,000 CAD per month, plus applicable taxes. National SEO campaigns are individually scoped according to website requirements, target services, competition and geographic markets. Month-to-month agreements are available without long-term commitments.",
+        "seller": {
+          "@id": "https://scaleseo.co/#organization"
+        },
+        "itemOffered": {
+          "@id": "https://scaleseo.co/services/national-seo#service"
+        }
       }
     },
     {
@@ -346,6 +336,7 @@ export default function NationalSeoPage() {
           </section>
         }
         faqs={faqs}
+        faqSchema={false}
         cta={{ title: "National SEO Built Around Your Business", lead: CTA_LEAD }}
       />
     </main>
