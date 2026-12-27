@@ -12,7 +12,7 @@ const Mark = ({ className }: { className?: string }) => (
   </svg>
 );
 
-export default function CapsSection({ id, eyebrow, title, lead, items }: { id: string; eyebrow: string; title: string; lead: string[]; items: { title: string; body: string }[] }) {
+export default function CapsSection({ id, eyebrow, title, lead, items }: { id: string; eyebrow: string; title: string; lead: string[]; items: { title: string; body: React.ReactNode }[] }) {
   return (
     <section className={`${v.navy} ${c.caps}`} data-nav="dark" aria-labelledby={id}>
       <div className={c.capsMark} aria-hidden="true"><Mark /></div>

@@ -94,6 +94,8 @@ export type ServiceTemplateProps = {
   pricing?: { title: string; price: string; unit: string; from?: string; body: string[]; points: string[]; note?: string; cta?: string };
   faqs?: { q: string; a: string[] }[];
   faqSchema?: boolean;
+  /** Rendered where `included` would sit (after panels, before feature). */
+  includedSlot?: React.ReactNode;
   /** Show case studies straight after the hero, and the statement after "What's included". */
   casesFirst?: boolean;
   /** Show case studies straight after the hero, leaving the statement in place. */
@@ -303,6 +305,8 @@ export default function ServiceTemplate(p: ServiceTemplateProps) {
         </section>
       )}
       {p.casesFirst && !p.hideStatement && statementSec}
+
+      {p.includedSlot}
 
       {p.feature}
 

@@ -13,6 +13,7 @@
 .capIcon { display: block; width: 34px; height: 34px; margin-bottom: 18px; color: #0099FF; }
 .capTitle { margin: 0 0 14px; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.2; font-weight: 600; color: #0099FF; }
 .capBody { margin: 0; font-size: 17px; line-height: 1.6; color: rgba(254, 254, 254, 0.78); }
+.capBody a { color: #FEFEFE; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
   .caps { padding: 96px 0; }

@@ -3,6 +3,7 @@ import { withShare } from "../../../lib/share";
 import Link from "next/link";
 import { type FaqItem } from "../ServicesFaq";
 import ServiceTemplate, { ICONS } from "../ServiceTemplate";
+import CapsSection from "../CapsSection";
 import v from "../../sections/v3/v3.module.css";
 
 const TITLE = "National SEO Services Canada | Scale SEO";
@@ -46,55 +47,17 @@ const audiences = [
   },
 ];
 
-const included = [
+const capabilities = [
+  { title: "National Keyword & Competitor Research", body: "We investigate how potential customers search for your services across Canada, which businesses appear in those results and where your website has opportunities to compete." },
+  { title: "Website Structure & Service Pages", body: "We develop dedicated pages around your services, industries and areas of expertise. Each page is planned around a distinct customer need and supported by relevant internal links." },
+  { title: "Technical SEO", body: "We address crawling, indexing, website performance, structured data and technical issues that could limit the visibility of important pages." },
+  { title: "Content Strategy & Development", body: "We develop industry resources, service content, case studies and educational articles that draw on your business\u2019s experience and answer questions prospective customers ask." },
+  { title: "Digital PR & Authority Building", body: "We identify opportunities for your business to earn relevant industry mentions, editorial coverage and links from publications connected to your market." },
   {
-    title: "National Keyword & Competitor Research",
-    icon: "search",
-    body: [
-      "Research the terms potential customers use across your target country and examine the websites already competing for those searches.",
-      "This helps identify relevant opportunities, content gaps, and the level of competition your business faces.",
-    ],
+    title: "AI Search Optimization",
+    body: <>We incorporate <Link href="/services/geo">AI search optimization</Link> into your wider strategy, improving the information available about your business, services and expertise across AI-powered search experiences.</>,
   },
-  {
-    title: "Technical SEO Improvements",
-    icon: "gear",
-    body: [
-      "Review the technical foundations of your website, including crawling, indexing, internal linking, redirects, canonical tags, structured data, and site architecture.",
-      "The priority is fixing issues that affect search accessibility, usability, and the performance of important pages.",
-    ],
-  },
-  {
-    title: "Service Page Optimization",
-    icon: "page",
-    body: [
-      "Improve existing service pages and develop new pages where they address distinct customer needs.",
-      "Each page should clearly explain the service, demonstrate relevant experience, and help visitors understand whether your business is the right fit.",
-    ],
-  },
-  {
-    title: "Content Strategy & Development",
-    icon: "pen",
-    body: [
-      "Create and improve useful content around the questions, challenges, and services relevant to your target audience.",
-      "For professional service businesses, this may include educational articles, industry resources, and detailed explanations of specialized services.",
-    ],
-  },
-  {
-    title: "Website Structure & Internal Linking",
-    icon: "building",
-    body: [
-      "Organize your website so customers and search engines can navigate your services, industries, and supporting resources.",
-      "A clear structure helps important pages connect with relevant information without relying on unnecessary or repetitive landing pages.",
-    ],
-  },
-  {
-    title: "Performance Monitoring & Reporting",
-    icon: "chart",
-    body: [
-      "Monitor organic visibility, relevant keyword rankings, search traffic, and available conversion data.",
-      "Regular reporting helps identify what’s improving, where opportunities remain, and which changes should be prioritized next.",
-    ],
-  },
+  { title: "Performance Monitoring & Reporting", body: "We monitor search visibility, organic traffic and enquiries, paying particular attention to the services and geographic markets you\u2019re looking to grow." },
 ];
 
 const strategy = [
@@ -377,12 +340,15 @@ export default function NationalSeoPage() {
             </>
           ),
         }}
-        included={{
-          title: "What\u2019s Included in National SEO Services?",
-          lead: "Every national SEO campaign begins with an assessment of your website, competition, and target customers. The work is then prioritized around the opportunities most relevant to your business.",
-          items: included,
-          image: { src: "/images/vancouver-aerial-bw.webp", alt: "Black and white aerial view of downtown Vancouver" },
-        }}
+        includedSlot={
+          <CapsSection
+            id="caps-h"
+            eyebrow="Our Capabilities"
+            title={"What\u2019s Included in Our National SEO Services?"}
+            lead={["We manage the research, implementation and ongoing development of your national SEO campaign."]}
+            items={capabilities}
+          />
+        }
         feature={
           <section className={`${v.grey} ${v.sec}`} style={{ paddingTop: 0 }}>
             <div className={v.wrap}>
