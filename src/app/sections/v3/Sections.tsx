@@ -86,11 +86,15 @@ export function Intro() {
             <p className={s.p}>Revenue attributed to our client marketing campaigns.</p>
           </div>
           <div className={s.diffPoint}>
-            <span className={`${s.trustMedia} ${s.trustIcon}`} aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 6-7M15 7h5v5" /></svg>
+            <span className={s.trustMedia}>
+              <span className={s.trustIcon} aria-hidden="true">
+                {/* Two people facing each other with a link between them: one-to-one founder access */}
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="10" r="3.5" /><path d="M3 25v-2a6 6 0 0 1 12 0v2" /><circle cx="23" cy="10" r="3.5" /><path d="M17 25v-2a6 6 0 0 1 12 0v2" /><path d="M13.5 15.5h5M16.5 13.5l2 2-2 2" /></svg>
+              </span>
+              <span className={s.trustStat}>1:1</span>
             </span>
-            <h3 className={s.trustTitle}>205% Increase in Organic Clicks</h3>
-            <p className={s.p}>Jensen CPA, first vs. latest 30-day period (June&ndash;November 2026).</p>
+            <h3 className={s.trustTitle}>Direct Access to Our Founder</h3>
+            <p className={s.p}>Work directly with <Link href="/corbin-jensen">Corbin Jensen</Link> throughout your engagement, from strategy to implementation.</p>
           </div>
         </div>
         <div className={s.endRow}>
