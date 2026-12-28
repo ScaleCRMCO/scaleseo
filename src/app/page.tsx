@@ -53,10 +53,9 @@ const homeCases: GeoResult[] = [
   {
     name: "Jensen CPA \u00b7 Calgary, Canada",
     body: "We rebuilt Jensen CPA\u2019s website and helped more people find them online for corporate tax, bookkeeping, and fractional CFO services.",
-    tags: ["SEO", "Website Development", "Content Strategy"],
     stats: [
-      { value: "+395%", label: "Google Search impressions" },
-      { value: "+205%", label: "organic search clicks" },
+      { value: "+395%", label: "Google Search impressions", count: { to: 395, prefix: "+", suffix: "%" } },
+      { value: "+205%", label: "organic search clicks", count: { to: 205, prefix: "+", suffix: "%" } },
     ],
     href: "/results/jensen-cpa",
     cta: "View Jensen CPA Case Study",
@@ -66,8 +65,7 @@ const homeCases: GeoResult[] = [
   {
     name: "Empire Accountants \u00b7 Brisbane, Australia",
     body: "We used technical SEO, dedicated service pages, and industry-specific content to help Empire Accountants reach page one for important business accounting searches.",
-    tags: ["SEO", "Technical SEO", "Content Strategy"],
-    stats: [{ value: "Page 1", label: "Google rankings, up from page 5" }],
+    stats: [{ value: "Page 1", label: "Google rankings, up from page 5", count: { from: 5, to: 1, prefix: "Page " } }],
     href: "/results/empire-accountants",
     cta: "View Empire Accountants Case Study",
     img: "/images/empire-accountants-cover.webp",
@@ -76,8 +74,7 @@ const homeCases: GeoResult[] = [
   {
     name: "Kinsmen Consulting \u00b7 Calgary, Canada",
     body: "We expanded Kinsmen\u2019s website to better represent its commercial and residential concrete services, including dedicated pages for sport courts, structural slabs and other specialized projects.",
-    tags: ["Website Development", "Local SEO", "Search Strategy"],
-    stats: [{ value: "$500K", label: "Revenue generated from new jobs" }],
+    stats: [{ value: "$500K", label: "Revenue generated from new jobs", count: { to: 500, prefix: "$", suffix: "K" } }],
     href: "/results/kinsmen-consulting",
     cta: "View Kinsmen Consulting Case Study",
     img: "/images/website-kinsmen-consulting.webp",
@@ -103,6 +100,7 @@ export default function Home() {
         lead="Explore our SEO and website development work with accounting firms in Canada and Australia."
         button="View All Results"
         items={homeCases}
+        wide
       />
       <Founder />
       <HandsOn />

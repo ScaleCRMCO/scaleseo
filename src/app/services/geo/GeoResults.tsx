@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Btn, Corner } from "../../sections/v3/ui";
+import CountUp from "../../components/CountUp";
 import v from "../../sections/v3/v3.module.css";
 import t from "../template.module.css";
 import s from "./results.module.css";
@@ -12,7 +13,8 @@ export type GeoResult = {
   name: string;
   body: string;
   note?: string;
-  stats: { value: string; label: string }[];
+  /** `count` animates the number when it scrolls into view. */
+  stats: { value: string; label: string; count?: { from?: number; to: number; prefix?: string; suffix?: string } }[];
   href: string;
   img: string;
   alt: string;
@@ -28,7 +30,7 @@ export type GeoResult = {
    image right, neighbours peeking in. Slides are rendered three times so the
    track can loop in both directions; after each move it snaps back to the
    middle copy without animating. */
-export default function GeoResults({ label, title, lead, items, button = "Explore All Client Results", id }: { label: string; title: string; lead: string; items: GeoResult[]; button?: string; id?: string }) {
+export default function GeoResults({ label, title, lead, items, button = "Explore All Client Results", id, wide = false }: { label: string; title: string; lead: string; items: GeoResult[]; button?: string; id?: string; /** Wider image column and blue metric numbers (homepage). */ wide?: boolean }) {
   const n = items.length;
   const slides = [...items, ...items, ...items];
   const [idx, setIdx] = useState(n);
@@ -61,7 +63,7 @@ export default function GeoResults({ label, title, lead, items, button = "Explor
   const active = ((idx % n) + n) % n;
 
   return (
-    <section id={id} className={`${v.white} ${v.sec} ${s.sec}`} aria-roledescription="carousel" aria-label={title}>
+    <section id={id} className={`${v.white} ${v.sec} ${s.sec} ${wide ? s.wide : ""}`} aria-roledescription="carousel" aria-label={title}>
       <div className={v.wrap}>
         <div className={s.head}>
           <div>
@@ -109,7 +111,7 @@ export default function GeoResults({ label, title, lead, items, button = "Explor
                   <div className={s.stats}>
                     {c.stats.map((m) => (
                       <p key={m.label} className={s.stat}>
-                        <span className={s.value}>{m.value}</span>
+                        <span className={s.value}>{m.count ? <CountUp from={m.count.from ?? 0} to={m.count.to} prefix={m.count.prefix} suffix={m.count.suffix} /> : m.value}</span>
                         <span className={s.label}>{m.label}</span>
                       </p>
                     ))}

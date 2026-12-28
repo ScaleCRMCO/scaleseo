@@ -25,6 +25,8 @@
 .mediaContain .mediaBlur { object-fit: cover; filter: blur(18px) brightness(0.7); transform: scale(1.15); }
 .mediaContain .mediaShot { object-fit: contain; padding: 0 14px; box-sizing: border-box; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45)); }
 
+.wide .card { grid-template-columns: 1fr 380px; }
+.wide .value { color: #0099FF; font-variant-numeric: tabular-nums; }
 .nav { display: flex; align-items: center; gap: 16px; margin-top: 32px; }
 .arrow { display: grid; place-items: center; width: 64px; height: 44px; border: 0; background: #F1F3F6; color: #081423; cursor: pointer; transition: background 0.2s, color 0.2s; }
 .arrow:hover { background: #081423; color: #FEFEFE; }
@@ -35,7 +37,7 @@
 @media (max-width: 900px) {
   .head { flex-direction: column; align-items: flex-start; gap: 24px; padding-bottom: 32px; }
   .viewport { --w: calc(100cqw - 40px); --gap: 16px; --left: 20px; margin-top: 32px; }
-  .card { grid-template-columns: 1fr; min-height: 0; }
+  .card, .wide .card { grid-template-columns: 1fr; min-height: 0; }
   .media { order: -1; aspect-ratio: 16 / 10; margin: 20px 20px 0; }
   .text { justify-content: flex-start; padding: 24px 20px 28px; }
 }
