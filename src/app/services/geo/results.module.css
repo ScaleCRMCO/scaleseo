@@ -25,15 +25,21 @@
 .mediaContain .mediaBlur { object-fit: cover; filter: blur(18px) brightness(0.7); transform: scale(1.15); }
 .mediaContain .mediaShot { object-fit: contain; padding: 0 14px; box-sizing: border-box; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45)); }
 
-.stacked .card { display: flex; flex-direction: column; padding: 26px; min-height: 0; }
-.stacked .media { order: -1; flex: none; height: 210px; margin: 0; }
-.stacked .text { padding: 22px 0 0; justify-content: flex-start; flex: 1; }
-.stacked .client { margin-bottom: 10px; }
+/* Homepage: the photo fills the whole card; a navy gradient rises from the
+   bottom so the white text and blue numbers stay easy to read. */
+.stacked .card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 540px; padding: 0; overflow: hidden; background: #081423; }
+.stacked .media { position: absolute; inset: 0; height: auto; margin: 0; }
+.stacked .media img { object-position: center 30%; }
+.stacked .media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 20, 35, 0.97) 0%, rgba(8, 20, 35, 0.92) 45%, rgba(8, 20, 35, 0.5) 72%, rgba(8, 20, 35, 0.08) 100%); }
+.stacked .text { position: relative; z-index: 1; flex: none; padding: 32px 36px 32px; justify-content: flex-end; }
+.stacked .client { margin-bottom: 10px; color: rgba(254, 254, 254, 0.8); }
+.stacked .quote { max-width: 640px; color: #FEFEFE; }
 .stacked .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin-top: 22px; }
-.stacked .stat { flex-direction: column-reverse; justify-content: flex-end; gap: 10px; max-width: none; padding-left: 20px; border-left: 1px solid rgba(8, 20, 35, 0.18); }
-.stacked .value { font-size: 44px; color: #0099FF; font-variant-numeric: tabular-nums; }
-.stacked .label { font-size: 14px; color: rgba(8, 20, 35, 0.6); }
-.stacked .link { align-self: stretch; justify-content: center; margin-top: 22px; padding: 14px 20px; }
+.stacked .stat { flex-direction: column-reverse; justify-content: flex-end; gap: 10px; max-width: none; padding-left: 20px; border-left: 1px solid rgba(254, 254, 254, 0.28); }
+.stacked .value { font-size: 44px; color: #33ADFF; font-variant-numeric: tabular-nums; }
+.stacked .label { font-size: 14px; color: rgba(254, 254, 254, 0.75); }
+.stacked .link { align-self: stretch; justify-content: center; margin-top: 24px; padding: 14px 20px; }
+.stacked .link:hover { background: #0099FF; color: #FEFEFE; }
 .nav { display: flex; align-items: center; gap: 16px; margin-top: 32px; }
 .arrow { display: grid; place-items: center; width: 64px; height: 44px; border: 0; background: #F1F3F6; color: #081423; cursor: pointer; transition: background 0.2s, color 0.2s; }
 .arrow:hover { background: #081423; color: #FEFEFE; }
@@ -45,9 +51,9 @@
   .head { flex-direction: column; align-items: flex-start; gap: 24px; padding-bottom: 32px; }
   .viewport { --w: calc(100cqw - 40px); --gap: 16px; --left: 20px; margin-top: 32px; }
   .card { grid-template-columns: 1fr; min-height: 0; }
-  .stacked .card { padding: 20px; }
-  .stacked .media { height: auto; margin: 0; }
-  .stacked .text { padding: 20px 0 0; }
+  .stacked .card { min-height: 560px; }
+  .stacked .media { aspect-ratio: auto; margin: 0; bottom: auto; height: 300px; }
+  .stacked .text { padding: 24px 20px; }
   .stacked .stats { grid-template-columns: 1fr; gap: 18px; }
   .stacked .value { font-size: 38px; }
   .media { order: -1; aspect-ratio: 16 / 10; margin: 20px 20px 0; }

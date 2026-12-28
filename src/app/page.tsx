@@ -77,7 +77,7 @@ const homeCases: GeoResult[] = [
     stats: [{ value: "$500K", label: "Revenue generated from new jobs", count: { to: 500, prefix: "$", suffix: "K" } }],
     href: "/results/kinsmen-consulting",
     cta: "View Kinsmen Consulting Case Study",
-    img: "/images/website-kinsmen-consulting.webp",
+    img: "/images/kinsmen-website-card.webp",
     alt: "Kinsmen Consulting website homepage: Concrete Contractor Calgary",
   },
 ];
