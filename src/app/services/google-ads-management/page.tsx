@@ -86,44 +86,106 @@ const adsJsonLd = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: "Google Ads Management Calgary | PPC Services | Scale SEO",
-      description:
-        "Google Ads management in Calgary for accounting firms and professional service businesses. Generate enquiries through targeted paid search campaigns.",
-      isPartOf: { "@id": "https://scaleseo.co/#website" },
-      mainEntity: { "@id": `${PAGE}#service` },
-      publisher: { "@id": "https://scaleseo.co/#organization" },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      inLanguage: "en-CA",
+      "@id": "https://scaleseo.co/services/google-ads-management#webpage",
+      "url": "https://scaleseo.co/services/google-ads-management",
+      "name": "Google Ads Management Calgary | PPC Services | Scale SEO",
+      "description": "Google Ads management in Calgary for accounting firms and professional service businesses. Generate enquiries through targeted paid search campaigns.",
+      "isPartOf": {
+        "@id": "https://scaleseo.co/#website"
+      },
+      "about": {
+        "@id": "https://scaleseo.co/services/google-ads-management#service"
+      },
+      "mainEntity": {
+        "@id": "https://scaleseo.co/services/google-ads-management#service"
+      },
+      "publisher": {
+        "@id": "https://scaleseo.co/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://scaleseo.co/services/google-ads-management#breadcrumb"
+      },
+      "inLanguage": "en-CA"
     },
     {
       "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "Google Ads Management",
-      alternateName: ["PPC Management", "Google Search Ads Management"],
-      serviceType: "Google Ads Management",
-      url: PAGE,
-      description:
-        "Google Ads management including campaign setup and targeting, conversion tracking, landing page improvements and ongoing campaign optimization, managed alongside or independently of SEO.",
-      provider: { "@id": "https://scaleseo.co/#organization" },
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-      areaServed: [
-        { "@type": "City", name: "Calgary" },
-        { "@type": "Country", name: "Canada" },
+      "@id": "https://scaleseo.co/services/google-ads-management#service",
+      "name": "Google Ads Management in Calgary",
+      "alternateName": [
+        "PPC Management",
+        "Google Search Ads Management",
+        "Paid Search Management"
       ],
-      audience: { "@type": "BusinessAudience", audienceType: "Professional service and B2B businesses" },
+      "serviceType": "Google Ads Management",
+      "url": "https://scaleseo.co/services/google-ads-management",
+      "description": "Scale SEO provides Google Ads management for accounting firms, professional service providers and established businesses across Canada and Australia. Services include keyword research, Google Search campaign setup, geographic targeting, negative keyword management, budget optimization, landing page improvements, conversion tracking and performance reporting. Paid search campaigns can complement ongoing SEO services.",
+      "provider": {
+        "@id": "https://scaleseo.co/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://scaleseo.co/services/google-ads-management#webpage"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Alberta"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Accounting firms, CPA practices, professional service providers, B2B companies and established service businesses"
+      },
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://scaleseo.co/services/google-ads-management#offer",
+        "name": "Monthly Google Ads Management",
+        "url": "https://scaleseo.co/pricing",
+        "description": "Google Ads management is an optional service quoted individually according to campaign requirements, target markets and advertising budget. Management fees are separate from monthly SEO fees and advertising spend paid directly to Google.",
+        "seller": {
+          "@id": "https://scaleseo.co/#organization"
+        },
+        "itemOffered": {
+          "@id": "https://scaleseo.co/services/google-ads-management#service"
+        }
+      }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${PAGE}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://scaleseo.co/" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://scaleseo.co/services" },
-        { "@type": "ListItem", position: 3, name: "Google Ads Management", item: PAGE },
-      ],
-    },
-  ],
+      "@id": "https://scaleseo.co/services/google-ads-management#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://scaleseo.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://scaleseo.co/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google Ads Management",
+          "item": "https://scaleseo.co/services/google-ads-management"
+        }
+      ]
+    }
+  ]
 };
 
 
@@ -169,6 +231,7 @@ export default function GoogleAdsPage() {
           cta: "View Pricing",
         }}
         faqs={faqs}
+        faqSchema={false}
         cta={{ title: "Get More From Google Ads", lead: "Whether you\u2019re starting a new campaign or looking to improve an existing one, we\u2019ll review your goals and recommend a practical approach." }}
       />
     </main>
