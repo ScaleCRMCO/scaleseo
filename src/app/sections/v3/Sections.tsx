@@ -61,9 +61,9 @@ export function Intro() {
         <div className={s.split}>
           <h2 id="intro-h" className={s.eyebrow}><Mark /><span>About Scale SEO</span></h2>
           <div>
-            <p className={s.statementLead}>We&rsquo;re an independent digital marketing agency based in Calgary specializing in SEO.</p>
+            <p className={s.statementLead}>We&rsquo;re an independent digital marketing agency based in Calgary, specializing in SEO.</p>
             <p className={s.introText}>
-              We help accounting firms and established businesses attract new clients through SEO, website development, and Google Ads. Our founder works directly with clients in Canada and internationally.
+              Led by <Link href="/corbin-jensen">Corbin Jensen</Link>, Founder and Principal SEO Strategist, we help accounting firms and established businesses attract new clients through SEO, website development, and Google Ads.
             </p>
           </div>
         </div>
