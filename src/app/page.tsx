@@ -79,7 +79,6 @@ const homeCases: GeoResult[] = [
     cta: "View Kinsmen Consulting Case Study",
     img: "/images/website-kinsmen-consulting.webp",
     alt: "Kinsmen Consulting website homepage: Concrete Contractor Calgary",
-    contain: true,
   },
 ];
 
@@ -100,7 +99,7 @@ export default function Home() {
         lead="Explore our SEO and website development work with accounting firms in Canada and Australia."
         button="View All Results"
         items={homeCases}
-        wide
+        stacked
       />
       <Founder />
       <HandsOn />

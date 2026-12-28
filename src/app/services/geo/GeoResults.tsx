@@ -30,7 +30,7 @@ export type GeoResult = {
    image right, neighbours peeking in. Slides are rendered three times so the
    track can loop in both directions; after each move it snaps back to the
    middle copy without animating. */
-export default function GeoResults({ label, title, lead, items, button = "Explore All Client Results", id, wide = false }: { label: string; title: string; lead: string; items: GeoResult[]; button?: string; id?: string; /** Wider image column and blue metric numbers (homepage). */ wide?: boolean }) {
+export default function GeoResults({ label, title, lead, items, button = "Explore All Client Results", id, stacked = false }: { label: string; title: string; lead: string; items: GeoResult[]; button?: string; id?: string; /** Homepage layout: image on top, text below, ruled stats with labels above blue numbers, full-width button. */ stacked?: boolean }) {
   const n = items.length;
   const slides = [...items, ...items, ...items];
   const [idx, setIdx] = useState(n);
@@ -63,7 +63,7 @@ export default function GeoResults({ label, title, lead, items, button = "Explor
   const active = ((idx % n) + n) % n;
 
   return (
-    <section id={id} className={`${v.white} ${v.sec} ${s.sec} ${wide ? s.wide : ""}`} aria-roledescription="carousel" aria-label={title}>
+    <section id={id} className={`${v.white} ${v.sec} ${s.sec} ${stacked ? s.stacked : ""}`} aria-roledescription="carousel" aria-label={title}>
       <div className={v.wrap}>
         <div className={s.head}>
           <div>
@@ -111,7 +111,7 @@ export default function GeoResults({ label, title, lead, items, button = "Explor
                   <div className={s.stats}>
                     {c.stats.map((m) => (
                       <p key={m.label} className={s.stat}>
-                        <span className={s.value}>{m.count ? <CountUp from={m.count.from ?? 0} to={m.count.to} prefix={m.count.prefix} suffix={m.count.suffix} /> : m.value}</span>
+                        <span className={s.value}>{m.count ? <CountUp from={m.count.from ?? 0} to={m.count.to} prefix={m.count.prefix} suffix={m.count.suffix} active={on} /> : m.value}</span>
                         <span className={s.label}>{m.label}</span>
                       </p>
                     ))}

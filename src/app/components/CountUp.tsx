@@ -2,12 +2,15 @@
 import { useEffect, useRef, useState } from "react";
 
 // Counts from `from` to `to` once the number scrolls into view.
-export default function CountUp({ from = 0, to, prefix = "", suffix = "", duration = 1600, final }: { from?: number; to: number; prefix?: string; suffix?: string; duration?: number; final?: string }) {
+// `active` (carousels): while false the final value shows; each time it turns
+// true the count restarts once the number is in view.
+export default function CountUp({ from = 0, to, prefix = "", suffix = "", duration = 1600, final, active }: { from?: number; to: number; prefix?: string; suffix?: string; duration?: number; final?: string; active?: boolean }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [n, setN] = useState(to);
   useEffect(() => {
     const el = ref.current;
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (active === false) { setN(to); return; }
     setN(from);
     let raf = 0;
     const io = new IntersectionObserver(([e]) => {
@@ -24,7 +27,7 @@ export default function CountUp({ from = 0, to, prefix = "", suffix = "", durati
     }, { threshold: 0.4 });
     io.observe(el);
     return () => { io.disconnect(); cancelAnimationFrame(raf); };
-  }, [from, to, duration]);
+  }, [from, to, duration, active]);
   // `final` swaps in a formatted end value (e.g. "$1M+" after counting to 1000K)
   return <span ref={ref}>{final && n === to ? final : `${prefix}${n.toLocaleString("en-CA")}${suffix}`}</span>;
 }
