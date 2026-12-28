@@ -170,7 +170,7 @@ const SVC_GLYPHS: Record<string, React.ReactNode> = {
 
 // Background photo for each homepage service card
 const SVC_IMAGES: Record<string, string> = {
-  "/services/seo": "/images/toronto-cn-tower.webp",
+  "/services/seo": "/images/calgary-downtown-towers.webp",
   "/services/geo": "/images/geo-ai-search-phone.webp",
   "/services/web-development": "/images/web-development-tablets.webp",
   "/services/google-ads-management": "/images/google-ads-search-results.webp",
