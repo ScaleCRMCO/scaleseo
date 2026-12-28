@@ -93,6 +93,9 @@
 .founderDark .role { color: #0099FF; }
 .founderDark .linkedin { color: #FEFEFE; }
 .founderDark .linkedin:hover { color: #0099FF; }
+.linkedinIcon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #FEFEFE; transition: color 0.2s ease; }
+.linkedinIcon:hover { color: #0099FF; }
+.linkedinIcon svg { display: block; }
 .founderDark .signature { color: #FEFEFE; }
 .founderDark .card figcaption strong { color: #FEFEFE; }
 .apartLight { padding-top: 112px; }
