@@ -260,11 +260,6 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .pillarTone2 { background: #0A2A6B; }
 .pillarTitle { margin: 0; font-size: 22px; line-height: 1.25; font-weight: 600; letter-spacing: -0.015em; }
 @media (max-width: 900px) { .pillar { grid-template-columns: 1fr; gap: 16px; padding: 28px 0; } }
-.indGrid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: start; }
-.indBody { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-.indLead { margin: 0 0 4px; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
-.indBody .btn { margin-top: 12px; }
-@media (max-width: 900px) { .indGrid { grid-template-columns: 1fr; gap: 28px; } }
 
 /* First-year timeline (homepage process) */
 .yr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; list-style: none; margin: 0; padding: 0; counter-reset: yr; }
@@ -388,14 +383,37 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 @media (max-width: 900px) { .founderLinks { align-items: flex-start; } }
 
 /* Industries list with illustrated icons */
-.indList { list-style: none; margin: 72px 0 0; padding: 0; border-top: 1px solid rgba(254, 254, 254, 0.12); }
-.indRow { display: grid; grid-template-columns: 88px 1fr; gap: 24px; align-items: center; padding: 28px 0; border-bottom: 1px solid rgba(254, 254, 254, 0.12); }
-.indIco { display: block; width: 56px; height: 56px; filter: drop-shadow(0 8px 18px rgba(0, 153, 255, 0.35)); transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
+/* Industries: Google Ads "What's Included" layout on navy — label and intro,
+   wide image band, oversized H2 overlapping its bottom edge, then four
+   staggered columns. */
+.indTop { display: flex; justify-content: space-between; align-items: baseline; gap: 48px; margin-bottom: 32px; }
+.indLabel { display: block; font-size: 14px; font-weight: 600; color: #33ADFF; }
+.indBody { display: flex; flex-direction: column; gap: 14px; max-width: 560px; }
+.indBody .p { margin: 0; }
+.indBand { position: relative; height: clamp(220px, 26vw, 380px); overflow: hidden; background: #0d1d31; }
+.indBand img { object-fit: cover; object-position: center 40%; }
+.indBand::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8, 20, 35, 0) 50%, rgba(8, 20, 35, 0.75) 100%); pointer-events: none; }
+.indH2 { position: relative; z-index: 1; margin: -0.62em 0 0 !important; max-width: none !important; font-size: clamp(40px, 6vw, 92px) !important; line-height: 0.98 !important; letter-spacing: -0.04em !important; color: #0099FF !important; text-wrap: balance; }
+.indH2 span { display: block; color: #FEFEFE; font-family: inherit !important; }
+.indCols { list-style: none; margin: 88px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; }
+.indCols li:nth-child(2) { margin-top: 56px; }
+.indCols li:nth-child(3) { margin-top: 112px; }
+.indCols li:nth-child(4) { margin-top: 168px; }
+.indIco { display: block; width: 52px; height: 52px; margin-bottom: 24px; filter: drop-shadow(0 8px 18px rgba(0, 153, 255, 0.35)); transition: transform 0.35s cubic-bezier(.2,.8,.2,1); }
 .indIco svg { width: 100%; height: 100%; overflow: visible; }
-.indRow:hover .indIco { transform: translateY(-3px) scale(1.06); }
-.indTitle { margin: 0 0 6px; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: #FEFEFE; }
-.indDesc { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(254, 254, 254, 0.7); }
-@media (max-width: 640px) { .indRow { grid-template-columns: 56px 1fr; gap: 18px; } .indIco { width: 44px; height: 44px; } }
+.indCols li:hover .indIco { transform: translateY(-3px) scale(1.06); }
+.indTitle { margin: 0 0 14px; font-size: 23px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: #FEFEFE; }
+.indDesc { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(254, 254, 254, 0.7); }
+@media (max-width: 1100px) {
+  .indCols { grid-template-columns: repeat(2, 1fr); gap: 56px 48px; }
+  .indCols li:nth-child(n) { margin-top: 0; }
+  .indCols li:nth-child(even) { margin-top: 56px; }
+}
+@media (max-width: 700px) {
+  .indTop { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .indCols { grid-template-columns: 1fr; gap: 44px; margin-top: 56px; }
+  .indCols li:nth-child(n) { margin-top: 0; }
+}
 
 /* Hands-on approach */
 .handsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }

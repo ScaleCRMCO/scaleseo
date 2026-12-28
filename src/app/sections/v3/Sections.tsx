@@ -326,26 +326,24 @@ export function Industries() {
   return (
     <section className={`${s.navy} ${s.sec}`} id="industries" data-nav="dark" aria-labelledby="ind-h">
       <div className={s.wrap}>
-        <div className={s.indGrid}>
-          <div>
-            <Eyebrow>Industries</Eyebrow>
-            <h2 id="ind-h" className={s.h2}>Industries We Work With</h2>
-          </div>
+        <div className={s.indTop}>
+          <span className={s.indLabel}>Industries</span>
           <div className={s.indBody}>
-            <h3 className={s.indLead}>We bring specialist experience and a focused approach to every project.</h3>
             <p className={s.p}>We serve established businesses that value expertise, reputation, and lasting client relationships.</p>
             <p className={s.p}>Accounting is our core specialty. We have direct experience helping CPA firms, tax practices, bookkeepers, and business advisors enhance their search visibility.</p>
             <p className={s.p}>We also support consulting firms, specialist contractors, and other professional service businesses when our approach matches their needs.</p>
           </div>
         </div>
-        <ul className={s.indList}>
+        <div className={s.indBand}>
+          <Image src="/images/industries-collage.webp" alt="Scale SEO clients at work: a web developer, a Kinsmen Consulting excavator, accounting professionals, and an MSV Plumbing tradesman" fill sizes="(max-width: 1440px) 100vw, 1280px" />
+        </div>
+        <h2 id="ind-h" className={`${s.h2} ${s.indH2}`}>Industries <span>We Work With</span></h2>
+        <ul className={s.indCols}>
           {IND_ROWS.map((r) => (
-            <li key={r.title} className={s.indRow}>
+            <li key={r.title}>
               <span className={s.indIco} aria-hidden="true">{r.icon}</span>
-              <div>
-                <h3 className={s.indTitle}>{r.title}</h3>
-                <p className={s.indDesc}>{r.desc}</p>
-              </div>
+              <h3 className={s.indTitle}>{r.title}</h3>
+              <p className={s.indDesc}>{r.desc}</p>
             </li>
           ))}
         </ul>
