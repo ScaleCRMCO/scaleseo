@@ -61,8 +61,9 @@ export function Intro() {
         <div className={s.split}>
           <h2 id="intro-h" className={s.eyebrow}><Mark /><span>About Scale SEO</span></h2>
           <div>
+            <p className={s.statementLead}>We&rsquo;re an independent digital marketing agency based in Calgary specializing in SEO.</p>
             <p className={s.statement}>
-              Scale SEO is an independent digital marketing agency and SEO consultancy based in Calgary, Alberta. We provide SEO, website development, and Google Ads management for accounting firms, professional service providers, and established businesses across Canada and internationally.
+              We help accounting firms and established businesses attract new clients through SEO, website development, and Google Ads. Our founder works directly with clients in Canada and internationally.
             </p>
             <div className={s.introBody}>
               <p className={s.p}>
