@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withShare } from "../../lib/share";
 import ContactForm from "./ContactForm";
-import { Eyebrow } from "../sections/v3/ui";
+import { Btn, Eyebrow } from "../sections/v3/ui";
 import v3 from "../sections/v3/v3.module.css";
 import styles from "./page.module.css";
 
@@ -46,21 +46,23 @@ export default function ContactPage() {
                 <span className={styles.label}>/ Reach out</span>
                 <a href="mailto:team@scaleseo.co">team@scaleseo.co</a>
                 <a href="tel:+14038751110">(403) 875-1110</a>
-                <a href="https://cal.com/corbinjensen-scaleseo/30min" target="_blank" rel="noopener noreferrer" className={styles.textLink}>
-                  Book a strategy call <Corner />
-                </a>
               </div>
               <div>
                 <span className={styles.label}>/ Location</span>
                 <address>Calgary, AB, Canada</address>
-                <a href="https://maps.app.goo.gl/FYWSaQ3p81VFnNcc7" target="_blank" rel="noopener noreferrer" className={styles.textLink}>
-                  Get directions <Corner />
-                </a>
               </div>
               <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" className={styles.badge} aria-label="Semrush Certified Agency Partner">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/images/semrush-agency-partner.svg" alt="Semrush Certified Agency Partner" width={64} height={64} />
               </a>
+            </div>
+
+            <div className={styles.book}>
+              <div>
+                <p className={styles.bookTitle}>Looking to book a call?</p>
+                <p className={styles.bookLead}>Book a 30-minute strategy call with Corbin Jensen.</p>
+              </div>
+              <Btn href="https://cal.com/corbinjensen-scaleseo/30min" external>Book a Strategy Call</Btn>
             </div>
 
             <div className={styles.map}>
