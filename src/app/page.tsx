@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withShare } from "../lib/share";
-import { Hero, Intro, Services, Cases, Founder, HandsOn, Industries, Process, Compare, Faq, Blog } from "./sections/v3/Sections";
+import GeoResults, { type GeoResult } from "./services/geo/GeoResults";
+import { Hero, Intro, Services, Founder, HandsOn, Industries, Process, Compare, Faq, Blog } from "./sections/v3/Sections";
 import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
@@ -48,29 +49,40 @@ const webPageJsonLd = {
   inLanguage: "en-CA",
 };
 
-const accountingCases = [
+const homeCases: GeoResult[] = [
   {
+    name: "Jensen CPA \u00b7 Calgary, Canada",
+    body: "We rebuilt Jensen CPA\u2019s website and helped more people find them online for corporate tax, bookkeeping, and fractional CFO services.",
+    tags: ["SEO", "Website Development", "Content Strategy"],
+    stats: [
+      { value: "+395%", label: "Google Search impressions" },
+      { value: "+205%", label: "organic search clicks" },
+    ],
     href: "/results/jensen-cpa",
-    client: "Jensen CPA \u00b7 Calgary, Canada",
-    services: "SEO / Website Development / Content Strategy",
-    image: "/images/jensen-cpa-cover.webp",
-    metric: { to: 395, prefix: "+", suffix: "%" },
-    metricLabel: "Google Search impressions",
-    metricNote: "+205% organic search clicks",
-    summary:
-      "We rebuilt Jensen CPA\u2019s website and helped more people find them online for corporate tax, bookkeeping, and fractional CFO services.",
     cta: "View Jensen CPA Case Study",
+    img: "/images/jensen-cpa-cover.webp",
+    alt: "The Jensen CPA team",
   },
   {
+    name: "Empire Accountants \u00b7 Brisbane, Australia",
+    body: "We used technical SEO, dedicated service pages, and industry-specific content to help Empire Accountants reach page one for important business accounting searches.",
+    tags: ["SEO", "Technical SEO", "Content Strategy"],
+    stats: [{ value: "Page 1", label: "Google rankings, up from page 5" }],
     href: "/results/empire-accountants",
-    client: "Empire Accountants \u00b7 Brisbane, Australia",
-    services: "SEO / Technical SEO / Content Strategy",
-    image: "/images/empire-accountants-cover.webp",
-    metric: { from: 5, to: 1, prefix: "Page " },
-    metricLabel: "Google rankings, up from page 5",
-    summary:
-      "We used technical SEO, dedicated service pages, and industry-specific content to help Empire Accountants reach page one for important business accounting searches.",
     cta: "View Empire Accountants Case Study",
+    img: "/images/empire-accountants-cover.webp",
+    alt: "The Empire Accountants team",
+  },
+  {
+    name: "Kinsmen Consulting \u00b7 Calgary, Canada",
+    body: "We expanded Kinsmen\u2019s website to better represent its commercial and residential concrete services, including dedicated pages for sport courts, structural slabs and other specialized projects.",
+    tags: ["Website Development", "Local SEO", "Search Strategy"],
+    stats: [{ value: "$500K", label: "Revenue generated from new jobs" }],
+    href: "/results/kinsmen-consulting",
+    cta: "View Kinsmen Consulting Case Study",
+    img: "/images/website-kinsmen-consulting.webp",
+    alt: "Kinsmen Consulting website homepage: Concrete Contractor Calgary",
+    contain: true,
   },
 ];
 
@@ -84,7 +96,14 @@ export default function Home() {
       <Hero />
       <Intro />
       <Services />
-      <Cases cases={accountingCases} />
+      <GeoResults
+        id="results"
+        label="Scale SEO Client Work"
+        title="Selected Client Results"
+        lead="Explore our SEO and website development work with accounting firms in Canada and Australia."
+        button="View All Results"
+        items={homeCases}
+      />
       <Founder />
       <HandsOn />
       <Industries />

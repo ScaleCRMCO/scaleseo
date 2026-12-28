@@ -16,13 +16,19 @@ export type GeoResult = {
   href: string;
   img: string;
   alt: string;
+  /** Optional service tags shown under the summary ("/ SEO"). */
+  tags?: string[];
+  /** Link label; defaults to "View Case Study". */
+  cta?: string;
+  /** Show the whole image on a dark panel instead of cropping (wide website screenshots). */
+  contain?: boolean;
 };
 
 /* Case study carousel (Mamba-style): one large card at a time, text left and
    image right, neighbours peeking in. Slides are rendered three times so the
    track can loop in both directions; after each move it snaps back to the
    middle copy without animating. */
-export default function GeoResults({ label, title, lead, items }: { label: string; title: string; lead: string; items: GeoResult[] }) {
+export default function GeoResults({ label, title, lead, items, button = "Explore All Client Results", id }: { label: string; title: string; lead: string; items: GeoResult[]; button?: string; id?: string }) {
   const n = items.length;
   const slides = [...items, ...items, ...items];
   const [idx, setIdx] = useState(n);
@@ -55,7 +61,7 @@ export default function GeoResults({ label, title, lead, items }: { label: strin
   const active = ((idx % n) + n) % n;
 
   return (
-    <section className={`${v.white} ${v.sec} ${s.sec}`} aria-roledescription="carousel" aria-label={title}>
+    <section id={id} className={`${v.white} ${v.sec} ${s.sec}`} aria-roledescription="carousel" aria-label={title}>
       <div className={v.wrap}>
         <div className={s.head}>
           <div>
@@ -64,7 +70,7 @@ export default function GeoResults({ label, title, lead, items }: { label: strin
           </div>
           <div className={s.headSide}>
             <p className={v.p}>{lead}</p>
-            <Btn href="/results" tone="navy">Explore All Client Results</Btn>
+            <Btn href="/results" tone="navy">{button}</Btn>
           </div>
         </div>
       </div>
@@ -99,6 +105,7 @@ export default function GeoResults({ label, title, lead, items }: { label: strin
                   <p className={s.client}>{c.name}</p>
                   <p className={s.quote}>{c.body}</p>
                   {c.note && <p className={s.note}>{c.note}</p>}
+                  {c.tags && <ul className={s.tags}>{c.tags.map((g) => <li key={g}>/ {g}</li>)}</ul>}
                   <div className={s.stats}>
                     {c.stats.map((m) => (
                       <p key={m.label} className={s.stat}>
@@ -107,10 +114,11 @@ export default function GeoResults({ label, title, lead, items }: { label: strin
                       </p>
                     ))}
                   </div>
-                  <Link href={c.href} className={s.link} tabIndex={on ? 0 : -1}>View Case Study <Corner /></Link>
+                  <Link href={c.href} className={s.link} tabIndex={on ? 0 : -1}>{c.cta ?? "View Case Study"} <Corner /></Link>
                 </div>
-                <div className={s.media}>
-                  <Image src={c.img} alt={on ? c.alt : ""} fill sizes="(max-width: 900px) 100vw, 480px" />
+                <div className={`${s.media} ${c.contain ? s.mediaContain : ""}`}>
+                  {c.contain && <Image src={c.img} alt="" fill sizes="300px" className={s.mediaBlur} aria-hidden="true" />}
+                  <Image src={c.img} alt={on ? c.alt : ""} fill sizes="(max-width: 900px) 100vw, 480px" className={c.contain ? s.mediaShot : undefined} />
                 </div>
               </article>
             );
