@@ -14,8 +14,8 @@ const geoCases: GeoResult[] = [
     body: "We developed a library of original Canadian tax resources alongside dedicated corporate accounting service pages. Monthly AI search impressions grew from 208 to 9,764, while clicks increased from 4 to 76.",
     note: "Source: Google Search Console",
     stats: [
-      { value: "+4,594%", label: "AI search impressions" },
-      { value: "+1,800%", label: "AI search clicks" },
+      { value: "+4,594%", label: "AI search impressions", count: { to: 4594, prefix: "+", suffix: "%" } },
+      { value: "+1,800%", label: "AI search clicks", count: { to: 1800, prefix: "+", suffix: "%" } },
     ],
     href: "/results/jensen-cpa",
     img: "/images/jensen-cpa-cover.webp",
@@ -26,8 +26,8 @@ const geoCases: GeoResult[] = [
     body: "Our ongoing work includes improving the firm's existing accounting resources, website structure, and technical SEO. Educational articles covering director loans, GST, and Australian tax matters have become valuable sources of AI search traffic.",
     note: "Source: Google Search Console",
     stats: [
-      { value: "73,041", label: "AI search impressions" },
-      { value: "930", label: "AI search clicks" },
+      { value: "73,041", label: "AI search impressions", count: { to: 73041 } },
+      { value: "930", label: "AI search clicks", count: { to: 930 } },
     ],
     href: "/results/empire-accountants",
     img: "/images/empire-accountants-cover.webp",
@@ -38,12 +38,12 @@ const geoCases: GeoResult[] = [
     body: "We developed dedicated content around high-value concrete construction services. The company's sport court page and supporting permit guide accounted for more than half of its AI search clicks.",
     note: "Source: Google Search Console",
     stats: [
-      { value: "+206%", label: "AI search impressions" },
-      { value: "55%", label: "of AI search clicks to sport court content" },
+      { value: "+206%", label: "AI search impressions", count: { to: 206, prefix: "+", suffix: "%" } },
+      { value: "55%", label: "of AI search clicks to sport court content", count: { to: 55, suffix: "%" } },
     ],
     href: "/results/kinsmen-consulting",
-    img: "/images/kinsmen-hero.webp",
-    alt: "Kinsmen Consulting website",
+    img: "/images/kinsmen-excavator.webp",
+    alt: "Kinsmen Consulting excavator moving soil on a job site",
   },
 ];
 
@@ -278,6 +278,7 @@ export default function GeoServicePage() {
             title="Measurable Results Across AI Search"
             lead="See how our work in technical SEO, website development, and original content has supported client visibility across Google AI Overviews and AI Mode."
             items={geoCases}
+            stacked
           />
         }
         fit={{
