@@ -52,13 +52,14 @@ const accountingCases = [
   {
     href: "/results/jensen-cpa",
     client: "Jensen CPA \u00b7 Calgary, Canada",
-    services: "SEO / Website Development / Content Strategy / Google Ads",
+    services: "SEO / Website Development / Content Strategy",
     image: "/images/jensen-cpa-cover.webp",
     metric: { to: 395, prefix: "+", suffix: "%" },
-    metricLabel: "Google Search Impressions",
-    metricNote: "+205% organic clicks over the same comparison",
+    metricLabel: "Google Search impressions",
+    metricNote: "+205% organic search clicks",
     summary:
-      "We redeveloped Jensen CPA\u2019s website, significantly enhancing their search visibility for corporate tax, bookkeeping, and fractional CFO services. This led to nearly five times more Google Search impressions and three times more organic clicks when comparing the first and latest 30-day reporting periods. These results reflect performance from June to November 2026.",
+      "We rebuilt Jensen CPA\u2019s website and helped more people find them online for corporate tax, bookkeeping, and fractional CFO services.",
+    cta: "View Jensen CPA Case Study",
   },
   {
     href: "/results/empire-accountants",
@@ -66,9 +67,10 @@ const accountingCases = [
     services: "SEO / Technical SEO / Content Strategy",
     image: "/images/empire-accountants-cover.webp",
     metric: { from: 5, to: 1, prefix: "Page " },
-    metricLabel: "Rankings (Up from Page 5)",
+    metricLabel: "Google rankings, up from page 5",
     summary:
-      "Empire Accountants wanted to bring in more commercial clients by improving their organic search results. We updated their main service pages, improved how their website links between pages, and made technical and local SEO changes. Because of this, their targeted accounting searches moved up from page 5 to page 1 on Google, which made them much more visible in a competitive city market.",
+      "We used technical SEO, dedicated service pages, and industry-specific content to help Empire Accountants reach page one for important business accounting searches.",
+    cta: "View Empire Accountants Case Study",
   },
 ];
 

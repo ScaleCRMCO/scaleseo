@@ -4,7 +4,7 @@ import s from "./v3.module.css";
 import { Btn, Corner, Eyebrow } from "./ui";
 import CountUp from "../../components/CountUp";
 
-export type Case = { href: string; client: string; services: string; image: string; metric: { from?: number; to: number; prefix?: string; suffix?: string }; metricLabel: string; metricNote?: string; summary: string };
+export type Case = { href: string; client: string; services: string; image: string; metric: { from?: number; to: number; prefix?: string; suffix?: string }; metricLabel: string; metricNote?: string; summary: string; cta?: string };
 
 export function Cases({ cases, eyebrow = "Scale SEO Client Work", title = "Selected Client Results", lead, button = "View All Results" }: { cases: Case[]; eyebrow?: string; title?: string; lead?: React.ReactNode; button?: string }) {
   return (
@@ -36,7 +36,7 @@ export function Cases({ cases, eyebrow = "Scale SEO Client Work", title = "Selec
                 <ul className={s.tags}>
                   {c.services.split(" / ").map((t) => <li key={t}>/ {t}</li>)}
                 </ul>
-                <Link href={c.href} className={s.textLink}>Read case study <Corner /></Link>
+                <Link href={c.href} className={s.textLink}>{c.cta ?? "Read case study"} <Corner /></Link>
               </div>
             </article>
           ))}
