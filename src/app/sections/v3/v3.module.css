@@ -385,6 +385,7 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .handsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .handsIntro { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
 .handsIntro .h2 { margin: 0; }
+.handsIntro .p { margin: 0; }
 .handsCard { background: var(--navy); color: var(--white); padding: 48px; position: relative; }
 .handsCard::before { content: ""; position: absolute; top: 0; left: 0; width: 72px; height: 4px; background: #0099FF; }
 .handsList { list-style: none; margin: 0; padding: 0; }

@@ -470,11 +470,11 @@ export function Blog() {
 }
 
 const HANDS_ON = [
-  "You\u2019ll have direct access to your SEO strategist",
-  "We keep improving your website and content over time",
-  "Our services are flexible, so you can work with us month to month",
-  "We\u2019ll check in with regular strategy calls and provide clear reports",
-  "We focus on bringing you qualified enquiries and helping your business grow over the long term",
+  "Direct access to your SEO strategist",
+  "Strategy calls every two weeks",
+  "Technical and content changes implemented for you",
+  "Month-to-month agreements",
+  "Full ownership of your website, content and accounts",
 ];
 export function HandsOn() {
   return (
@@ -483,9 +483,11 @@ export function HandsOn() {
         <div className={s.handsGrid}>
           <div className={s.handsIntro}>
             <Eyebrow>How We Work</Eyebrow>
-            <h2 id="hands-h" className={s.h2}>A Hands-On Approach to SEO</h2>
-            <p className={s.statement}>We only take on a few clients at a time, which lets us stay closely involved in every campaign.</p>
-            <p className={s.p}>Rather than passing recommendations between account managers, writers, and developers, we take responsibility for both strategy and implementation.</p>
+            <h2 id="hands-h" className={s.h2}>An Independent SEO Consultancy</h2>
+            <p className={s.statement}>We work with a limited number of businesses so every client receives our full attention.</p>
+            <p className={s.p}>As a Calgary-based SEO consultancy, we manage everything from search strategy and content development to technical implementation and website improvements.</p>
+            <p className={s.p}>You&rsquo;ll work directly with the person responsible for your campaign, with clear visibility into what&rsquo;s being done and why.</p>
+            <Link href="/services/seo" className={s.founderMore}>Explore Our SEO Services &#8599;</Link>
           </div>
           <div className={s.handsCard}>
             <ul className={s.handsList}>
@@ -498,7 +500,7 @@ export function HandsOn() {
                 </li>
               ))}
             </ul>
-            <p className={s.handsNote}>We do what your business actually needs, not just what&rsquo;s included in a standard package.</p>
+            <p className={s.handsNote}>Your campaign is built around your business priorities, with the flexibility to adapt as they change.</p>
           </div>
         </div>
       </div>
