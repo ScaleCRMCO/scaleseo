@@ -77,7 +77,7 @@ export function Intro() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/images/semrush-agency-partner.svg" alt="Semrush Certified Agency Partner badge" width={68} height={68} />
             </a>
-            <h3 className={s.trustTitle}>Semrush Certified Agency Partner</h3>
+            <h3 className={s.trustTitle}>SEMRUSH Certified Agency Partner</h3>
             <p className={s.p}>Certified through Semrush&rsquo;s agency partner program.</p>
           </div>
           <div className={s.diffPoint}>
