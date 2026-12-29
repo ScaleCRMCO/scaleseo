@@ -224,7 +224,6 @@ export default function AboutPage() {
                   </blockquote>
                   <div className={styles.sign}>
                     <Signature className={styles.signature} />
-                    <span className={v.small}><strong>Corbin Jensen</strong><br />Founder &amp; Principal SEO Strategist</span>
                   </div>
                 </div>
                 <figure className={styles.card}>
