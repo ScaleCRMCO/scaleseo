@@ -6,8 +6,8 @@ import styles from "./PostCard.module.css";
 const monthYear = (iso: string) =>
   new Date(iso).toLocaleDateString("en-CA", { month: "short", day: "numeric", year: "numeric", timeZone: "America/Edmonton" });
 
-// Article card (Mamba resources style): cover, category tag + read time,
-// title, short description, date and a corner-arrow "Read article".
+// Article card, same style as the homepage blog cards: inset cover,
+// category + date, title and "Read more". Navy border on the white blog page.
 export default function PostCard({
   post,
   headingLevel = "h3",
@@ -24,21 +24,9 @@ export default function PostCard({
           <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 900px) 100vw, 420px" style={cover.position ? { objectPosition: cover.position } : undefined} />
         )}
       </div>
-      <div className={styles.body}>
-        <div className={styles.tags}>
-          <span className={styles.tag}>{post.category}</span>
-          {post.readTime && <span className={styles.meta}>{post.readTime}</span>}
-        </div>
-        <Heading className={styles.title}>{post.title}</Heading>
-        {post.description && <p className={styles.desc}>{post.description}</p>}
-        <div className={styles.foot}>
-          <span>{monthYear(post.date)}</span>
-          <span className={styles.read}>
-            Read article
-            <svg className={styles.corner} viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><path d="M1 1.5h7.5V9" /></svg>
-          </span>
-        </div>
-      </div>
+      <span className={styles.meta}><strong>{post.category}</strong><span>{monthYear(post.date)}</span></span>
+      <Heading className={styles.title}>{post.title}</Heading>
+      <span className={styles.more}>Read more</span>
     </Link>
   );
 }
