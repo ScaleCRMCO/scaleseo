@@ -398,31 +398,28 @@ const steps = [
 
 export function Process() {
   return (
-    <section className={`${s.white} ${s.sec}`} id="process" aria-labelledby="proc-h">
+    <section className={`${s.sec} ${s.fy}`} id="process" data-nav="dark" aria-labelledby="proc-h">
       <div className={s.wrap}>
-        <div className={s.head}>
-          <div>
-            <Eyebrow>Our Approach</Eyebrow>
-            <h2 id="proc-h" className={s.h2}>What the First Year Looks Like</h2>
-          </div>
-          <p className={s.p}>
+        <div className={s.fyHead}>
+          <span className={s.fyEyebrow}>[ Our Approach ]</span>
+          <h2 id="proc-h" className={`${s.h2} ${s.fyH2}`}>What the First Year Looks Like</h2>
+          <p className={s.fyLead}>
             Accounting firms begin at different stages. Some have established websites, while others require foundational work. Below is a typical SEO engagement timeline.
           </p>
         </div>
-        <ol className={s.yr}>
+        <ol className={s.fyList}>
           {steps.map((x, i) => (
-            <li key={x.name} className={`${s.yrStep} ${i === steps.length - 1 ? s.yrLast : ""}`} style={{ ["--fill" as string]: `${(i + 1) * 25}%`, ["--a" as string]: `${0.3 + i * 0.23}` }}>
-              <div className={s.yrRail} aria-hidden="true"><span className={s.yrDot}>0{i + 1}</span></div>
-              <div className={s.yrCard}>
-                <span className={s.yrTime}>{x.time}</span>
-                <h3 className={s.h3}>{x.name}</h3>
-                <p className={s.p}>{x.body}</p>
-                <div className={s.yrBar} aria-hidden="true"><span /></div>
+            <li key={x.name} className={s.fyRow}>
+              <span className={s.fySq} aria-hidden="true">{Array.from({ length: i + 1 }, (_, k) => <i key={k} />)}</span>
+              <div>
+                <span className={s.fyTime}>{x.time}</span>
+                <h3 className={s.fyTitle}>{x.name}</h3>
+                <p className={s.fyBody}>{x.body}</p>
               </div>
             </li>
           ))}
         </ol>
-        <p className={s.yrNote}>These timelines represent typical B2B accounting engagements. Actual progress will vary based on your domain authority, local competition, and service scope.</p>
+        <p className={s.fyNote}>These timelines represent typical B2B accounting engagements. Actual progress will vary based on your domain authority, local competition, and service scope.</p>
       </div>
     </section>
   );
