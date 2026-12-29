@@ -500,7 +500,6 @@ export function HandsOn() {
                 </li>
               ))}
             </ul>
-            <p className={s.handsNote}>Your campaign is built around your business priorities, with the flexibility to adapt as they change.</p>
           </div>
         </div>
       </div>
