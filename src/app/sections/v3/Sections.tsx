@@ -360,7 +360,7 @@ export function Industries() {
     <section className={`${s.white} ${s.sec}`} id="industries" aria-labelledby="ind-h">
       <div className={s.wrap}>
         <div className={s.indTop}>
-          <span className={s.indLabel}>Industries</span>
+          <Eyebrow>Industries</Eyebrow>
           <div className={s.indBody}>
             <p className={s.p}>We serve established businesses that value expertise, reputation, and lasting client relationships.</p>
             <p className={s.p}>Accounting is our core specialty. We have direct experience helping CPA firms, tax practices, bookkeepers, and business advisors enhance their search visibility.</p>

@@ -353,7 +353,6 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
    wide image band, oversized H2 overlapping its bottom edge, then four
    staggered columns. */
 .indTop { display: flex; justify-content: space-between; align-items: baseline; gap: 48px; margin-bottom: 32px; }
-.indLabel { display: block; font-size: 14px; font-weight: 600; color: #0077CC; }
 .indBody { display: flex; flex-direction: column; gap: 14px; max-width: 560px; }
 .indBody .p { margin: 0; }
 .indBand { position: relative; height: clamp(220px, 26vw, 380px); overflow: hidden; background: #0d1d31; }
