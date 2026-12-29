@@ -63,7 +63,7 @@ export function Intro() {
           <div>
             <p className={s.statementLead}>We&rsquo;re an independent digital marketing agency based in Calgary, specializing in SEO.</p>
             <p className={s.introText}>
-              Led by <Link href="/corbin-jensen">Corbin Jensen</Link>, Founder and Principal SEO Strategist, we help accounting firms and established businesses attract new clients through SEO, website development, and Google Ads.
+              Led by <Link href="/corbin-jensen">Corbin Jensen</Link>, Founder and Principal SEO Strategist, we help accounting firms and established businesses attract new clients through SEO, website development, GEO, and Google Ads.
             </p>
           </div>
         </div>
