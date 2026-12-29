@@ -272,23 +272,25 @@ export function Founder() {
           <Image src="/images/corbin-portrait.webp" alt="Corbin Jensen, founder of Scale SEO" fill sizes="(max-width: 900px) 90vw, 480px" className={s.cover} />
         </figure>
         <div>
-          <h2 id="founder-h" className={s.h2}>Meet the Founder</h2>
+          <Eyebrow>Meet the Founder</Eyebrow>
+          <h2 id="founder-h" className={s.h2}>Corbin Jensen</h2>
+          <p className={s.founderRole}>Founder &amp; Principal SEO Strategist at Scale SEO</p>
           <div className={s.stack}>
-            <p className={s.p}>Corbin Jensen is the founder of Scale SEO, located in Calgary, Alberta.</p>
-            <p className={s.p}>He specializes in technical SEO, custom website development, content strategy, and Google Ads, with a focus on helping accounting firms, tax practices, and bookkeepers grow online.</p>
-            <p className={s.p}>His hands-on experience with Canadian accounting practices has given him a strong understanding of how firms structure their services, build trust in competitive markets, and convert search visibility into client inquiries.</p>
+            <p className={s.p}>Corbin Jensen is a Canadian SEO consultant and founder of Scale SEO, an independent digital marketing agency based in Calgary, Alberta.</p>
+            <p className={s.p}>Before founding Scale SEO in 2025, Corbin lived and worked in Australia, where he began helping businesses improve their visibility on Google.</p>
+            <p className={s.p}>Today, he works directly with accounting firms, professional service providers and established businesses across Canada and internationally, specializing in technical SEO, content strategy and website development.</p>
           </div>
           <blockquote className={s.quote}>
-            <p>&ldquo;Every business has its own ambitions, challenges, and definition of success. I founded Scale SEO to bring a more considered approach to search, one that starts with understanding the client, values thoughtful execution, and places long-term relationships ahead of short-term gains.&rdquo;</p>
+            <p>&ldquo;Before I look at rankings or search volumes, I want to understand which clients a business actually wants to attract. That conversation shapes everything we do.&rdquo;</p>
           </blockquote>
           <div className={s.signRow}>
             <div className={s.sign}>
               <Signature className={s.signature} />
-              <span className={s.small}>&mdash; <strong>Corbin Jensen</strong>, Founder of Scale SEO</span>
+              <span className={s.small}><strong>Corbin Jensen</strong><br />Founder, Scale SEO</span>
             </div>
             <div className={s.founderLinks}>
-              <Btn href="/corbin-jensen" tone="navy">Read Corbin&rsquo;s Bio</Btn>
-              <Link href="/hardest-working-seo-expert-calgary" className={s.founderMore}>Why I Aim to Be Calgary&rsquo;s Hardest-Working SEO Expert &rarr;</Link>
+              <Btn href="/corbin-jensen" tone="navy">Learn More About Corbin Jensen</Btn>
+              <Link href="/hardest-working-seo-expert-calgary" className={s.founderMore}>Why I Aim to Be Calgary&rsquo;s Hardest-Working SEO Expert &#8599;</Link>
             </div>
           </div>
         </div>
