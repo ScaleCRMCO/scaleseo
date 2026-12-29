@@ -33,8 +33,11 @@ const CASES: Case[] = [
 
 const APART = [
   {
-    "title": "100% Accounting & Advisory Focus",
-    "body": "We understand the difference between a Notice to Reader, a Review Engagement, and a corporate tax restructure. You won’t have to spend your time explaining what your business does."
+    "title": "Industry-Specific Experience",
+    "body": [
+      "We have particular experience working with accounting and advisory firms, alongside businesses in construction, skilled trades and other professional services.",
+      "This experience helps us understand how different customers research services and choose providers."
+    ]
   },
   {
     "title": "Founder-Led Execution",
@@ -161,9 +164,10 @@ export default function AboutPage() {
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} schema={false} />
           </div>
           <h1 className={styles.h1}>About Scale SEO</h1>
-          <p className={styles.heroLead}>We&rsquo;re a Calgary-based search consultancy helping CPA practices, tax firms, and bookkeepers attract high-value clients through technical SEO, AI search visibility, and conversion-focused web development across Canada &amp; internationally.</p>
+          <p className={styles.heroLead}>Scale SEO is an independent SEO consultancy based in Calgary, Alberta, founded by Corbin Jensen in 2025.</p>
+          <p className={styles.heroLead}>We help accounting firms, professional service providers and established businesses across Canada and internationally grow through SEO, website development and Google Ads.</p>
           <div className={styles.heroCta}>
-            <Btn href="/results">View Our Client Results</Btn>
+            <Btn href="/results">Explore Our Client Work</Btn>
           </div>
           <div className={styles.badges}>
             <a href="https://agencies.semrush.com/scale-seo/" target="_blank" rel="noopener noreferrer" aria-label="Semrush Certified Agency Partner">
@@ -256,7 +260,7 @@ export default function AboutPage() {
             {APART.map((x) => (
               <div key={x.title} className={styles.apartRow}>
                 <h3 className={styles.apartTitle}>{x.title}</h3>
-                <p>{x.body}</p>
+                <div className={styles.apartBody}>{(Array.isArray(x.body) ? x.body : [x.body]).map((b) => <p key={b}>{b}</p>)}</div>
               </div>
             ))}
           </div>
