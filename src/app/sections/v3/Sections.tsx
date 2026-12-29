@@ -86,14 +86,17 @@ export function Intro() {
             <p className={s.p}>Revenue attributed to our client marketing campaigns.</p>
           </div>
           <div className={s.diffPoint}>
-            <span className={s.trustMedia}>
-              <span className={s.trustIcon} aria-hidden="true">
-                {/* Briefcase with a wrench: professional services and trades */}
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="10" width="20" height="15" rx="2" /><path d="M9 10V7.5A1.5 1.5 0 0 1 10.5 6h5A1.5 1.5 0 0 1 17 7.5V10M3 16h20" /><path d="M29 15.5a3.5 3.5 0 0 1-4.6 3.3L19.6 23.6a1.4 1.4 0 0 1-2-2l4.8-4.8a3.5 3.5 0 0 1 4.4-4.5l-2.1 2.1.4 1.9 1.9.4z" fill="#081423" /></svg>
-              </span>
-              <span className={s.trustKicker}>Industry Expertise</span>
+            <span className={`${s.trustMedia} ${s.trustArt}`} aria-hidden="true">
+              {/* Award medal: proven industry expertise (same illustrated style as the service icons) */}
+              <svg viewBox="0 0 64 64"><G id="g-trust-exp" />
+                <path d="M15 0h12l7 22H22z" fill={LB} />
+                <path d="M49 0H37l-7 22h12z" fill="#0B1E33" opacity=".85" />
+                <circle cx="32" cy="40.5" r="23.5" fill="url(#g-trust-exp)" />
+                <circle cx="32" cy="40.5" r="17" fill="none" stroke="#0B1E33" strokeWidth="2.5" opacity=".35" />
+                <path d="M32 28.5l3.6 7.4 8.1 1.1-5.9 5.7 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.9-5.7 8.1-1.1z" fill="#0B1E33" />
+              </svg>
             </span>
-            <h3 className={s.trustTitle}>Professional Services &amp; Trades</h3>
+            <h3 className={s.trustTitle}>Industry Expertise</h3>
             <p className={s.p}>Proven SEO experience across accounting, consulting, construction and trade businesses.</p>
           </div>
         </div>
