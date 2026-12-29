@@ -431,3 +431,26 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .handsTick svg { width: 16px; height: 16px; }
 .handsNote { margin: 28px 0 0; font-size: 20px; line-height: 1.4; font-weight: 600; letter-spacing: -0.01em; color: #5DB8FF; }
 @media (max-width: 900px) { .handsGrid { grid-template-columns: 1fr; gap: 40px; } .handsCard { padding: 32px 24px; } .handsList li { font-size: 17px; } }
+
+/* Testimonial (homepage, after case studies) */
+.testi { background: #0099FF; color: #FEFEFE; }
+.testi ::selection { background: #081423; color: #FEFEFE; }
+.testiLabel { margin: 0 0 56px; font-size: 15px !important; font-weight: 500 !important; letter-spacing: 0 !important; color: rgba(254, 254, 254, 0.8); }
+.testiFig { margin: 0; }
+.testiStars { margin: 0 0 28px; font-size: 26px; letter-spacing: 0.12em; line-height: 1; color: #FEFEFE; }
+.testiQuote { margin: 0; padding: 0; border: 0; }
+.testiQuote p { margin: 0; max-width: 1120px; font-family: 'Instrument Sans', sans-serif !important; font-size: clamp(30px, 3.9vw, 56px); line-height: 1.15; font-weight: 500; letter-spacing: -0.025em; color: #FEFEFE; text-wrap: pretty; }
+.testiFoot { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-top: 72px; padding-top: 48px; border-top: 1px solid rgba(254, 254, 254, 0.35); }
+.testiWho { display: flex; align-items: center; gap: 32px; }
+.testiLogo { display: block; width: 140px; height: auto; filter: brightness(0) invert(1); }
+.testiName { display: flex; flex-direction: column; gap: 4px; padding-left: 32px; border-left: 1px solid rgba(254, 254, 254, 0.35); }
+.testiName strong { font-size: 20px; font-weight: 600; color: #FEFEFE; }
+.testiName span { font-size: 16px; color: rgba(254, 254, 254, 0.8); }
+.testiLink { display: inline-flex; align-items: center; gap: 10px; padding: 16px 22px; background: #FEFEFE; color: #081423; font-size: 15px; font-weight: 500; text-decoration: none; transition: background 0.2s ease, color 0.2s ease; }
+.testiLink:hover { background: #081423; color: #FEFEFE; }
+@media (max-width: 700px) {
+  .testiLabel { margin-bottom: 36px; }
+  .testiFoot { margin-top: 48px; padding-top: 32px; flex-direction: column; align-items: flex-start; }
+  .testiWho { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .testiName { padding-left: 0; border-left: 0; }
+}

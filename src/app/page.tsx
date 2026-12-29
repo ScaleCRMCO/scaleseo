@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withShare } from "../lib/share";
 import GeoResults, { type GeoResult } from "./services/geo/GeoResults";
-import { Hero, Intro, Services, Founder, HandsOn, Industries, Process, Compare, Faq, Blog } from "./sections/v3/Sections";
+import { Hero, Intro, Services, Testimonial, Founder, HandsOn, Industries, Process, Compare, Faq, Blog } from "./sections/v3/Sections";
 import { faqs } from "./sections/home/FAQ";
 import v3 from "./sections/v3/v3.module.css";
 
@@ -101,6 +101,7 @@ export default function Home() {
         items={homeCases}
         stacked
       />
+      <Testimonial />
       <Founder />
       <HandsOn />
       <Industries />

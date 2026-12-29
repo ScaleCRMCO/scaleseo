@@ -235,6 +235,35 @@ export function Services() {
 }
 
 /* 6. Founder — portrait left, story right, signed note */
+/* Google review testimonial — full-width brand blue between the white case
+   studies and the white Founder section. */
+export function Testimonial() {
+  return (
+    <section className={`${s.sec} ${s.testi}`} data-nav="dark" aria-labelledby="testi-h">
+      <div className={s.wrap}>
+        <h2 id="testi-h" className={s.testiLabel}>What Our Clients Say</h2>
+        <figure className={s.testiFig}>
+          <p className={s.testiStars} aria-label="5 out of 5 stars">★★★★★</p>
+          <blockquote className={s.testiQuote}>
+            <p>&ldquo;His SEO skills are second to none and have resulted in our rankings climbing steadily month over month with quality leads.&rdquo;</p>
+          </blockquote>
+          <figcaption className={s.testiFoot}>
+            <span className={s.testiWho}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/client-logo-jensen-cpa.png" alt="Jensen CPA" width={140} height={27} className={s.testiLogo} />
+              <span className={s.testiName}>
+                <strong>Kevin Jensen</strong>
+                <span>Jensen CPA &middot; Calgary, Alberta</span>
+              </span>
+            </span>
+            <a href="https://maps.app.goo.gl/FYWSaQ3p81VFnNcc7" target="_blank" rel="noopener noreferrer" className={s.testiLink}>Read Google Review <span aria-hidden="true">&#8599;</span></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
 export function Founder() {
   return (
     <section className={`${s.white} ${s.sec}`} id="about" aria-labelledby="founder-h">
