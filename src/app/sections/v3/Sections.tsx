@@ -88,13 +88,13 @@ export function Intro() {
           <div className={s.diffPoint}>
             <span className={s.trustMedia}>
               <span className={s.trustIcon} aria-hidden="true">
-                {/* Two people facing each other with a link between them: one-to-one founder access */}
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="10" r="3.5" /><path d="M3 25v-2a6 6 0 0 1 12 0v2" /><circle cx="23" cy="10" r="3.5" /><path d="M17 25v-2a6 6 0 0 1 12 0v2" /><path d="M13.5 15.5h5M16.5 13.5l2 2-2 2" /></svg>
+                {/* Briefcase with a wrench: professional services and trades */}
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="10" width="20" height="15" rx="2" /><path d="M9 10V7.5A1.5 1.5 0 0 1 10.5 6h5A1.5 1.5 0 0 1 17 7.5V10M3 16h20" /><path d="M29 15.5a3.5 3.5 0 0 1-4.6 3.3L19.6 23.6a1.4 1.4 0 0 1-2-2l4.8-4.8a3.5 3.5 0 0 1 4.4-4.5l-2.1 2.1.4 1.9 1.9.4z" fill="#081423" /></svg>
               </span>
-              <span className={s.trustStat}>1:1</span>
+              <span className={s.trustKicker}>Industry Expertise</span>
             </span>
-            <h3 className={s.trustTitle}>Direct Access to Our Founder</h3>
-            <p className={s.p}>Work directly with <Link href="/corbin-jensen">Corbin Jensen</Link> throughout your engagement, from strategy to implementation.</p>
+            <h3 className={s.trustTitle}>Professional Services &amp; Trades</h3>
+            <p className={s.p}>Proven SEO experience across accounting, consulting, construction and trade businesses.</p>
           </div>
         </div>
         <div className={s.endRow}>
