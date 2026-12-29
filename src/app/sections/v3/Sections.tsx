@@ -281,12 +281,11 @@ export function Founder() {
             <p className={s.p}>Today, he works directly with accounting firms, professional service providers and established businesses across Canada and internationally, specializing in technical SEO, content strategy and website development.</p>
           </div>
           <blockquote className={s.quote}>
-            <p>&ldquo;Before I look at rankings or search volumes, I want to understand which clients a business actually wants to attract. That conversation shapes everything we do.&rdquo;</p>
+            <p>&ldquo;I started Scale SEO because I value hands-on involvement. I enjoy understanding each business, developing its strategy, and seeing the results firsthand.&rdquo;</p>
           </blockquote>
           <div className={s.signRow}>
             <div className={s.sign}>
               <Signature className={s.signature} />
-              <span className={s.small}><strong>Corbin Jensen</strong><br />Founder, Scale SEO</span>
             </div>
             <div className={s.founderLinks}>
               <Btn href="/corbin-jensen" tone="navy">Learn More About Corbin Jensen</Btn>
