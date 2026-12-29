@@ -23,7 +23,7 @@ export function Hero() {
       <div className={`${s.wrap} ${s.heroInner}`}>
         <HeroMark className={s.heroMark} />
         <div className={s.heroText}>
-          <Eyebrow>Based in Calgary · Serving Accounting Firms Across Canada</Eyebrow>
+          <Eyebrow>Independent SEO Agency · Calgary, Alberta</Eyebrow>
           <h1 className={s.h1}>SEO for Accounting Firms &amp; Professional Services</h1>
           <p className={s.lead}>Good SEO should pay for itself. That&rsquo;s what we work toward.</p>
           <div className={s.heroActions}>
