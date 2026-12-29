@@ -420,9 +420,12 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 
 .founderRole { margin: 10px 0 28px; font-size: 17px; font-weight: 500; color: #0077CC; }
 
-/* First Year (Process): subtle navy pixel mosaic, offset heading, ruled rows
+/* First Year (Process): navy with a large faint logo mark, offset heading, ruled rows
    with blue step squares on the left. */
-.fy { position: relative; background: #081423 url(/images/mosaic-navy.svg) center / cover no-repeat; color: #FEFEFE; }
+.fy { position: relative; overflow: hidden; background: #081423; color: #FEFEFE; }
+.fyMark { position: absolute; left: -8%; top: 50%; width: min(78vw, 1100px); height: auto; transform: translateY(-50%); color: rgba(254, 254, 254, 0.04); pointer-events: none; }
+.fyWrap { position: relative; }
+@media (max-width: 900px) { .fyMark { left: -30%; width: 150vw; } }
 .fy ::selection { background: #0099FF; color: #FEFEFE; }
 .fyHead { margin: 0 0 72px 37%; }
 .fyH2 { margin: 0 0 18px !important; max-width: none !important; color: #FEFEFE !important; }

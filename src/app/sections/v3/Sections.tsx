@@ -399,7 +399,8 @@ const steps = [
 export function Process() {
   return (
     <section className={`${s.sec} ${s.fy}`} id="process" data-nav="dark" aria-labelledby="proc-h">
-      <div className={s.wrap}>
+      <HeroMark className={s.fyMark} />
+      <div className={`${s.wrap} ${s.fyWrap}`}>
         <div className={s.fyHead}>
           <Eyebrow>Our Approach</Eyebrow>
           <h2 id="proc-h" className={`${s.h2} ${s.fyH2}`}>What the First Year Looks Like</h2>
