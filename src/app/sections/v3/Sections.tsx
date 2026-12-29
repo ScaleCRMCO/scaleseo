@@ -357,7 +357,7 @@ const IND_ROWS: { title: string; desc: string; icon: React.ReactNode }[] = [
 
 export function Industries() {
   return (
-    <section className={`${s.navy} ${s.sec}`} id="industries" data-nav="dark" aria-labelledby="ind-h">
+    <section className={`${s.white} ${s.sec}`} id="industries" aria-labelledby="ind-h">
       <div className={s.wrap}>
         <div className={s.indTop}>
           <span className={s.indLabel}>Industries</span>
@@ -381,7 +381,7 @@ export function Industries() {
           ))}
         </ul>
         <div className={s.endRow}>
-          <Btn href="/industries/accounting-firms" tone="light">Explore SEO for Accounting Firms</Btn>
+          <Btn href="/industries/accounting-firms" tone="navy">Explore SEO for Accounting Firms</Btn>
         </div>
       </div>
     </section>
@@ -401,7 +401,7 @@ export function Process() {
     <section className={`${s.sec} ${s.fy}`} id="process" data-nav="dark" aria-labelledby="proc-h">
       <div className={s.wrap}>
         <div className={s.fyHead}>
-          <span className={s.fyEyebrow}>[ Our Approach ]</span>
+          <Eyebrow>Our Approach</Eyebrow>
           <h2 id="proc-h" className={`${s.h2} ${s.fyH2}`}>What the First Year Looks Like</h2>
           <p className={s.fyLead}>
             Accounting firms begin at different stages. Some have established websites, while others require foundational work. Below is a typical SEO engagement timeline.
@@ -420,54 +420,6 @@ export function Process() {
           ))}
         </ol>
         <p className={s.fyNote}>These timelines represent typical B2B accounting engagements. Actual progress will vary based on your domain authority, local competition, and service scope.</p>
-      </div>
-    </section>
-  );
-}
-
-/* 9a. Compare — Mamba "The Others vs. Mamba": two panels, icon tiles */
-const STARTS = [
-  { icon: "M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6M3 3l18 18M9.9 9.9a3 3 0 0 0 4.2 4.2", title: "Visibility Without Enquiries", body: "The website attracts visitors, but few are looking for the services the business wants to grow." },
-  { icon: "M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3M8.5 8.5l5 5M13.5 8.5l-5 5", title: "Services That Are Hard to Find", body: "High-value services lack dedicated content, search visibility or clear positioning on the website." },
-  { icon: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5", title: "Unclear Marketing Priorities", body: "Marketing activity continues without a clear connection to the business\u2019s growth goals." },
-];
-const WITH_US = [
-  { icon: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z", title: "The Right Clients in Focus", body: "We target the search terms, services and markets that matter most to your business." },
-  { icon: "M3 4h18v16H3zM3 9h18M9 9v11", title: "A Website That Reflects Your Expertise", body: "We improve your website\u2019s structure, content and search visibility so potential clients can find and understand what you offer." },
-  { icon: "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", title: "A Clear, Measurable Strategy", body: "We use search performance and enquiry data to prioritize improvements that support your business goals." },
-];
-
-export function Compare() {
-  const col = (items: typeof STARTS) => (
-    <ul className={s.cmpItems}>
-      {items.map((x) => (
-        <li key={x.title}>
-          <span className={s.cmpIcon} aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={x.icon} /></svg>
-          </span>
-          <p><strong>{x.title}</strong> &ndash; {x.body}</p>
-        </li>
-      ))}
-    </ul>
-  );
-  return (
-    <section className={`${s.navy} ${s.sec}`} data-nav="dark" aria-labelledby="cmp-h">
-      <div className={s.wrap}>
-        <div className={s.cmpHead}>
-          <h2 id="cmp-h" className={s.cmpH2}>Your Practice&rsquo;s New Competitive Edge</h2>
-          <Btn href="/contact">Talk With an Expert</Btn>
-        </div>
-        <p className={s.cmpLead}>Many accounting firms have put time and money into their websites but haven&rsquo;t seen as many inquiries as they hoped. Improving results usually starts by figuring out what&rsquo;s missing and choosing where to focus.</p>
-        <div className={s.cmpPanels}>
-          <div className={`${s.cmpPanel} ${s.cmpThem}`}>
-            <h3 className={s.cmpTitle}>Where Businesses Often Start</h3>
-            {col(STARTS)}
-          </div>
-          <div className={`${s.cmpPanel} ${s.cmpUs}`}>
-            <h3 className={s.cmpTitle}>With<br /><span className={s.nowrap}>Scale SEO</span></h3>
-            {col(WITH_US)}
-          </div>
-        </div>
       </div>
     </section>
   );
