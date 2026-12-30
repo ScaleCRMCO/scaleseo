@@ -437,9 +437,12 @@ h2.subhead { font-size: 20px !important; font-weight: 600 !important; }
 .fyTime { display: block; font-family: var(--mono) !important; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #33ADFF; }
 .fyTitle { margin: 12px 0 16px; font-size: clamp(30px, 2.9vw, 42px) !important; line-height: 1.1 !important; font-weight: 600 !important; letter-spacing: -0.03em !important; color: #7CC8FF; }
 .fyBody { max-width: 760px; margin: 0; font-size: 19px; line-height: 1.55; color: rgba(254, 254, 254, 0.82); }
-.fyNote { max-width: 760px; margin: 40px 0 0 37%; font-size: 14px; line-height: 1.6; color: rgba(254, 254, 254, 0.55); }
+.fyBodyWrap { display: flex; flex-direction: column; gap: 14px; }
+.fyFoot { display: flex; flex-direction: column; align-items: flex-start; gap: 28px; max-width: 760px; margin: 48px 0 0 37%; }
+.fyClose { margin: 0; font-size: 19px; line-height: 1.55; color: #FEFEFE; }
 @media (max-width: 900px) {
-  .fyHead, .fyNote { margin-left: 0; }
+  .fyHead, .fyFoot { margin-left: 0; }
+  .fyClose { font-size: 17px; }
   .fyRow { grid-template-columns: 1fr; gap: 20px; padding: 36px 0; }
   .fySq i { width: 14px; height: 14px; }
   .fyBody { font-size: 16px; }

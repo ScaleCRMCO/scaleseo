@@ -390,10 +390,22 @@ export function Industries() {
 
 /* 8. Process — first-year timeline: phase cards with a filling progress bar */
 const steps = [
-  { name: "Foundation & Commercial Setup", time: "Months 1–2", body: "We audit your site, resolve technical issues, and implement accurate lead tracking. We also restructure core service pages for corporate tax, bookkeeping, and advisory to align with business owners’ search behavior." },
-  { name: "Early Traction & Indexing", time: "Months 3–6", body: "Your updated service pages and supporting content are indexed and begin ranking for local and niche queries. Early search impressions generate initial inbound consultations as we optimize underperforming pages." },
-  { name: "Pipeline Growth & ROI", time: "Months 6–12", body: "Rankings stabilize for high-intent commercial terms. Improved search visibility and conversion rates lead to a consistent flow of qualified inquiries and signed retainers." },
-  { name: "Market Authority & Scale", time: "12 Months & Beyond", body: "Your firm secures top positions on Google and AI search platforms for your highest-margin services. Acquisition costs decrease as your organic presence builds a lasting competitive advantage." },
+  { name: "Research & Immediate Improvements", time: "Month 1", body: [
+    "We review your search performance, research keywords and assess your competitors while getting to work on your website.",
+    "Depending on what we find, this may include resolving technical issues, improving existing service pages, developing new pages or restructuring your internal links.",
+  ] },
+  { name: "Expanding Your Website", time: "Months 2\u20133", body: [
+    "We develop content around the services you offer and the questions prospective clients ask.",
+    "For an accounting firm, this could mean building a corporate tax service page supported by articles covering shareholder loans, tax instalments and year-end planning.",
+  ] },
+  { name: "Learning From Search Data", time: "Months 4\u20136", body: [
+    "We use Google Search Console, website analytics and client feedback to understand how your campaign is progressing.",
+    "We identify searches gaining visibility, pages that need further improvement and opportunities to attract more relevant enquiries.",
+  ] },
+  { name: "Building on What\u2019s Working", time: "Months 7\u201312", body: [
+    "We continue improving existing pages, developing new content and strengthening your website\u2019s authority through relevant industry coverage and outreach.",
+    "Depending on performance and your business priorities, we may also expand into new geographic markets or target more competitive services.",
+  ] },
 ];
 
 export function Process() {
@@ -402,10 +414,10 @@ export function Process() {
       <HeroMark className={s.fyMark} />
       <div className={`${s.wrap} ${s.fyWrap}`}>
         <div className={s.fyHead}>
-          <Eyebrow>Our Approach</Eyebrow>
-          <h2 id="proc-h" className={`${s.h2} ${s.fyH2}`}>What the First Year Looks Like</h2>
+          <Eyebrow>Working With Scale SEO</Eyebrow>
+          <h2 id="proc-h" className={`${s.h2} ${s.fyH2}`}>Your First Year With Scale SEO</h2>
           <p className={s.fyLead}>
-            Accounting firms begin at different stages. Some have established websites, while others require foundational work. Below is a typical SEO engagement timeline.
+            Work begins in the first month. What we prioritize depends on your existing website, your competition and the services you want to grow.
           </p>
         </div>
         <ol className={s.fyList}>
@@ -415,12 +427,15 @@ export function Process() {
               <div>
                 <span className={s.fyTime}>{x.time}</span>
                 <h3 className={s.fyTitle}>{x.name}</h3>
-                <p className={s.fyBody}>{x.body}</p>
+                <div className={s.fyBodyWrap}>{x.body.map((b) => <p key={b} className={s.fyBody}>{b}</p>)}</div>
               </div>
             </li>
           ))}
         </ol>
-        <p className={s.fyNote}>These timelines represent typical B2B accounting engagements. Actual progress will vary based on your domain authority, local competition, and service scope.</p>
+        <div className={s.fyFoot}>
+          <p className={s.fyClose}>Throughout your campaign, we meet every two weeks to review completed work, discuss performance and agree on upcoming priorities.</p>
+          <Btn href="/services/seo">Explore Our SEO Services</Btn>
+        </div>
       </div>
     </section>
   );
