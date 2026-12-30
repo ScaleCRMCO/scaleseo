@@ -44,11 +44,6 @@
 .navyLead { margin-top: 24px; max-width: 700px; }
 .cols2Dark { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 32px 0 36px; padding-top: 32px; border-top: 1px solid rgba(254, 254, 254, 0.16); }
 
-.results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.result { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 32px; background: #F1F3F6; color: inherit; text-decoration: none; transition: background-color 0.2s ease; }
-.result:hover { background: #E7EBF0; }
-.metric { margin: 8px 0 4px; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: #0099FF; }
-.result > span:last-child { margin-top: auto; }
 
 .cta { display: grid !important; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: center; }
 .cta > div { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
@@ -62,7 +57,7 @@
   .heroSide { justify-self: start; }
   .badges { flex: none; margin-top: 28px; }
   .heroMark { width: 120vw; bottom: -30%; transform: translateX(-50%); }
-  .labelled, .cols2, .cols2Dark, .cta, .results { grid-template-columns: 1fr; gap: 24px; }
+  .labelled, .cols2, .cols2Dark, .cta { grid-template-columns: 1fr; gap: 24px; }
   .sideLabel { padding-top: 0; }
   .quick { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
   .row { grid-template-columns: 1fr; gap: 12px; padding: 32px 0; }

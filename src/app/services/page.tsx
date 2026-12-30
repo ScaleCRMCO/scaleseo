@@ -7,6 +7,7 @@ import { type FaqItem } from "./ServicesFaq";
 import v from "../sections/v3/v3.module.css";
 import { Btn } from "../sections/v3/ui";
 import styles from "./hub.module.css";
+import GeoResults, { type GeoResult } from "./geo/GeoResults";
 
 export const metadata: Metadata = withShare({
   title: { absolute: "SEO & Digital Marketing Services in Canada | Scale SEO" },
@@ -28,28 +29,34 @@ const services = [
   { num: "06", title: "National SEO", lead: "Win commercial retainers across major Canadian markets.", body: ["For firms serving remote or multi-city clients across Toronto, Vancouver, Calgary, and beyond, we build scalable location and specialty architectures designed to compete nationally."], tags: ["Multi-City Architecture", "National Commercial Terms", "Scalable Content Hubs"], href: "/services/national-seo", cta: "Explore National SEO Services" },
 ];
 
-const results = [
+const results: GeoResult[] = [
   {
-    client: "Jensen CPA — Calgary, Canada",
-    metric: "+395% Google Search Impressions",
+    name: "Jensen CPA \u2014 Calgary, Canada",
     body: "Website redevelopment, technical SEO, and ongoing content strategy helped Jensen CPA strengthen its visibility for corporate tax, bookkeeping, and advisory services.",
-    note: "Comparison of the first and latest 30-day reporting periods, June–November 2026.",
+    note: "Comparison of the first and latest 30-day reporting periods, June\u2013November 2026.",
+    stats: [{ value: "+395%", label: "Google Search Impressions", count: { to: 395, prefix: "+", suffix: "%" } }],
     href: "/results/jensen-cpa",
     cta: "View Jensen CPA Case Study",
+    img: "/images/jensen-cpa-cover.webp",
+    alt: "The Jensen CPA team",
   },
   {
-    client: "Empire Accountants — Brisbane, Australia",
-    metric: "Page 5 → Page 1",
+    name: "Empire Accountants \u2014 Brisbane, Australia",
     body: "Service-page improvements, technical SEO, and accounting-focused content supported stronger visibility for priority accounting and advisory searches.",
+    stats: [{ value: "Page 1", label: "Up from Page 5", count: { from: 5, to: 1, prefix: "Page " } }],
     href: "/results/empire-accountants",
     cta: "View Empire Accountants Case Study",
+    img: "/images/empire-accountants-cover.webp",
+    alt: "The Empire Accountants team",
   },
   {
-    client: "Kinsmen Consulting — Calgary, Canada",
-    metric: "Approximately $500K in New Projects",
+    name: "Kinsmen Consulting \u2014 Calgary, Canada",
     body: "Website development and ongoing SEO supported new project enquiries for a Calgary concrete contractor.",
+    stats: [{ value: "$500K", label: "Approximately, in New Projects", count: { to: 500, prefix: "$", suffix: "K" } }],
     href: "/results/kinsmen-consulting",
     cta: "View Kinsmen Consulting Case Study",
+    img: "/images/kinsmen-excavator.webp",
+    alt: "Kinsmen Consulting excavator moving soil on a job site",
   },
 ];
 
@@ -301,25 +308,15 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className={`${v.white} ${v.sec}`}>
-        <div className={v.wrap}>
-          <div className={v.head}>
-            <div><h2 className={v.h2}>Selected Client Work</h2><p className={v.p}>A look at how our services have been applied across different businesses and markets.</p></div>
-            <div className={v.headSide}><Btn href="/results" tone="navy">View All Client Results</Btn></div>
-          </div>
-          <div className={styles.results}>
-            {results.map((r) => (
-              <Link key={r.href} href={r.href} className={styles.result}>
-                <span className={v.small}>{r.client}</span>
-                <span className={styles.metric}>{r.metric}</span>
-                <span className={v.p}>{r.body}</span>
-                {r.note && <span className={v.small}><em>{r.note}</em></span>}
-                <span className={v.textLink}>{r.cta} <Corner /></span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <GeoResults
+        id="results"
+        label="Scale SEO Client Work"
+        title="Selected Client Work"
+        lead="A look at how our services have been applied across different businesses and markets."
+        button="View All Client Results"
+        items={results}
+        stacked
+      />
 
       <section className={`${v.grey} ${v.sec}`} id="faq">
         <div className={`${v.wrap} ${v.faq}`}>
