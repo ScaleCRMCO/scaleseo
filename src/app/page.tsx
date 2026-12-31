@@ -106,7 +106,7 @@ export default function Home() {
       <HandsOn />
       <Industries />
       <Process />
-      <Faq faqs={faqs} />
+      <Faq faqs={faqs} title={"Frequently Asked Questions About Scale\u00a0SEO"} />
       <Blog />
     </main>
   );

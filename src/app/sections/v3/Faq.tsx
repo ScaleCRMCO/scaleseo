@@ -17,7 +17,7 @@ function faqRich(t: string) {
   return out;
 }
 
-export function Faq({ faqs, schema = true }: { faqs: { q: string; a: string[] }[]; schema?: boolean }) {
+export function Faq({ faqs, schema = true, title = "Frequently Asked Questions" }: { faqs: { q: string; a: string[] }[]; schema?: boolean; title?: string }) {
   const jsonLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.map((x) => x.replace(FAQ_LINK, "$1")).join(" ") } })) };
   return (
     <section className={`${s.grey} ${s.sec}`} id="faq" aria-labelledby="faq-h">
@@ -25,7 +25,7 @@ export function Faq({ faqs, schema = true }: { faqs: { q: string; a: string[] }[
       <div className={`${s.wrap} ${s.faq}`}>
         <div>
           <Eyebrow>FAQ</Eyebrow>
-          <h2 id="faq-h" className={s.h2}>Frequently Asked Questions</h2>
+          <h2 id="faq-h" className={s.h2}>{title}</h2>
           <Btn href={CAL} external tone="navy">Speak to an Expert</Btn>
         </div>
         <div className={s.acc}>

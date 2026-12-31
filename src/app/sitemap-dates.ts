@@ -4,7 +4,7 @@
    Pages missing from this list are still included, just without lastmod.
    Blog articles use `updated` / `date` from blog/posts.ts instead. */
 export const pageDates: Record<string, string> = {
-  "/": "2026-12-30",
+  "/": "2026-12-31",
   "/services": "2026-12-30",
   "/services/seo": "2026-12-20",
   "/services/geo": "2026-12-28",

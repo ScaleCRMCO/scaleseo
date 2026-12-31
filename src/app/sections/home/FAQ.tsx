@@ -3,61 +3,75 @@ import styles from "./FAQ.module.css";
 // Each answer is a list of paragraphs; the FAQPage schema joins them.
 export const faqs: { q: string; a: string[] }[] = [
   {
-    q: "What SEO services do you provide for accounting firms?",
+    q: "What does Scale SEO specialize in?",
     a: [
-      "Our SEO services include keyword research, technical SEO, service page optimization, local SEO, content development, internal linking, and ongoing performance monitoring.",
-      "We build each campaign around the firm\u2019s services, target clients, competition, and existing website.",
+      "Scale SEO is an independent digital marketing agency based in Calgary, Alberta, specializing in search engine optimization.",
+      "We offer [SEO services](/services/seo), website development, AI search optimization, and Google Ads management. We have experience helping accounting firms, professional service providers, and established businesses attract new clients.",
     ],
   },
   {
-    q: "How much does SEO for accounting firms cost?",
+    q: "Who will manage my SEO campaign?",
     a: [
-      "Our ongoing SEO services start at $3,000 CAD per month, with the scope tailored to your firm\u2019s needs.",
-      "We also offer Google Ads management and website development. Combined services are quoted based on the work required.",
+      "[Corbin Jensen](/corbin-jensen), our founder and Principal SEO Strategist, manages every campaign personally.",
+      "Corbin takes care of your strategy, website improvements, content development, and performance reviews. We work with a limited number of clients so we can stay closely involved.",
     ],
   },
   {
-    q: "Do you work with accounting firms across Canada?",
+    q: "Do you only work with accounting firms?",
     a: [
-      "Yes. Scale SEO is headquartered in Calgary, Alberta, but we work remotely with CPA and accounting firms in Toronto, Vancouver, Edmonton, and across the country.",
-      "Every strategy is built around the firm\u2019s location, services, and target market. We also welcome select international partnerships where our experience is a good fit.",
+      "No. While we specialize in [SEO for accounting firms, we also have experience with](/industries/accounting-firms) consulting, construction, plumbing, tree care, and other service-based businesses.",
+      "We help companies attract customers through organic search, whether they serve a local area or work across the country.",
     ],
   },
   {
-    q: "Can SEO help us attract more corporate tax and business clients?",
+    q: "Do you provide local SEO services in Calgary?",
     a: [
-      "Yes. SEO can help your firm appear for relevant searches from businesses looking for corporate tax, bookkeeping, advisory, and other accounting services.",
-      "We focus on improving visibility for the services that align with your ideal clients rather than simply increasing overall website traffic.",
+      "Yes. We help Calgary businesses get noticed on Google Search and Google Maps by optimizing Google Business Profiles, researching local keywords, building service pages, and improving technical SEO.",
+      "For businesses serving customers beyond their local market, we also provide [national SEO services](/services/national-seo).",
     ],
   },
   {
-    q: "Do you provide Google Ads for accounting firms?",
+    q: "Can Scale SEO help my business appear in ChatGPT and Google AI Overviews?",
     a: [
-      "Yes. We manage Google Search campaigns targeting people actively looking for accounting and tax services.",
-      "Google Ads can complement an ongoing SEO strategy by providing an additional way to reach potential clients.",
+      "Yes. We offer [AI search optimization](/services/geo), also called Generative Engine Optimization (GEO).",
+      "We update your website content, technical SEO, and business details so AI-powered search platforms can find and reference your business.",
+      "When possible, we track AI citations, brand mentions, and referral traffic. We can’t guarantee specific recommendations or placements.",
+    ],
+  },
+  {
+    q: "Can you build our website and manage our SEO?",
+    a: [
+      "Yes. We provide [website design and development](/services/web-development) alongside ongoing SEO management.",
+      "We build new websites, redesign existing ones and improve service pages, navigation and technical performance. Our experience includes Webflow, WordPress and custom development using Next.js.",
+    ],
+  },
+  {
+    q: "How much does it cost to work with Scale SEO?",
+    a: [
+      "Our monthly SEO campaigns start at $3,000 CAD plus taxes. You pay month-to-month, with no long-term contract. Website development, standalone SEO audits, and Google Ads management are priced separately.",
+      "[View Our Pricing](/pricing)",
     ],
   },
   {
     q: "How long does SEO take to produce results?",
     a: [
-      "SEO results depend on your website\u2019s current visibility, competition, location, and the work required.",
-      "Some improvements may become visible within a few weeks, while more competitive searches can take several months or longer.",
-      "We focus on implementing meaningful improvements early while building toward long-term growth.",
+      "We start making improvements in the first month. How fast you see results in rankings, traffic, and inquiries depends on your website, your competition, and your target market. We check in with you every two weeks to review progress and adjust our priorities as we get new performance data.",
+      "[Read Our Guide to SEO Timelines](/blog/how-long-does-seo-take)",
     ],
   },
   {
-    q: "Do I need to sign a long-term contract?",
+    q: "Do you work with businesses outside Canada?",
     a: [
-      "No. Our ongoing SEO services use flexible month-to-month agreements.",
-      "We believe you should continue working with us because you\u2019re satisfied with the service and progress, not because you\u2019re locked into a lengthy contract.",
+      "Yes. Scale SEO works with businesses throughout Canada and internationally.",
+      "We have managed SEO campaigns for Canadian and Australian businesses, and we welcome inquiries from companies in the United States and other countries.",
     ],
   },
   {
-    q: "What makes Scale SEO different from other SEO agencies?",
+    q: "Can I see examples of your SEO work?",
     a: [
-      "We focus on accounting firms and the services that matter to their growth.",
-      "Rather than using a fixed checklist for every client, we develop strategies around each firm\u2019s business goals, competition, and opportunities.",
-      "Every campaign is managed directly by our founder, Corbin Jensen.",
+      "Yes. Our case studies show website improvements, search performance data, AI search visibility, and real business results from client projects.",
+      "You can see our work with accounting firms, contractors, and other established businesses.",
+      "[Explore Our Client Results](/results)",
     ],
   },
 ];
