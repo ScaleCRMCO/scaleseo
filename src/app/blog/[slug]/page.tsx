@@ -259,10 +259,14 @@ export default function BlogPostPage({
               return (
                 <ul key={i} className={styles.references}>
                   {block.items.map((ref) => (
-                    <li key={ref.href} className={styles.reference}>
-                      <a href={ref.href} target="_blank" rel="noopener noreferrer">
-                        {ref.title} <span aria-hidden="true">↗</span>
-                      </a>
+                    <li key={ref.href || ref.title} className={styles.reference}>
+                      {ref.href ? (
+                        <a href={ref.href} target="_blank" rel="noopener noreferrer">
+                          {ref.title} <span aria-hidden="true">↗</span>
+                        </a>
+                      ) : (
+                        <strong>{ref.title}</strong>
+                      )}
                       {ref.desc && <p>{ref.desc}</p>}
                     </li>
                   ))}
@@ -280,6 +284,7 @@ export default function BlogPostPage({
                   ) : (
                     <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 900px) 100vw, 760px" />
                   )}
+                  {block.caption && <figcaption className={styles.figcaption}>{block.caption}</figcaption>}
                 </figure>
               );
             }

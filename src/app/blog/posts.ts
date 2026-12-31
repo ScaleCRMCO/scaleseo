@@ -6,8 +6,9 @@ export type BodyBlock =
   | { type: "table"; head: string[]; rows: string[][] }
   // In-article graphic, shown full column width
   // mobile: optional narrower version served below 600px wide
-  | { type: "image"; src: string; width: number; height: number; alt: string; mobile?: { src: string; width: number; height: number } }
+  | { type: "image"; src: string; width: number; height: number; alt: string; caption?: string; mobile?: { src: string; width: number; height: number } }
   // "Sources & Further Reading" list: linked title + short description
+  // href may be empty for a source with no link (e.g. original research)
   | { type: "references"; items: { title: string; href: string; desc: string }[] };
 
 export type Post = {
@@ -32,6 +33,288 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    "slug": "why-google-maps-rankings-change-by-location",
+    "title": "Why Your Business Ranks on Google Maps in One Neighbourhood but Not Another",
+    "metaTitle": "Why Google Maps Rankings Change by Location | Scale SEO",
+    "description": "Why does your business rank first on Google Maps in one neighbourhood but disappear in another? See a real Calgary example and learn what you can improve.",
+    "date": "2026-12-31T09:00:00-07:00",
+    "readTime": "4 min read",
+    "category": "Local SEO",
+    "excerpt": "Why does your business rank first on Google Maps in one neighbourhood but disappear in another? See a real Calgary example and learn what you can improve.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Your business ranks first on Google Maps."
+      },
+      {
+        "type": "p",
+        "text": "At least, it does when you search from your office."
+      },
+      {
+        "type": "p",
+        "text": "Drive a few kilometres down the road, run the same search, and suddenly you're struggling to find yourself."
+      },
+      {
+        "type": "p",
+        "text": "Did your rankings drop in the time it took you to get there?"
+      },
+      {
+        "type": "p",
+        "text": "Probably not."
+      },
+      {
+        "type": "p",
+        "text": "Google Maps rankings change depending on where someone searches. Two potential customers looking for exactly the same service, at exactly the same time, can see very different businesses."
+      },
+      {
+        "type": "p",
+        "text": "It's one of the reasons I rarely judge a company's local search visibility from a single Google search."
+      },
+      {
+        "type": "h2",
+        "text": "What Happened When I Tested My Own Business"
+      },
+      {
+        "type": "p",
+        "text": "In December 2026, I ran a local ranking scan for Scale SEO using a tool called Local Falcon."
+      },
+      {
+        "type": "p",
+        "text": "I wanted to see how our Google Business Profile appeared across Calgary for the search term “SEO services.”"
+      },
+      {
+        "type": "p",
+        "text": "The scan checked 81 locations across the city, each spaced 1.5 kilometres apart."
+      },
+      {
+        "type": "p",
+        "text": "Here's what it found."
+      },
+      {
+        "type": "image",
+        "src": "/images/blog/scale-seo-google-maps-rankings-calgary-december-2026.webp",
+        "width": 1160,
+        "height": 897,
+        "alt": "Local Falcon scan showing Scale SEO ranking first for SEO services in one Calgary location and 16th just 1.5 kilometres away.",
+        "caption": "Google Maps rankings for “SEO services” across 81 Calgary locations. Source: Scale SEO using Local Falcon, December 17, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Google Maps rankings for Scale SEO across Calgary, December 17, 2026. Each numbered circle represents our ranking from that search location."
+      },
+      {
+        "type": "p",
+        "text": "At one location, Scale SEO ranked first."
+      },
+      {
+        "type": "p",
+        "text": "Just 1.5 kilometres east, we ranked 16th. Another 1.5 kilometres further, we were outside the top 20."
+      },
+      {
+        "type": "p",
+        "text": "Same business. Same website. Same search term."
+      },
+      {
+        "type": "p",
+        "text": "The search location changed."
+      },
+      {
+        "type": "p",
+        "text": "Across all 81 locations, we appeared in the top three results at just three."
+      },
+      {
+        "type": "p",
+        "text": "Had I checked our rankings from that first location alone, I could have walked away thinking we had an excellent Google Maps presence throughout Calgary."
+      },
+      {
+        "type": "p",
+        "text": "The wider picture told a different story."
+      },
+      {
+        "type": "h2",
+        "text": "Why Does Google Maps Do This?"
+      },
+      {
+        "type": "p",
+        "text": "Google explains that local search results are primarily influenced by three factors. [Google Business Profile Help](https://support.google.com/business/answer/7091?hl=en)"
+      },
+      {
+        "type": "h3",
+        "text": "Relevance"
+      },
+      {
+        "type": "p",
+        "text": "How closely your business matches what someone is searching for."
+      },
+      {
+        "type": "p",
+        "text": "A plumbing company that clearly lists blocked drain services may be a better match for someone searching for a blocked drain plumber."
+      },
+      {
+        "type": "h3",
+        "text": "Distance"
+      },
+      {
+        "type": "p",
+        "text": "How far your business is from the person searching."
+      },
+      {
+        "type": "p",
+        "text": "Someone looking for an accountant in downtown Calgary may see different results from someone making the same search in Seton."
+      },
+      {
+        "type": "h3",
+        "text": "Prominence"
+      },
+      {
+        "type": "p",
+        "text": "How well known your business is."
+      },
+      {
+        "type": "p",
+        "text": "Google considers information such as customer reviews, ratings and links from other websites when assessing local prominence."
+      },
+      {
+        "type": "p",
+        "text": "These factors work together. The closest business won't necessarily rank first, and the business with the most reviews won't always win."
+      },
+      {
+        "type": "p",
+        "text": "Our Calgary scan shows how rankings can vary by location. It doesn't tell us exactly how much each factor influenced those results."
+      },
+      {
+        "type": "h2",
+        "text": "What I Look for in a Local SEO Report"
+      },
+      {
+        "type": "p",
+        "text": "When I review a local ranking grid, the first thing I look for is a pattern."
+      },
+      {
+        "type": "p",
+        "text": "If a business ranks well close to its location but gradually disappears further away, distance may be playing a significant role."
+      },
+      {
+        "type": "p",
+        "text": "If it struggles to appear even in its immediate neighbourhood, I'd look more closely at its Google Business Profile, website, competitors and customer reviews."
+      },
+      {
+        "type": "p",
+        "text": "I'd also check whether the business ranks differently for individual services."
+      },
+      {
+        "type": "p",
+        "text": "A contractor might appear consistently for concrete driveways but have very little visibility for commercial concrete work."
+      },
+      {
+        "type": "p",
+        "text": "Those are two different problems, and they may require different solutions."
+      },
+      {
+        "type": "h2",
+        "text": "Can You Improve Your Rankings in Other Neighbourhoods?"
+      },
+      {
+        "type": "p",
+        "text": "You can improve your chances of appearing across a wider area, although you can't control where your customers search from."
+      },
+      {
+        "type": "p",
+        "text": "I'd start with five things."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Review your Google Business Profile.** Make sure your categories, services, contact details and opening hours are accurate.",
+          "**Improve your service pages.** Give customers useful information about the specific work you offer.",
+          "**Publish examples of completed projects.** Show the work you've actually carried out in the communities you serve.",
+          "**Encourage genuine customer reviews.** Make it easy for customers to share their experiences.",
+          "**Track multiple locations.** Compare the same searches across the same geographic area over time."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "I'd also be careful about creating dozens of nearly identical neighbourhood pages. A page is far more useful when it contains genuine local experience, relevant projects or information specific to that area."
+      },
+      {
+        "type": "p",
+        "text": "If you're struggling to appear anywhere, I've written a more detailed guide covering [why your Calgary business might not be showing up on Google](/blog/why-business-not-showing-on-google-calgary)."
+      },
+      {
+        "type": "h2",
+        "text": "Do You Actually Need to Rank Across the Entire City?"
+      },
+      {
+        "type": "p",
+        "text": "Probably not."
+      },
+      {
+        "type": "p",
+        "text": "A plumber may prefer jobs within a 20-minute drive. An accounting firm offering virtual bookkeeping may be happy to work with clients across Canada."
+      },
+      {
+        "type": "p",
+        "text": "Their ideal search visibility will look very different."
+      },
+      {
+        "type": "p",
+        "text": "For businesses serving a wider market, a combination of local and [national SEO](/services/national-seo) may make more sense."
+      },
+      {
+        "type": "p",
+        "text": "There's also little value in turning every circle on a ranking grid green if those locations rarely produce worthwhile enquiries."
+      },
+      {
+        "type": "p",
+        "text": "When I assess a local SEO campaign, there's one question I keep coming back to."
+      },
+      {
+        "type": "p",
+        "text": "**Can the customers you actually want to work with find you from where they're searching?**"
+      },
+      {
+        "type": "p",
+        "text": "That's a far more useful measure of success than where you rank from your own office."
+      },
+      {
+        "type": "h2",
+        "text": "Need Help Understanding Your Local Rankings?"
+      },
+      {
+        "type": "p",
+        "text": "Scale SEO provides independent [SEO audits](/services/seo-audits) and ongoing [SEO services](/services/seo) for businesses in Calgary, across Canada and internationally."
+      },
+      {
+        "type": "p",
+        "text": "[Book a Strategy Call](https://cal.com/corbinjensen-scaleseo/30min)"
+      },
+      {
+        "type": "h2",
+        "text": "Sources & References"
+      },
+      {
+        "type": "references",
+        "items": [
+          {
+            "title": "Google Business Profile Help — Tips to Improve Your Local Ranking on Google",
+            "href": "https://support.google.com/business/answer/7091?hl=en",
+            "desc": "Google's explanation of relevance, distance and prominence."
+          },
+          {
+            "title": "Google Business Profile Help — Understand Your Business Profile Performance",
+            "href": "https://support.google.com/business/answer/9918094?hl=en",
+            "desc": "Guidance on measuring searches, website visits, phone call interactions and customer activity."
+          },
+          {
+            "title": "Original research — Scale SEO, December 17, 2026.",
+            "href": "",
+            "desc": "Local Falcon Google Maps ranking scan for “SEO services” in Calgary. Nine-by-nine grid covering 81 search locations, with 1.5 kilometres between neighbouring points."
+          }
+        ]
+      }
+    ]
+  },
   {
     "slug": "seo-for-professional-services",
     "title": "Why SEO for Professional Services Requires a Different Strategy",

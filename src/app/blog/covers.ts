@@ -6,6 +6,13 @@
 // position: object-position for every crop of a filled photo (e.g. "left top") when
 // a filled photo has something near its edge that must stay visible.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string }> = {
+  "why-google-maps-rankings-change-by-location": {
+    src: "/images/blog-why-google-maps-rankings-change-by-location.webp",
+    width: 1160,
+    height: 897,
+    fill: true,
+    alt: "Local Falcon scan showing Scale SEO ranking first for SEO services in one Calgary location and 16th just 1.5 kilometres away.",
+  },
   "seo-for-professional-services": {
     src: "/images/blog-seo-for-professional-services-cover.webp",
     width: 1600,
