@@ -186,7 +186,11 @@ export default function BlogPostPage({
               <span>Add Scale SEO to Preferred Sources</span>
             </a>
           </div>
-          {cover && (
+          {cover?.hero ? (
+            <div className={styles.cover}>
+              <Image src={cover.hero.src} alt={cover.hero.alt} width={cover.hero.width} height={cover.hero.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={{ height: "auto" }} />
+            </div>
+          ) : cover && (
             <div className={styles.cover} style={cover.bg ? { background: cover.bg } : undefined}>
               <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={cover.natural ? { height: "auto" } : cover.fill ? { objectFit: "cover", objectPosition: cover.position } : undefined} />
             </div>

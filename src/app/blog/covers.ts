@@ -3,17 +3,19 @@
 // otherwise it sits centred on navy (3D illustrations).
 // bg: colour behind a centred image when it isn't the site navy, so the
 // edges blend into the graphic's own background.
+// hero: a different (wide) image for the article page; cards and sharing keep src.
 // natural: the article hero shows the whole image at its own proportions
 // (wide banners) instead of the fixed hero height.
 // position: object-position for every crop of a filled photo (e.g. "left top") when
 // a filled photo has something near its edge that must stay visible.
-export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean }> = {
+export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean; hero?: { src: string; width: number; height: number; alt: string } }> = {
   "answer-engine-optimization": {
-    src: "/images/blog-answer-engine-optimization.webp",
-    width: 1600,
+    src: "/images/blog-aeo-cover.webp",
+    width: 1200,
     height: 900,
     fill: true,
-    alt: "Scale SEO logo mark on a navy background",
+    alt: "Hand holding a phone showing an AI assistant with ChatGPT, Gemini, Claude and Perplexity icons",
+    hero: { src: "/images/blog-aeo-hero.webp", width: 1600, height: 600, alt: "Hands typing on a laptop showing code beside a second laptop on a desk" },
   },
   "why-google-maps-rankings-change-by-location": {
     src: "/images/blog-google-maps-rankings-banner.webp",
