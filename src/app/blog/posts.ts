@@ -49,11 +49,11 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "Imagine you're looking for an accountant for your growing business."
+        "text": "Picture yourself searching for an accountant as your business expands."
       },
       {
         "type": "p",
-        "text": "A few years ago, you might have searched Google for “accountants in Calgary,” opened five websites and spent the next twenty minutes comparing firms."
+        "text": "Not long ago, you probably typed something like “accountants in Calgary” into Google, clicked through several websites, and spent about twenty minutes comparing your options."
       },
       {
         "type": "p",
@@ -65,19 +65,19 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Within seconds, you could have a shortlist of firms, an explanation of their services and reasons why each might be a good fit."
+        "text": "In just a few seconds, you get a shortlist of firms, a breakdown of their services, and reasons why each one could work for you."
       },
       {
         "type": "p",
-        "text": "If you run an accounting firm, there's an obvious question worth asking."
+        "text": "If you own an accounting firm, you might be wondering something important."
       },
       {
         "type": "p",
-        "text": "Why did ChatGPT recommend those businesses and leave yours out?"
+        "text": "Why did ChatGPT suggest those firms and not mention yours?"
       },
       {
         "type": "p",
-        "text": "That's where answer engine optimization comes in."
+        "text": "This is where answer engine optimization becomes important."
       },
       {
         "type": "h2",
