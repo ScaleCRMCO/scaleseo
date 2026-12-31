@@ -166,7 +166,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Google's own guidance on [optimizing for generative AI search](https://developers.google.com/search/docs/appearance/ai-features) confirms that established SEO practices remain relevant across its AI search features."
+        "text": "Google's own guidance on [optimizing for generative AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) confirms that established SEO practices remain relevant across its AI search features."
       },
       {
         "type": "h2",
@@ -566,7 +566,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Google has also confirmed that websites [don't need special AI markup or an llms.txt file](https://developers.google.com/search/docs/appearance/ai-features) to appear in its generative AI search features."
+        "text": "Google has also confirmed that websites [don't need special AI markup or an llms.txt file](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) to appear in its generative AI search features."
       },
       {
         "type": "p",
@@ -679,7 +679,7 @@ export const posts: Post[] = [
         "items": [
           {
             "title": "Google Search Central — Optimizing Your Website for Generative AI Features",
-            "href": "https://developers.google.com/search/docs/appearance/ai-features",
+            "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
             "desc": ""
           },
           {
