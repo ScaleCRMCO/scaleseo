@@ -15,7 +15,7 @@ export const covers: Record<string, { src: string; width: number; height: number
     height: 900,
     fill: true,
     alt: "Hand holding a phone showing an AI assistant prompt with ChatGPT, Gemini, Claude and Perplexity icons, in front of the Scale SEO logo",
-    hero: { src: "/images/blog-aeo-hero.webp", width: 1600, height: 600, alt: "Hands typing on a laptop showing code beside a second laptop on a desk" },
+    hero: { src: "/images/blog-aeo-hero-ai-overview.webp", width: 1600, height: 600, alt: "Google AI Overview answering the search “who is the best accountant in Canada?” with recommended accounting firms and cited sources from Chambers, Trustpilot and Clutch" },
   },
   "why-google-maps-rankings-change-by-location": {
     src: "/images/blog-google-maps-rankings-banner.webp",
