@@ -3,14 +3,17 @@
 // otherwise it sits centred on navy (3D illustrations).
 // bg: colour behind a centred image when it isn't the site navy, so the
 // edges blend into the graphic's own background.
+// natural: the article hero shows the whole image at its own proportions
+// (wide banners) instead of the fixed hero height.
 // position: object-position for every crop of a filled photo (e.g. "left top") when
 // a filled photo has something near its edge that must stay visible.
-export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string }> = {
+export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean }> = {
   "why-google-maps-rankings-change-by-location": {
-    src: "/images/blog-why-google-maps-rankings-change-by-location.webp",
-    width: 1160,
-    height: 897,
-    fill: true,
+    src: "/images/blog-google-maps-rankings-banner.webp",
+    width: 1600,
+    height: 600,
+    bg: "#031B36",
+    natural: true,
     alt: "Local Falcon ranking grid showing Scale SEO ranking in the top three across parts of southwest Calgary and outside the top 20 in northeastern neighbourhoods.",
   },
   "seo-for-professional-services": {

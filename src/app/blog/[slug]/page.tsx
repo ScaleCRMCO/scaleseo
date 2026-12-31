@@ -188,7 +188,7 @@ export default function BlogPostPage({
           </div>
           {cover && (
             <div className={styles.cover} style={cover.bg ? { background: cover.bg } : undefined}>
-              <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={cover.fill ? { objectFit: "cover", objectPosition: cover.position } : undefined} />
+              <Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} priority sizes="(max-width: 1360px) 100vw, 1280px" style={cover.natural ? { height: "auto" } : cover.fill ? { objectFit: "cover", objectPosition: cover.position } : undefined} />
             </div>
           )}
         </div>
