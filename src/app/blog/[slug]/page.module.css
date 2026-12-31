@@ -58,6 +58,11 @@
 .list { list-style: none; margin: 0 0 1.4em; padding: 0; }
 .listItem { position: relative; padding: 6px 0 6px 22px; }
 .listItem::before { content: ""; position: absolute; left: 2px; top: 1.05em; width: 6px; height: 6px; background: #081423; }
+.olist { margin: 0 0 1.4em; padding: 0; list-style: none; counter-reset: ol; }
+.olist li { position: relative; padding: 6px 0 6px 34px; counter-increment: ol; }
+.olist li::before { content: counter(ol) "."; position: absolute; left: 0; top: 6px; font-weight: 600; color: #0077CC; }
+.quote { margin: 0 0 1.4em; padding: 4px 0 4px 22px; border-left: 3px solid #0099FF; }
+.quote p { margin: 0; font-style: italic; color: rgba(8, 20, 35, 0.78); }
 .tableWrap { margin: 0 0 1.6em; overflow-x: auto; }
 .table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
 .table th { padding: 12px 14px; background: #081423; color: #FEFEFE; text-align: left; font-weight: 600; }

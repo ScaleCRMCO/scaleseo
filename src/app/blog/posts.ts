@@ -3,6 +3,9 @@ export type BodyBlock =
   | { type: "h2"; text: string }
   | { type: "h3"; text: string }
   | { type: "ul"; items: string[] }
+  | { type: "ol"; items: string[] }
+  // Indented example text (e.g. sample website copy)
+  | { type: "quote"; text: string }
   | { type: "table"; head: string[]; rows: string[][] }
   // In-article graphic, shown full column width
   // mobile: optional narrower version served below 600px wide
@@ -33,6 +36,675 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    "slug": "answer-engine-optimization",
+    "title": "What Is Answer Engine Optimization (AEO) and How Does It Work?",
+    "metaTitle": "What Is Answer Engine Optimization (AEO)? | Scale SEO",
+    "description": "Learn how answer engine optimization (AEO) works, how it differs from SEO and how to improve your chances of appearing in AI-generated answers.",
+    "date": "2026-12-31T12:00:00-07:00",
+    "readTime": "6 min read",
+    "category": "AI Search & GEO",
+    "excerpt": "Learn how answer engine optimization (AEO) works, how it differs from SEO and how to improve your chances of appearing in AI-generated answers.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine you're looking for an accountant for your growing business."
+      },
+      {
+        "type": "p",
+        "text": "A few years ago, you might have searched Google for “accountants in Calgary,” opened five websites and spent the next twenty minutes comparing firms."
+      },
+      {
+        "type": "p",
+        "text": "Today, you can ask ChatGPT a much more specific question."
+      },
+      {
+        "type": "p",
+        "text": "“Who are the best accountants in Calgary for a construction company doing $3 million in annual revenue?”"
+      },
+      {
+        "type": "p",
+        "text": "Within seconds, you could have a shortlist of firms, an explanation of their services and reasons why each might be a good fit."
+      },
+      {
+        "type": "p",
+        "text": "If you run an accounting firm, there's an obvious question worth asking."
+      },
+      {
+        "type": "p",
+        "text": "Why did ChatGPT recommend those businesses and leave yours out?"
+      },
+      {
+        "type": "p",
+        "text": "That's where answer engine optimization comes in."
+      },
+      {
+        "type": "h2",
+        "text": "What Is Answer Engine Optimization?"
+      },
+      {
+        "type": "p",
+        "text": "Answer engine optimization (AEO) is the practice of improving your website and online presence so search engines and AI platforms can find, understand and use your information when answering questions."
+      },
+      {
+        "type": "p",
+        "text": "These answers can appear across platforms such as:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Google AI Overviews",
+          "Google AI Mode",
+          "ChatGPT",
+          "Microsoft Copilot",
+          "Perplexity",
+          "Google Gemini"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Your business could appear as a recommended service provider, a cited source or simply a brand mentioned within an answer."
+      },
+      {
+        "type": "p",
+        "text": "Each creates a different opportunity for someone to discover your business."
+      },
+      {
+        "type": "h2",
+        "text": "How Is AEO Different From SEO?"
+      },
+      {
+        "type": "p",
+        "text": "Traditional search engine optimization helps your website appear in organic search results. AEO focuses on how information from your website contributes to the answers people receive."
+      },
+      {
+        "type": "p",
+        "text": "The two share many of the same foundations."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "SEO",
+          "AEO"
+        ],
+        "rows": [
+          [
+            "Primary goal",
+            "Improve organic search rankings",
+            "Appear in relevant answers"
+          ],
+          [
+            "Example search",
+            "Corporate tax accountant Calgary",
+            "Which Calgary accountants specialize in corporate tax?"
+          ],
+          [
+            "Content focus",
+            "Relevant service pages and resources",
+            "Clear answers, expertise and supporting evidence"
+          ],
+          [
+            "Performance indicators",
+            "Rankings, clicks and enquiries",
+            "Citations, mentions, referral traffic and enquiries"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You may have also come across the term [Generative Engine Optimization (GEO)](/services/geo)."
+      },
+      {
+        "type": "p",
+        "text": "GEO focuses more specifically on visibility within generative AI platforms. In practice, there's considerable overlap between all three."
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO, I incorporate AEO and GEO into our ongoing [SEO campaigns](/services/seo) where relevant. Much of the work that makes a website useful in traditional search also makes it a better source of information for AI-powered search."
+      },
+      {
+        "type": "p",
+        "text": "Google's own guidance on [optimizing for generative AI search](https://developers.google.com/search/docs/appearance/ai-features) confirms that established SEO practices remain relevant across its AI search features."
+      },
+      {
+        "type": "h2",
+        "text": "What I've Learned From Working on Client Websites"
+      },
+      {
+        "type": "p",
+        "text": "One of the most interesting parts of working on AI search optimization is seeing which pages actually bring people to a website."
+      },
+      {
+        "type": "p",
+        "text": "You might expect a company's homepage or main service pages to receive most of that traffic."
+      },
+      {
+        "type": "p",
+        "text": "That's certainly what many business owners would hope for."
+      },
+      {
+        "type": "p",
+        "text": "However, after reviewing Google Search Console data across three businesses I work with, I found some interesting differences."
+      },
+      {
+        "type": "h3",
+        "text": "Where Google AI Search Traffic Goes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Business",
+          "Industry",
+          "Share of AI search clicks going to blog articles"
+        ],
+        "rows": [
+          [
+            "[Empire Accountants](/results/empire-accountants)",
+            "Accounting",
+            "87%"
+          ],
+          [
+            "[Jensen CPA](/results/jensen-cpa)",
+            "Accounting",
+            "72%"
+          ],
+          [
+            "[Kinsmen Consulting](/results/kinsmen-consulting)",
+            "Concrete construction",
+            "25%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Source: Scale SEO analysis of Google Search Console's Generative AI Features reports. Reporting periods between May and December 2026 vary by website. Percentages are calculated from exported page-level clicks."
+      },
+      {
+        "type": "p",
+        "text": "For Empire Accountants, some of the most visited resources covered director loans and the tax implications of sharing a property."
+      },
+      {
+        "type": "p",
+        "text": "For Jensen CPA, business owners were finding articles about incorporation, corporate tax and passive investment income."
+      },
+      {
+        "type": "p",
+        "text": "Meanwhile, the page receiving the most AI search clicks for Kinsmen Consulting was a page showcasing sport court construction."
+      },
+      {
+        "type": "p",
+        "text": "Why does this matter?"
+      },
+      {
+        "type": "p",
+        "text": "Someone considering whether to incorporate their business may need an explanation of how the decision affects them."
+      },
+      {
+        "type": "p",
+        "text": "Someone looking to build a backyard basketball court may want to see completed projects, understand the construction process and find out what can fit in their yard."
+      },
+      {
+        "type": "p",
+        "text": "Those are very different information needs."
+      },
+      {
+        "type": "p",
+        "text": "Three websites are a small sample, and these figures don't tell us exactly why Google selected each page. They do illustrate why I approach AI search differently depending on the business."
+      },
+      {
+        "type": "p",
+        "text": "Before deciding what content to create, I want to understand what a potential customer needs to know before picking up the phone."
+      },
+      {
+        "type": "h2",
+        "text": "How to Optimize Your Website for AI Answers"
+      },
+      {
+        "type": "p",
+        "text": "There are several improvements you can make yourself, even if you have limited technical experience."
+      },
+      {
+        "type": "h3",
+        "text": "1. Start With Questions Your Customers Already Ask"
+      },
+      {
+        "type": "p",
+        "text": "Your inbox is probably one of the most useful keyword research tools you have."
+      },
+      {
+        "type": "p",
+        "text": "Look through your recent enquiries, sales calls and customer emails. Write down the questions that come up repeatedly."
+      },
+      {
+        "type": "p",
+        "text": "For an accounting firm, these might include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Should I incorporate my business?",
+          "How much does a fractional CFO cost?",
+          "Can I change accountants halfway through the year?",
+          "What documents does my accountant need at year-end?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a construction company, they might include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Do I need a permit for a backyard sport court?",
+          "How long does concrete take to cure?",
+          "Can you build a driveway during winter?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you're answering the same question several times a month, there's a good chance other potential customers are wondering the same thing."
+      },
+      {
+        "type": "h3",
+        "text": "2. Give People a Direct Answer"
+      },
+      {
+        "type": "p",
+        "text": "One of the easiest improvements you can make is to review how your website answers questions."
+      },
+      {
+        "type": "p",
+        "text": "Take this example."
+      },
+      {
+        "type": "p",
+        "text": "**How long does it take to build a website?**"
+      },
+      {
+        "type": "p",
+        "text": "A typical agency website might say:"
+      },
+      {
+        "type": "quote",
+        "text": "We deliver innovative website solutions tailored to your unique business requirements, with a streamlined development process designed to exceed expectations."
+      },
+      {
+        "type": "p",
+        "text": "You've read an entire sentence and still have no idea how long the project takes."
+      },
+      {
+        "type": "p",
+        "text": "A more useful answer might look like this:"
+      },
+      {
+        "type": "quote",
+        "text": "A standard ten-page business website typically takes us four to six weeks to complete. Larger websites may take longer, particularly if they require custom functionality, new photography or extensive content development."
+      },
+      {
+        "type": "p",
+        "text": "The second answer gives the reader something they can use to plan their project."
+      },
+      {
+        "type": "p",
+        "text": "Of course, you should use your own delivery times and explain what affects them."
+      },
+      {
+        "type": "p",
+        "text": "I apply the same thinking when improving service pages, writing educational articles and reviewing frequently asked questions."
+      },
+      {
+        "type": "h3",
+        "text": "3. Publish Information Only Your Business Can Provide"
+      },
+      {
+        "type": "p",
+        "text": "AI tools can already explain what an accountant does, how concrete is made or why a business needs a website."
+      },
+      {
+        "type": "p",
+        "text": "Your advantage is knowing what happens when you actually do the work."
+      },
+      {
+        "type": "p",
+        "text": "Consider publishing:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Original project photographs.",
+          "Examples of problems you've solved.",
+          "Common mistakes you see customers make.",
+          "Realistic pricing and timelines.",
+          "Findings from your own business data.",
+          "Explanations of how you approach difficult decisions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "An experienced contractor explaining how Calgary's winter conditions affect a concrete installation can offer information grounded in years of practical work."
+      },
+      {
+        "type": "p",
+        "text": "That experience is worth sharing."
+      },
+      {
+        "type": "h3",
+        "text": "4. Make It Clear Who Is Behind Your Website"
+      },
+      {
+        "type": "p",
+        "text": "When I review a business website, I want to understand who is responsible for the information I'm reading."
+      },
+      {
+        "type": "p",
+        "text": "Can I find the owner? Can I see their experience? Can I verify their qualifications or previous work?"
+      },
+      {
+        "type": "p",
+        "text": "A good starting point is to include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A detailed About page.",
+          "Individual profiles for key team members.",
+          "Named authors on educational articles.",
+          "Relevant professional qualifications.",
+          "Genuine customer reviews.",
+          "Published examples of completed work."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This is particularly important for businesses offering financial, legal and other professional services, where clients need confidence in the person they're hiring."
+      },
+      {
+        "type": "h3",
+        "text": "5. Check How Your Business Appears Outside Your Website"
+      },
+      {
+        "type": "p",
+        "text": "Try searching your business name on Google."
+      },
+      {
+        "type": "p",
+        "text": "Then check your Google Business Profile, LinkedIn company page, industry directories and any publications that mention your business."
+      },
+      {
+        "type": "p",
+        "text": "Do they accurately describe what you do?"
+      },
+      {
+        "type": "p",
+        "text": "If your website says you specialize in corporate accounting but your other profiles describe you as a personal tax preparer, someone researching your firm could easily get the wrong impression."
+      },
+      {
+        "type": "p",
+        "text": "Keeping your business information accurate across the web gives prospective customers and search platforms a clearer picture of your expertise."
+      },
+      {
+        "type": "h2",
+        "text": "Can ChatGPT Recommendations Actually Generate New Clients?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. A recommendation can introduce your business to someone who is already looking to hire a service provider."
+      },
+      {
+        "type": "p",
+        "text": "Consider a business owner asking ChatGPT to recommend a fractional CFO for a growing company."
+      },
+      {
+        "type": "p",
+        "text": "They receive three suggestions, visit two websites and call one of the firms the following morning."
+      },
+      {
+        "type": "p",
+        "text": "That phone call could eventually turn into a long-term client relationship."
+      },
+      {
+        "type": "p",
+        "text": "There's an interesting reporting problem here, though."
+      },
+      {
+        "type": "p",
+        "text": "What happens if that person reads the recommendation, closes ChatGPT and searches for the company's name on Google?"
+      },
+      {
+        "type": "p",
+        "text": "Google may receive credit for the website visit, even though ChatGPT introduced the customer to the business."
+      },
+      {
+        "type": "p",
+        "text": "That's why I recommend adding a simple question to your enquiry process."
+      },
+      {
+        "type": "p",
+        "text": "**“How did you first hear about us?”**"
+      },
+      {
+        "type": "p",
+        "text": "Give customers the opportunity to mention ChatGPT, Google, a referral or another source in their own words."
+      },
+      {
+        "type": "p",
+        "text": "Over time, you can connect those answers with consultations, signed contracts and actual revenue."
+      },
+      {
+        "type": "p",
+        "text": "For a business owner, that's considerably more useful than knowing your company appeared in an AI answer fifty times."
+      },
+      {
+        "type": "h2",
+        "text": "How Do You Measure AEO Performance?"
+      },
+      {
+        "type": "p",
+        "text": "When reviewing AI search performance, I look at several different sources of information."
+      },
+      {
+        "type": "h3",
+        "text": "Google Search Console"
+      },
+      {
+        "type": "p",
+        "text": "The Generative AI Features report provides information about impressions and clicks from Google's supported AI search experiences."
+      },
+      {
+        "type": "p",
+        "text": "I use this data to identify which pages are receiving attention and how their performance changes over time."
+      },
+      {
+        "type": "h3",
+        "text": "Website Analytics"
+      },
+      {
+        "type": "p",
+        "text": "Google Analytics can help identify visitors arriving from AI platforms such as ChatGPT and Perplexity when referral information is available."
+      },
+      {
+        "type": "p",
+        "text": "From there, you can review which pages they visit and whether they submit an enquiry."
+      },
+      {
+        "type": "h3",
+        "text": "Brand Mentions and Citations"
+      },
+      {
+        "type": "p",
+        "text": "I also look at how businesses are described when potential customers ask relevant questions."
+      },
+      {
+        "type": "p",
+        "text": "Is the business mentioned? Is the information accurate? Which competitors appear? Which websites are being referenced?"
+      },
+      {
+        "type": "p",
+        "text": "AI answers can change between searches, so it's worth reviewing these patterns over time."
+      },
+      {
+        "type": "h3",
+        "text": "Actual Customer Enquiries"
+      },
+      {
+        "type": "p",
+        "text": "Ultimately, I want to know whether greater visibility is helping a business attract the customers it wants to work with."
+      },
+      {
+        "type": "p",
+        "text": "A single enquiry from the right company can be worth considerably more than hundreds of visits from people who will never need your services."
+      },
+      {
+        "type": "h2",
+        "text": "Do You Need Special Software or Schema for AEO?"
+      },
+      {
+        "type": "p",
+        "text": "No. You can make meaningful improvements to your website without purchasing a dedicated AI optimization platform."
+      },
+      {
+        "type": "p",
+        "text": "Google has also confirmed that websites [don't need special AI markup or an llms.txt file](https://developers.google.com/search/docs/appearance/ai-features) to appear in its generative AI search features."
+      },
+      {
+        "type": "p",
+        "text": "Structured data can still help describe your organization, services, articles and authors."
+      },
+      {
+        "type": "p",
+        "text": "Your website should also be accessible to relevant search crawlers, easy to navigate and free from technical issues that prevent important pages from being discovered."
+      },
+      {
+        "type": "p",
+        "text": "If you're unsure whether your website meets those requirements, an independent [SEO audit](/services/seo-audits) can help identify where to start."
+      },
+      {
+        "type": "h2",
+        "text": "Where I Would Start as a Business Owner"
+      },
+      {
+        "type": "p",
+        "text": "If I had one afternoon to improve a business's visibility in AI search, I'd start with its most valuable service."
+      },
+      {
+        "type": "p",
+        "text": "I'd open that service page and ask five questions."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Is it immediately clear what this business offers?",
+          "Does the page explain who the service is for?",
+          "Does it answer the questions customers ask before hiring someone?",
+          "Is there evidence that the business has done this work successfully?",
+          "Would someone have enough information to feel comfortable making an enquiry?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then I'd improve the page based on those answers."
+      },
+      {
+        "type": "p",
+        "text": "You may be surprised by how much useful information exists within your business that has never made it onto your website."
+      },
+      {
+        "type": "p",
+        "text": "For many companies, that's where the opportunity begins."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "h3",
+        "text": "Can I do answer engine optimization myself?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. Start by answering common customer questions, improving your service pages, publishing original information and keeping your business profiles accurate. These are practical improvements most business owners can make themselves."
+      },
+      {
+        "type": "h3",
+        "text": "How do I get my business recommended by ChatGPT?"
+      },
+      {
+        "type": "p",
+        "text": "Make your services, expertise, location and experience easy to verify online. Publish useful information, maintain accurate business profiles and build a genuine reputation through customer reviews and relevant industry coverage. No agency can guarantee a recommendation."
+      },
+      {
+        "type": "h3",
+        "text": "How long does answer engine optimization take?"
+      },
+      {
+        "type": "p",
+        "text": "Some changes may be discovered within days or weeks. Building consistent visibility across competitive topics can take considerably longer. Results depend on your existing website, competition and the questions being asked."
+      },
+      {
+        "type": "h3",
+        "text": "Is AEO replacing traditional SEO?"
+      },
+      {
+        "type": "p",
+        "text": "No. Search engines continue to rely on established systems for discovering, indexing and evaluating information. Many of the improvements that support traditional SEO also benefit AI search visibility."
+      },
+      {
+        "type": "h3",
+        "text": "Is AEO worth it for a small business?"
+      },
+      {
+        "type": "p",
+        "text": "It can be particularly useful for businesses offering specialized services. A smaller company with detailed experience in a specific field may have valuable information that larger competitors haven't published."
+      },
+      {
+        "type": "h2",
+        "text": "Want to Understand How AI Search Sees Your Business?"
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO, we help accounting firms, professional service providers and established businesses across Canada and internationally improve their visibility in traditional and AI-powered search."
+      },
+      {
+        "type": "p",
+        "text": "Learn more about our [AI search optimization and GEO services](/services/geo) or [book a strategy call](https://cal.com/corbinjensen-scaleseo/30min) to discuss your business."
+      },
+      {
+        "type": "h2",
+        "text": "Sources & References"
+      },
+      {
+        "type": "references",
+        "items": [
+          {
+            "title": "Google Search Central — Optimizing Your Website for Generative AI Features",
+            "href": "https://developers.google.com/search/docs/appearance/ai-features",
+            "desc": ""
+          },
+          {
+            "title": "Scale SEO — Empire Accountants Case Study",
+            "href": "/results/empire-accountants",
+            "desc": ""
+          },
+          {
+            "title": "Scale SEO — Jensen CPA Case Study",
+            "href": "/results/jensen-cpa",
+            "desc": ""
+          },
+          {
+            "title": "Scale SEO — Kinsmen Consulting Case Study",
+            "href": "/results/kinsmen-consulting",
+            "desc": ""
+          },
+          {
+            "title": "Original analysis by Corbin Jensen",
+            "href": "",
+            "desc": "Client Google Search Console Generative AI Features reports exported December 22, 2026."
+          }
+        ]
+      }
+    ]
+  },
   {
     "slug": "why-google-maps-rankings-change-by-location",
     "title": "Why Your Business Ranks on Google Maps in One Neighbourhood but Not Another",

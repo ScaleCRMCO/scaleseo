@@ -295,6 +295,22 @@ export default function BlogPostPage({
                 </h3>
               );
             }
+            if (block.type === "ol") {
+              return (
+                <ol key={i} className={styles.olist}>
+                  {block.items.map((item, j) => (
+                    <li key={j}>{renderInline(item)}</li>
+                  ))}
+                </ol>
+              );
+            }
+            if (block.type === "quote") {
+              return (
+                <blockquote key={i} className={styles.quote}>
+                  <p>{renderInline(block.text)}</p>
+                </blockquote>
+              );
+            }
             if (block.type === "ul") {
               return (
                 <ul key={i} className={styles.list}>

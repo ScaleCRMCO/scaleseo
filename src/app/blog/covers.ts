@@ -8,6 +8,13 @@
 // position: object-position for every crop of a filled photo (e.g. "left top") when
 // a filled photo has something near its edge that must stay visible.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean }> = {
+  "answer-engine-optimization": {
+    src: "/images/blog-answer-engine-optimization.webp",
+    width: 1600,
+    height: 900,
+    fill: true,
+    alt: "Scale SEO logo mark on a navy background",
+  },
   "why-google-maps-rankings-change-by-location": {
     src: "/images/blog-google-maps-rankings-banner.webp",
     width: 1600,
