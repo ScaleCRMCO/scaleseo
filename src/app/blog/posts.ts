@@ -75,62 +75,20 @@ export const posts: Post[] = [
         "type": "h2",
         "text": "What Happened When I Tested My Own Business"
       },
-      {
-        "type": "p",
-        "text": "In December 2026, I ran a local ranking scan for Scale SEO using a tool called Local Falcon."
-      },
-      {
-        "type": "p",
-        "text": "I wanted to see how our Google Business Profile appeared across Calgary for the search term “SEO services.”"
-      },
-      {
-        "type": "p",
-        "text": "The scan checked 81 locations across the city, each spaced 1.5 kilometres apart."
-      },
-      {
-        "type": "p",
-        "text": "Here's what it found."
-      },
-      {
-        "type": "image",
-        "src": "/images/blog/scale-seo-google-maps-rankings-calgary-december-2026.webp",
-        "width": 1160,
-        "height": 897,
-        "alt": "Local Falcon scan showing Scale SEO ranking first for SEO services in one Calgary location and 16th just 1.5 kilometres away.",
-        "caption": "Google Maps rankings for “SEO services” across 81 Calgary locations. Source: Scale SEO using Local Falcon, December 17, 2026."
-      },
-      {
-        "type": "p",
-        "text": "Google Maps rankings for Scale SEO across Calgary, December 17, 2026. Each numbered circle represents our ranking from that search location."
-      },
-      {
-        "type": "p",
-        "text": "At one location, Scale SEO ranked first."
-      },
-      {
-        "type": "p",
-        "text": "Just 1.5 kilometres east, we ranked 16th. Another 1.5 kilometres further, we were outside the top 20."
-      },
-      {
-        "type": "p",
-        "text": "Same business. Same website. Same search term."
-      },
-      {
-        "type": "p",
-        "text": "The search location changed."
-      },
-      {
-        "type": "p",
-        "text": "Across all 81 locations, we appeared in the top three results at just three."
-      },
-      {
-        "type": "p",
-        "text": "Had I checked our rankings from that first location alone, I could have walked away thinking we had an excellent Google Maps presence throughout Calgary."
-      },
-      {
-        "type": "p",
-        "text": "The wider picture told a different story."
-      },
+      {"type": "p", "text": "I recently ran a Google Maps ranking scan for my own business, Scale SEO, using a tool called Local Falcon."},
+      {"type": "p", "text": "I wanted to see how our visibility changed depending on where someone searched from within Calgary."},
+      {"type": "p", "text": "The scan checked 81 different locations across the city."},
+      {"type": "p", "text": "Here's what I found."},
+      {"type": "image", "src": "/images/blog/scale-seo-google-maps-ranking-grid-calgary.webp", "width": 1160, "height": 897, "alt": "Local Falcon ranking grid showing Scale SEO ranking in the top three across parts of southwest Calgary and outside the top 20 in northeastern neighbourhoods.", "caption": "Google Maps rankings for Scale SEO across 81 locations in Calgary. Green circles indicate top-three rankings, while 20+ indicates rankings outside the first 20 results."},
+      {"type": "p", "text": "Google Maps rankings for Scale SEO across Calgary. Each numbered circle represents our position in the search results from that location."},
+      {"type": "p", "text": "In parts of southwest Calgary, we consistently appeared among the first three results."},
+      {"type": "p", "text": "Move towards downtown and northeast Calgary, and the picture changes considerably."},
+      {"type": "p", "text": "At one location, we ranked first. At the very next point east, we were outside the top 20."},
+      {"type": "p", "text": "Across the entire scan:"},
+      {"type": "ul", "items": ["We ranked first in two locations.", "We appeared in the top three at 15 locations.", "We were outside the top 20 at 28 locations."]},
+      {"type": "p", "text": "Had I checked our rankings from one of those green circles alone, I could have walked away thinking we were performing exceptionally well throughout Calgary."},
+      {"type": "p", "text": "In reality, we appeared in the top three at just 18.5% of the locations tested."},
+      {"type": "p", "text": "That's why I prefer looking at a business's visibility across its entire service area before drawing conclusions about its local SEO performance."},
       {
         "type": "h2",
         "text": "Why Does Google Maps Do This?"

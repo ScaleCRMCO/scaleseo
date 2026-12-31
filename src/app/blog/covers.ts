@@ -11,7 +11,7 @@ export const covers: Record<string, { src: string; width: number; height: number
     width: 1160,
     height: 897,
     fill: true,
-    alt: "Local Falcon scan showing Scale SEO ranking first for SEO services in one Calgary location and 16th just 1.5 kilometres away.",
+    alt: "Local Falcon ranking grid showing Scale SEO ranking in the top three across parts of southwest Calgary and outside the top 20 in northeastern neighbourhoods.",
   },
   "seo-for-professional-services": {
     src: "/images/blog-seo-for-professional-services-cover.webp",
