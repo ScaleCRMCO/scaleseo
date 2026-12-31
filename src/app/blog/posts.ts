@@ -450,27 +450,27 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Yes. A recommendation can introduce your business to someone who is already looking to hire a service provider."
+        "text": "Yes, a recommendation can help your business connect with someone who is already searching for a service provider."
       },
       {
         "type": "p",
-        "text": "Consider a business owner asking ChatGPT to recommend a fractional CFO for a growing company."
+        "text": "Imagine a business owner using ChatGPT to find a fractional CFO for their growing company."
       },
       {
         "type": "p",
-        "text": "They receive three suggestions, visit two websites and call one of the firms the following morning."
+        "text": "They get three suggestions, check out two websites, and call one of the firms the next morning."
       },
       {
         "type": "p",
-        "text": "That phone call could eventually turn into a long-term client relationship."
+        "text": "That phone call might lead to a long-term client relationship."
       },
       {
         "type": "p",
-        "text": "There's an interesting reporting problem here, though."
+        "text": "But there’s an interesting challenge when it comes to tracking this."
       },
       {
         "type": "p",
-        "text": "What happens if that person reads the recommendation, closes ChatGPT and searches for the company's name on Google?"
+        "text": "What if that person reads the recommendation, closes ChatGPT, and then searches for the company’s name on Google?"
       },
       {
         "type": "p",
@@ -478,7 +478,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "That's why I recommend adding a simple question to your enquiry process."
+        "text": "That’s why I suggest including a simple question in your enquiry process."
       },
       {
         "type": "p",
