@@ -119,7 +119,7 @@ const seoJsonLd = {
         url: "https://scaleseo.co/pricing",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          minPrice: 3000,
+          minPrice: 4000,
           priceCurrency: "CAD",
           unitText: "MONTH",
           description: "Starting monthly fee, excluding applicable taxes.",

@@ -48,7 +48,7 @@ export const faqs: { q: string; a: string[] }[] = [
   {
     q: "How much does it cost to work with Scale SEO?",
     a: [
-      "Our monthly SEO campaigns start at $3,000 CAD plus taxes. You pay month-to-month, with no long-term contract. Website development, standalone SEO audits, and Google Ads management are priced separately.",
+      "Our monthly SEO campaigns start at $4,000 CAD plus taxes. You pay month-to-month, with no long-term contract. Website development, standalone SEO audits, and Google Ads management are priced separately.",
       "[View Our Pricing](/pricing)",
     ],
   },

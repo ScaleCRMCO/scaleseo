@@ -126,7 +126,7 @@ const faqs: FaqItem[] = [
   {
     q: "How much do national SEO services cost in Canada?",
     a: [
-      "Our ongoing SEO services are $3k CAD/month plus applicable taxes.",
+      "Our ongoing SEO services are $4k CAD/month plus applicable taxes.",
       "National campaigns are individually scoped based on your website, the services you\u2019re targeting, your competition and the amount of work involved in getting into new markets.",
       "[View Our SEO Pricing](/pricing)",
     ],
@@ -236,7 +236,7 @@ const jsonLd = {
         "@id": "https://scaleseo.co/services/national-seo#offer",
         "name": "Monthly National SEO Management",
         "url": "https://scaleseo.co/pricing",
-        "description": "Ongoing SEO management starting at $3,000 CAD per month, plus applicable taxes. National SEO campaigns are individually scoped according to website requirements, target services, competition and geographic markets. Month-to-month agreements are available without long-term commitments.",
+        "description": "Ongoing SEO management starting at $4,000 CAD per month, plus applicable taxes. National SEO campaigns are individually scoped according to website requirements, target services, competition and geographic markets. Month-to-month agreements are available without long-term commitments.",
         "seller": {
           "@id": "https://scaleseo.co/#organization"
         },
