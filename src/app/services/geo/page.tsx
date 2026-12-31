@@ -48,9 +48,9 @@ const geoCases: GeoResult[] = [
 ];
 
 export const metadata: Metadata = withShare({
-  title: "AI Search Optimization & GEO Services | Scale SEO",
+  title: "AI SEO & GEO Services Calgary | Scale SEO",
   description:
-    "AI search optimization and GEO services for professional service and B2B businesses. Improve visibility across Google AI Overviews, ChatGPT and AI-powered search.",
+    "Calgary-based AI search optimization services for professional service firms and established businesses. Improve visibility across ChatGPT, Google AI Overviews and more.",
   alternates: { canonical: "/services/geo" },
 });
 
@@ -243,8 +243,8 @@ export default function GeoServicePage() {
 
       <ServiceTemplate
         crumb="GEO (AI Search)"
-        title="AI Search Optimization & GEO Services"
-        heroLead="Help potential customers discover your business through ChatGPT, Google AI search, and other AI-powered platforms."
+        title="AI SEO & Generative Engine Optimization Services"
+        heroLead="Help potential clients discover your business through ChatGPT, Google AI Overviews, Gemini and Perplexity."
         heroBleed
         heroImage={{ src: "/images/geo-ai-search-phone.webp", alt: "Hand holding a phone showing an AI assistant with ChatGPT, Gemini, Claude and Perplexity icons" }}
         statementLabel="AI search optimization"
