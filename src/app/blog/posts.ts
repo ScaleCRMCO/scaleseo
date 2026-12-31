@@ -54,11 +54,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Drive a few kilometres down the road, run the same search, and suddenly you're struggling to find yourself."
+        "text": "But if you drive a few kilometres away and try the same search, you might have trouble finding your business."
       },
       {
         "type": "p",
-        "text": "Did your rankings drop in the time it took you to get there?"
+        "text": "Did your ranking really drop just because you changed locations?"
       },
       {
         "type": "p",
@@ -70,7 +70,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "It's one of the reasons I rarely judge a company's local search visibility from a single Google search."
+        "text": "That’s why I almost never judge a company’s local search visibility based on just one Google search."
       },
       {
         "type": "h2",
