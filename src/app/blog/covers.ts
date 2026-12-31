@@ -10,11 +10,11 @@
 // a filled photo has something near its edge that must stay visible.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean; hero?: { src: string; width: number; height: number; alt: string } }> = {
   "answer-engine-optimization": {
-    src: "/images/blog-aeo-cover.webp",
+    src: "/images/blog-aeo-cover-v2.webp",
     width: 1200,
     height: 900,
     fill: true,
-    alt: "Hand holding a phone showing an AI assistant with ChatGPT, Gemini, Claude and Perplexity icons",
+    alt: "Hand holding a phone showing an AI assistant prompt with ChatGPT, Gemini, Claude and Perplexity icons, in front of the Scale SEO logo",
     hero: { src: "/images/blog-aeo-hero.webp", width: 1600, height: 600, alt: "Hands typing on a laptop showing code beside a second laptop on a desk" },
   },
   "why-google-maps-rankings-change-by-location": {
