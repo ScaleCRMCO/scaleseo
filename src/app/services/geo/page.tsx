@@ -112,6 +112,8 @@ const faqs: FaqItem[] = [
   { q: "Which AI platforms do you work with?", a: ["We assess relevant search experiences across ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, and Claude, depending on your industry and target audience."] },
   { q: "How much do GEO services cost?", a: ["AI search optimization is included within our ongoing SEO engagements where relevant. The scope depends on your website, existing visibility, competition, and business objectives.", "[View our pricing and engagement details](/pricing)"] },
   { q: "Which businesses can benefit from GEO?", a: ["Businesses where the customer does their own research prior to making a purchase are the ones that are ideally placed to benefit from AI search optimization.", "This includes [accounting firms](/industries/accounting-firms), financial advisors, consultancies, professional service providers, and B2B companies."] },
+  { q: "Does Scale SEO provide AI SEO services in Calgary?", a: ["Yes. Scale SEO is an independent SEO consultancy based in Calgary, Alberta. We provide AI search optimization for accounting firms, professional service providers and established businesses across Canada and internationally."] },
+  { q: "How do you track whether AI platforms recommend my business?", a: ["We monitor relevant customer questions across AI search platforms, reviewing brand mentions, website citations and competitor visibility. We also use Google Search Console to measure performance across Google\u2019s AI search features and website analytics to identify referral traffic from AI platforms where available."] },
 ];
 
 const geoJsonLd = {
