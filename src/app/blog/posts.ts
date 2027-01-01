@@ -463,6 +463,10 @@ export const posts: Post[] = [
         "text": "Google's own guidance on [optimizing for generative AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) confirms that established SEO practices remain relevant across its AI search features."
       },
       {
+        "type": "p",
+        "text": "I've also written a practical comparison of [GEO vs SEO vs AEO](/blog/geo-vs-seo-vs-aeo), including when it makes sense to invest in each and whether businesses need separate campaigns."
+      },
+      {
         "type": "h2",
         "text": "What I've Learned From Working on Client Websites"
       },
