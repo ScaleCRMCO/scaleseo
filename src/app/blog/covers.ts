@@ -9,6 +9,13 @@
 // position: object-position for every crop of a filled photo (e.g. "left top") when
 // a filled photo has something near its edge that must stay visible.
 export const covers: Record<string, { src: string; width: number; height: number; alt: string; fill?: boolean; bg?: string; position?: string; natural?: boolean; hero?: { src: string; width: number; height: number; alt: string } }> = {
+  "geo-vs-seo-vs-aeo": {
+    src: "/images/blog-geo-vs-seo-vs-aeo.webp",
+    width: 1200,
+    height: 900,
+    bg: "#031B36",
+    alt: "GEO vs SEO vs AEO in white text above the ChatGPT, Google and Gemini logos, on a navy background with the Scale SEO logo",
+  },
   "answer-engine-optimization": {
     src: "/images/blog-aeo-cover-v2.webp",
     width: 1200,

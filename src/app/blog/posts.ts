@@ -37,6 +37,298 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    "slug": "geo-vs-seo-vs-aeo",
+    "title": "GEO vs SEO vs AEO: Does Your Business Need All Three?",
+    "metaTitle": "GEO vs SEO vs AEO: What's the Difference? | Scale SEO",
+    "description": "What's the difference between SEO, AEO and GEO? Learn how they work together and whether your business needs to pay for all three.",
+    "date": "2027-01-01T03:00:00-07:00",
+    "readTime": "4–5 min read",
+    "category": "AI Search & GEO",
+    "excerpt": "What's the difference between SEO, AEO and GEO? Learn how they work together and whether your business needs to pay for all three.",
+    "body": [
+      {
+        "type": "p",
+        "text": "A business owner could be forgiven for thinking they now need three separate marketing strategies to appear in search results."
+      },
+      {
+        "type": "p",
+        "text": "First, there was SEO. Then came AEO. Now everyone's talking about GEO."
+      },
+      {
+        "type": "p",
+        "text": "Some agencies even sell all three as separate monthly services."
+      },
+      {
+        "type": "p",
+        "text": "As someone who works with businesses on all three, I think the industry has made this considerably more complicated than it needs to be."
+      },
+      {
+        "type": "p",
+        "text": "Most businesses can benefit from SEO, AEO and GEO without paying for three separate campaigns."
+      },
+      {
+        "type": "p",
+        "text": "To understand why, it helps to look at what each actually involves."
+      },
+      {
+        "type": "h2",
+        "text": "What's the Difference Between SEO, AEO and GEO?"
+      },
+      {
+        "type": "p",
+        "text": "Each focuses on a slightly different way customers discover information online."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "What it stands for",
+          "What it helps you achieve"
+        ],
+        "rows": [
+          [
+            "SEO",
+            "Search Engine Optimization",
+            "Appear in organic search results on Google and other search engines."
+          ],
+          [
+            "AEO",
+            "Answer Engine Optimization",
+            "Have your content used to answer people's questions."
+          ],
+          [
+            "GEO",
+            "Generative Engine Optimization",
+            "Improve how your business is discovered, referenced and represented in AI-generated responses."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "There is considerable overlap between these terms, particularly AEO and GEO."
+      },
+      {
+        "type": "p",
+        "text": "For example, a well-written article explaining how corporate taxes work in Canada could rank on Google, appear in an AI Overview and be referenced by ChatGPT."
+      },
+      {
+        "type": "p",
+        "text": "One article can serve all three purposes."
+      },
+      {
+        "type": "p",
+        "text": "If you're unfamiliar with how this works, I've written a separate guide explaining [answer engine optimization](/blog/answer-engine-optimization) and its practical applications."
+      },
+      {
+        "type": "h2",
+        "text": "What Does This Look Like in Practice?"
+      },
+      {
+        "type": "p",
+        "text": "Let's say you own an accounting firm in Calgary and want to attract more fractional CFO clients."
+      },
+      {
+        "type": "p",
+        "text": "You offer an excellent service, but your website only mentions it briefly on your accounting services page."
+      },
+      {
+        "type": "p",
+        "text": "Here's how I would approach that opportunity."
+      },
+      {
+        "type": "h3",
+        "text": "SEO — Helping Customers Find Your Service"
+      },
+      {
+        "type": "p",
+        "text": "I'd start by researching how business owners search for fractional CFO services and reviewing the firms already appearing in those results."
+      },
+      {
+        "type": "p",
+        "text": "I'd then develop a dedicated service page explaining what you offer, who you work with and why a business might hire you."
+      },
+      {
+        "type": "p",
+        "text": "I'd also review the technical structure of your website and how other relevant pages link to that service."
+      },
+      {
+        "type": "h3",
+        "text": "AEO — Answering Your Customers' Questions"
+      },
+      {
+        "type": "p",
+        "text": "I'd speak with you about the questions business owners ask during their initial consultations."
+      },
+      {
+        "type": "p",
+        "text": "For example:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "How much does a fractional CFO cost?",
+          "At what point does a business need a CFO?",
+          "What's the difference between a fractional CFO and an accountant?",
+          "Can a fractional CFO help with cash flow problems?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Your experience answering these questions is particularly valuable. It allows us to publish information grounded in the work you actually do."
+      },
+      {
+        "type": "h3",
+        "text": "GEO — Establishing Your Business as a Relevant Option"
+      },
+      {
+        "type": "p",
+        "text": "Now imagine someone asks ChatGPT:"
+      },
+      {
+        "type": "quote",
+        "text": "“Which accounting firms in Calgary offer fractional CFO services for growing construction companies?”"
+      },
+      {
+        "type": "p",
+        "text": "I'd want to understand what information is available online that supports recommending your firm."
+      },
+      {
+        "type": "p",
+        "text": "Does your website mention your experience in construction? Have you published relevant client examples? Do your professional profiles and industry listings accurately describe your services?"
+      },
+      {
+        "type": "p",
+        "text": "I'd also review which businesses appear in generated answers and what sources are being referenced."
+      },
+      {
+        "type": "p",
+        "text": "These findings help inform our wider [AI search optimization strategy](/services/geo)."
+      },
+      {
+        "type": "p",
+        "text": "Throughout this entire process, we're working towards the same business objective — attracting more fractional CFO clients."
+      },
+      {
+        "type": "h2",
+        "text": "Is GEO Replacing Traditional SEO?"
+      },
+      {
+        "type": "p",
+        "text": "No. Traditional SEO remains an important part of how businesses are discovered online."
+      },
+      {
+        "type": "p",
+        "text": "Google's own guidance on [optimizing for generative AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) explains that its AI search features rely on many of the same systems used to rank and retrieve traditional search results."
+      },
+      {
+        "type": "p",
+        "text": "That means improving your website's technical health, publishing original information and developing useful service pages remain worthwhile investments."
+      },
+      {
+        "type": "p",
+        "text": "What's changing is how people interact with that information."
+      },
+      {
+        "type": "p",
+        "text": "A potential customer can now research a problem, compare several businesses and narrow down their options before visiting a single website."
+      },
+      {
+        "type": "p",
+        "text": "That's something worth considering when deciding what information your business makes available online."
+      },
+      {
+        "type": "h2",
+        "text": "Should You Pay Separately for GEO and AEO?"
+      },
+      {
+        "type": "p",
+        "text": "If you're already paying an SEO agency, I'd ask one question before increasing your marketing budget."
+      },
+      {
+        "type": "p",
+        "text": "**What additional work will I receive that isn't already included in my SEO campaign?**"
+      },
+      {
+        "type": "p",
+        "text": "There are legitimate reasons an agency might charge more for AI search optimization."
+      },
+      {
+        "type": "p",
+        "text": "These could include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Monitoring how your business appears across multiple AI platforms.",
+          "Investigating which sources influence competitor visibility.",
+          "Developing original industry research.",
+          "Tracking AI referral traffic and customer enquiries.",
+          "Correcting inaccurate information about your business across the web."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "However, if the additional service primarily involves improving existing content, answering customer questions and fixing technical issues, I'd want to understand why that work wasn't already part of your SEO strategy."
+      },
+      {
+        "type": "p",
+        "text": "At Scale SEO, I incorporate AEO and GEO into our [monthly SEO services](/services/seo) where they make sense for the business."
+      },
+      {
+        "type": "p",
+        "text": "The amount of work involved depends on the industry, competition and opportunities available."
+      },
+      {
+        "type": "p",
+        "text": "[View Scale SEO's pricing and inclusions](/pricing)."
+      },
+      {
+        "type": "h2",
+        "text": "Where I'd Invest First"
+      },
+      {
+        "type": "p",
+        "text": "If I were taking over the marketing of an established business tomorrow, I'd start by looking at its most valuable services."
+      },
+      {
+        "type": "p",
+        "text": "I'd want to know three things."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Can potential customers find the business when searching for those services?",
+          "Does the website answer the questions customers ask before making a decision?",
+          "Is there enough credible information online to support recommending the business?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The answers would determine where I'd spend the budget."
+      },
+      {
+        "type": "p",
+        "text": "For some businesses, that might mean rebuilding a service page. For others, it could mean publishing original research, improving their online reputation or addressing technical problems."
+      },
+      {
+        "type": "p",
+        "text": "SEO, AEO and GEO are useful ways to describe the work involved."
+      },
+      {
+        "type": "p",
+        "text": "Ultimately, your customers are still trying to answer a much simpler question."
+      },
+      {
+        "type": "p",
+        "text": "**Who should I hire?**"
+      },
+      {
+        "type": "p",
+        "text": "Your website should give them a good reason to choose you."
+      }
+    ]
+  },
+  {
     "slug": "answer-engine-optimization",
     "title": "What Is Answer Engine Optimization (AEO) and How Does It Work?",
     "metaTitle": "What Is Answer Engine Optimization (AEO)? | Scale SEO",
