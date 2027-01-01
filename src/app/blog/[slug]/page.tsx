@@ -163,7 +163,7 @@ export default function BlogPostPage({
                 <span>
                   <span className={styles.metaLabel}>Written by</span>
                   <span className={styles.metaValue}>Corbin Jensen</span>
-                  <span className={styles.metaSub}>Founder, Scale SEO</span>
+                  <span className={styles.metaSub}>Founder &amp; Principal SEO Strategist</span>
                 </span>
               </Link>
               <div>
@@ -213,7 +213,7 @@ export default function BlogPostPage({
             </nav>
           )}
           <div className={styles.sideCta}>
-            <p>Want help applying this to your firm?</p>
+            <p>Want help applying this to your business?</p>
             <Btn href="https://cal.com/corbinjensen-scaleseo/30min" external>Speak to an Expert</Btn>
           </div>
         </aside>
@@ -334,7 +334,7 @@ export default function BlogPostPage({
           })}
 
           {/* Author box */}
-<AuthorCard role="Founder, Scale SEO" lead="Written by the person who does the SEO work, not an account manager." />
+<AuthorCard role="Founder &amp; Principal SEO Strategist, Scale SEO" lead="Written by the person who does the SEO work, not an account manager." />
         </article>
       </div>
 
@@ -368,8 +368,8 @@ export default function BlogPostPage({
       <section className={`${v.grey} ${v.ctaSec}`}>
         <div className={v.wrap}>
           <div className={v.ctaBox} data-nav="dark">
-            <h2 className={v.h2}>Ready to Grow Your Accounting Firm?</h2>
-            <p className={v.p}>Let&rsquo;s discuss your firm&rsquo;s goals, current marketing, and opportunities to attract more clients through Google. Tell us about your practice and the services you want to grow. You&rsquo;ll hear back directly, usually within 24 hours.</p>
+            <h2 className={v.h2}>Ready to Grow Your Business?</h2>
+            <p className={v.p}>Let&rsquo;s discuss your goals, current marketing, and opportunities to attract more customers through Google. Tell us about your business and the services you want to grow. You&rsquo;ll hear back directly, usually within 24 hours.</p>
             <Btn href="https://cal.com/corbinjensen-scaleseo/30min" external>Speak to an Expert</Btn>
           </div>
         </div>
