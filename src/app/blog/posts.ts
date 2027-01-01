@@ -288,35 +288,35 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If I were taking over the marketing of an established business tomorrow, I'd start by looking at its most valuable services."
+        "text": "If I took over marketing for an established business tomorrow, the first thing I'd do is look at its most valuable services."
       },
       {
         "type": "p",
-        "text": "I'd want to know three things."
+        "text": "There are three things I'd want to know."
       },
       {
         "type": "ol",
         "items": [
-          "Can potential customers find the business when searching for those services?",
-          "Does the website answer the questions customers ask before making a decision?",
+          "Can potential customers find the business when they search for those services?",
+          "Does the site answer the questions customers have before they decide?",
           "Is there enough credible information online to support recommending the business?"
         ]
       },
       {
         "type": "p",
-        "text": "The answers would determine where I'd spend the budget."
+        "text": "The answers to these questions would show where to invest."
       },
       {
         "type": "p",
-        "text": "For some businesses, that might mean rebuilding a service page. For others, it could mean publishing original research, improving their online reputation or addressing technical problems."
+        "text": "For some businesses, this might mean rebuilding a service page. For others, it could mean publishing original research, improving their online reputation, or fixing technical problems."
       },
       {
         "type": "p",
-        "text": "SEO, AEO and GEO are useful ways to describe the work involved."
+        "text": "Terms like SEO, AEO, and GEO are all helpful for describing this kind of work."
       },
       {
         "type": "p",
-        "text": "Ultimately, your customers are still trying to answer a much simpler question."
+        "text": "But in the end, your customers are really just trying to answer a much simpler question."
       },
       {
         "type": "p",
@@ -324,7 +324,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Your website should give them a good reason to choose you."
+        "text": "Your website should give them a clear reason to choose you."
       }
     ]
   },
